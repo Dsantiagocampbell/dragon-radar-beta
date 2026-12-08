@@ -1,0 +1,12 @@
+{
+ "name": "0.6.3-beta.2",
+ "code": 2,
+ "commit": "b950854",
+ "commit_time": 1796747554,
+ "notes": "Update now works from here on. /hunt sense <mobs> [on <planet>]: travels, senses, hunts, keeps going. Tester log upload in Settings > Sync. Password commands are never logged.",
+ "zip": {
+  "path": "DragonRadar-Beta-Windows.zip",
+  "sha256": "3331a375519aad4e7a7ab1fbca190e9ecffc65010dcbd450a0e31b1f46fe8e2f",
+  "size": 38262801
+ }
+}
