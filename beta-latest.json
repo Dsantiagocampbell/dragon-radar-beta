@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.2",
- "code": 2,
- "commit": "b950854",
- "commit_time": 1796747554,
- "notes": "Update now works from here on. /hunt sense <mobs> [on <planet>]: travels, senses, hunts, keeps going. Tester log upload in Settings > Sync. Password commands are never logged.",
+ "name": "0.6.3-beta.3",
+ "code": 3,
+ "commit": "2b684a0",
+ "commit_time": 1797379531,
+ "notes": "Map walk never tries a way the room's exits do not list; it routes around instead.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "3331a375519aad4e7a7ab1fbca190e9ecffc65010dcbd450a0e31b1f46fe8e2f",
-  "size": 38262801
+  "sha256": "123a91a9beccf625e44e05215e65ca6a51f81364917ea218d293dbea2a910859",
+  "size": 38263064
  }
 }
