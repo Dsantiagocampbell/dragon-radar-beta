@@ -22,4 +22,4 @@ It brings its own Python, so there is nothing else to install. Windows may warn 
 
 If it will not start, send the file `%LOCALAPPDATA%\DragonRadar\server.log` to the beta testers' Discord.
 
-SHA-256 of the zip: `3288d4c8bbb90cd1e915c55f43f9a49f137de0c2a0cd37e3f7e76eb340358c14`
+SHA-256 of the zip: `515b040c438728cc2f35d117dd9bccb88c8ada59902bc7130ce6094c0fa5a08c`

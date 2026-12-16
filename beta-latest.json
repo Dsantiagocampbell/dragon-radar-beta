@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.4",
- "code": 4,
- "commit": "9be6e30",
- "commit_time": 1797381123,
- "notes": "Runs on its own port, so an older Dragon Radar on this PC is never opened by mistake. Update now also refreshes the launcher.",
+ "name": "0.6.3-beta.5",
+ "code": 5,
+ "commit": "f3676e3",
+ "commit_time": 1797383717,
+ "notes": "Fixes the lag and the Map extend button (one map was re-read with every line of game text). Sync runs in the background. Switches to the map profile holding your synced maps, creatures and fight rotation.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "3288d4c8bbb90cd1e915c55f43f9a49f137de0c2a0cd37e3f7e76eb340358c14",
-  "size": 38263197
+  "sha256": "515b040c438728cc2f35d117dd9bccb88c8ada59902bc7130ce6094c0fa5a08c",
+  "size": 38264087
  }
 }
