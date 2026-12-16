@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.5",
- "code": 5,
- "commit": "f3676e3",
- "commit_time": 1797383717,
- "notes": "Fixes the lag and the Map extend button (one map was re-read with every line of game text). Sync runs in the background. Switches to the map profile holding your synced maps, creatures and fight rotation.",
+ "name": "0.6.3-beta.6",
+ "code": 6,
+ "commit": "8c92d45",
+ "commit_time": 1797386598,
+ "notes": "Fixes the blank window and lag with a big synced map: the map is sent once, not on every step, and routes are found far faster.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "515b040c438728cc2f35d117dd9bccb88c8ada59902bc7130ce6094c0fa5a08c",
-  "size": 38264087
+  "sha256": "eea6a7088066daea5a2579e666142344fc487b18e63b0536113ff5904316f6f1",
+  "size": 38264962
  }
 }
