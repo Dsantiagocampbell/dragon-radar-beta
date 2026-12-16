@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.3",
- "code": 3,
- "commit": "2b684a0",
- "commit_time": 1797379531,
- "notes": "Map walk never tries a way the room's exits do not list; it routes around instead.",
+ "name": "0.6.3-beta.4",
+ "code": 4,
+ "commit": "9be6e30",
+ "commit_time": 1797381123,
+ "notes": "Runs on its own port, so an older Dragon Radar on this PC is never opened by mistake. Update now also refreshes the launcher.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "123a91a9beccf625e44e05215e65ca6a51f81364917ea218d293dbea2a910859",
-  "size": 38263064
+  "sha256": "3288d4c8bbb90cd1e915c55f43f9a49f137de0c2a0cd37e3f7e76eb340358c14",
+  "size": 38263197
  }
 }
