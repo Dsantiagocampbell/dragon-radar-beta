@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.6",
- "code": 6,
- "commit": "8c92d45",
- "commit_time": 1797386598,
- "notes": "Fixes the blank window and lag with a big synced map: the map is sent once, not on every step, and routes are found far faster.",
+ "name": "0.6.3-beta.7",
+ "code": 7,
+ "commit": "fa2d27c",
+ "commit_time": 1797861016,
+ "notes": "Hunts now use Big Bang when it is in your rotation. Zanzoken waits for you to stand up instead of being retried while resting.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "eea6a7088066daea5a2579e666142344fc487b18e63b0536113ff5904316f6f1",
-  "size": 38264962
+  "sha256": "cb9dffa365826e7e8e2c895acc3030138c2c9df658b73012da3c99ac94675432",
+  "size": 38265271
  }
 }
