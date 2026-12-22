@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.20",
- "code": 20,
- "commit": "26b4c01",
- "commit_time": 1797974895,
- "notes": "Explore, Routes and Automation are one card each: choose what you want, then press one button. More > Send game log now takes a comment, so you can say what happened. Your saved macros, triggers, scripts and stops carry over.",
+ "name": "0.6.3-beta.21",
+ "code": 21,
+ "commit": "952f5ad",
+ "commit_time": 1797975329,
+ "notes": "More > Send game log has a new button, Save log to a file: it saves the last 2 days with your comment on top, so you can report a problem without a token. Tells, whispers and chat channels are left out unless you untick that.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "18837063d13c014069cf89bfbf9bb011546b5e290efcdae57097bd889a3af338",
-  "size": 38362671
+  "sha256": "75bb9c214e8a21b10f566d9eeae75dca846d700e998819e2a972a77481ae809d",
+  "size": 38364508
  }
 }
