@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.23",
- "code": 23,
- "commit": "c28d8c2",
- "commit_time": 1797978001,
- "notes": "The public beta repository is filled in for testers: paste your token under More > Send game log. Public logs leave out tells, whispers and chat, and are sent only when you press the button.",
+ "name": "0.6.3-beta.24",
+ "code": 24,
+ "commit": "0344896",
+ "commit_time": 1797978369,
+ "notes": "The beta repository's owner is hidden in the app.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "3878306dc8584c9a58db74f6f161fe4118ef4524fb7f9021537019cdf494b1ea",
-  "size": 38368178
+  "sha256": "e22a40fd4cd54f950c131296903594ad651d0d715c9fe1d8746669a1e335b8b4",
+  "size": 38368246
  }
 }
