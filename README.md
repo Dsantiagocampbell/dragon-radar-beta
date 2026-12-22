@@ -4,7 +4,7 @@ A client and helper for Dragon Ball Evolution (DBE), for Windows.
 
 ## Download
 
-**[DragonRadar-Beta-Windows.zip](https://github.com/Dsantiagocampbell/dragon-radar-beta/raw/main/DragonRadar-Beta-Windows.zip)** (beta 22, 2026-12-22). From this one on, **Check for updates** and **Update now** in the app keep it current.
+**[DragonRadar-Beta-Windows.zip](https://github.com/Dsantiagocampbell/dragon-radar-beta/raw/main/DragonRadar-Beta-Windows.zip)** (beta 23, 2026-12-22). From this one on, **Check for updates** and **Update now** in the app keep it current.
 
 1. Unzip it anywhere (for example your Documents folder).
 2. Double-click **Start Dragon Radar.bat**. Your browser opens the app.
@@ -28,12 +28,18 @@ It brings its own Python, so there is nothing else to install. Windows may warn 
 
 The file holds what the game showed you, including character names and what people say in the room, and the commands you typed. Tells, whispers and chat channels are left out as long as that box stays ticked. If you would rather not post it in a channel, send it privately.
 
-### If you were given a log repository and token
+### If you were given a tester token
 
-Type them once on the same card, then use **Send game log** instead. Never post the token in Discord. New log lines are then also sent once a day and when a plan ends by itself; type `/uploadlog off` to send only when you press the button. These logs **include tells and whispers**. Type `/privatelog on` to stop recording them; ones already recorded stay in the log.
+1. In the app, open **More**, then **Send game log**. The repository is already filled in.
+2. Paste the token under **Tester log token** and press **Save tester log upload**.
+3. From then on, write your comment and press **Send game log**. No file to hand over.
+
+**These logs are public.** Each one becomes an issue on this page that anyone can read. Tells, whispers, chat channels, your game login and your computer's name are left out, but what people say in a room, character names and the commands you typed are in it. Nothing is sent until you press the button. If you would rather not post in public, use **Save log to a file** instead.
+
+Never post the token anywhere. **Remove** on the same card deletes it from your PC.
 
 ## Problems
 
 If it will not start, send the file `%LOCALAPPDATA%\DragonRadar\server.log` to the beta testers' Discord.
 
-SHA-256 of the zip: `8752a76ad223c8d98a1abbeb008a77851e8c56bba7e54854a017ae2a8288c9d8`
+SHA-256 of the zip: `3878306dc8584c9a58db74f6f161fe4118ef4524fb7f9021537019cdf494b1ea`
