@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.26",
- "code": 26,
- "commit": "564c6f3",
- "commit_time": 1797980489,
- "notes": "Fight-back answers a new attacker sooner once your own target is dead. The Hunt page's wording follows each character's race and skills; an alt never uses another character's attacks. Buffs box says when something was not saved.",
+ "name": "0.6.3-beta.27",
+ "code": 27,
+ "commit": "283dde2",
+ "commit_time": 1797981361,
+ "notes": "Hunts stand still less: a Dinosaur Nest no longer stops AOE mode, the second shot of a fight comes on time, closed ways are tried once, trips start sooner, and a grind compares zones by where it really hunted.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "1f3c4ce79dc6240f85ab0d6de114652f02147e4c78cd33399cfd3d87a5a3c58f",
-  "size": 38371772
+  "sha256": "25736c6232a1389da44db931a96f2dd88a33ade004279a03039f316467dff587",
+  "size": 38372926
  }
 }
