@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.8",
- "code": 8,
- "commit": "a16a744",
- "commit_time": 1797915431,
- "notes": "/buffs off now stops every buff, including the focus buffs hunts added on their own.",
+ "name": "0.6.3-beta.9",
+ "code": 9,
+ "commit": "c50d68e",
+ "commit_time": 1797943559,
+ "notes": "Sensei explains itself: ask why it stopped, fled or rests awake, what went wrong, what to do next, how to lower fatigue, experience an hour, how a creature did against you. Experience was counted about 5x too low (the game's 'share of experience' line); fixed, and saved kills are corrected once. A silent game connection is made anew and the grind resumes (needs a saved login). At 90% fatigue hunts sleep at recall. Walks shake off attackers. /attest shows what fails most and what to do. Passwords typed by hand never reach the game log.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "498896e3c5c6f5e8754361d4bc4237d6076fa6b328804281d35551450af1668a",
-  "size": 38265382
+  "sha256": "31d5fe4a82154fdc698932aabd2736ed442b58f704da1bf2b3514e255a1c8913",
+  "size": 38288706
  }
 }
