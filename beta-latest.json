@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.10",
- "code": 10,
- "commit": "4ab27cd",
- "commit_time": 1797950855,
- "notes": "Where to hunt now uses your real pace, judges a place by what you mostly kill there, and no longer leads with past event creatures. Kills of creatures that 'disperse into nothingness' (Desert Elementals) are counted; missed ones still in your log are added once. Skills you already know are not asked for again, so the next ones get learned. After a lost connection it keeps trying for about 12 hours (needs a saved login).",
+ "name": "0.6.3-beta.11",
+ "code": 11,
+ "commit": "58d05b1",
+ "commit_time": 1797954483,
+ "notes": "Planet travel works from the first start: /go earth, or tap a room on any planet's map. Alerts and stop triggers stay on during hunts, macro triggers come back after them. Quests hand in every item. Lag no longer ends a hunt early.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "1ceede2c887a3f668a006c8293129598fc82f4859b81f56e58908f93d3863ef8",
-  "size": 38292431
+  "sha256": "067aab03e64cebd98806b516c75e582ac3d831e407f95c45adbd33402c68ca78",
+  "size": 38331633
  }
 }
