@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.9",
- "code": 9,
- "commit": "c50d68e",
- "commit_time": 1797943559,
- "notes": "Sensei explains itself: ask why it stopped, fled or rests awake, what went wrong, what to do next, how to lower fatigue, experience an hour, how a creature did against you. Experience was counted about 5x too low (the game's 'share of experience' line); fixed, and saved kills are corrected once. A silent game connection is made anew and the grind resumes (needs a saved login). At 90% fatigue hunts sleep at recall. Walks shake off attackers. /attest shows what fails most and what to do. Passwords typed by hand never reach the game log.",
+ "name": "0.6.3-beta.10",
+ "code": 10,
+ "commit": "4ab27cd",
+ "commit_time": 1797950855,
+ "notes": "Where to hunt now uses your real pace, judges a place by what you mostly kill there, and no longer leads with past event creatures. Kills of creatures that 'disperse into nothingness' (Desert Elementals) are counted; missed ones still in your log are added once. Skills you already know are not asked for again, so the next ones get learned. After a lost connection it keeps trying for about 12 hours (needs a saved login).",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "31d5fe4a82154fdc698932aabd2736ed442b58f704da1bf2b3514e255a1c8913",
-  "size": 38288706
+  "sha256": "1ceede2c887a3f668a006c8293129598fc82f4859b81f56e58908f93d3863ef8",
+  "size": 38292431
  }
 }
