@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.25",
- "code": 25,
- "commit": "20e9b16",
- "commit_time": 1797979380,
- "notes": "AOE looting no longer opens your bag. The login line shows what your own race and skills use; Final Flash is never tried by a character without it.",
+ "name": "0.6.3-beta.26",
+ "code": 26,
+ "commit": "564c6f3",
+ "commit_time": 1797980489,
+ "notes": "Fight-back answers a new attacker sooner once your own target is dead. The Hunt page's wording follows each character's race and skills; an alt never uses another character's attacks. Buffs box says when something was not saved.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "4a8ef7c0264d8604e030e51a81a2e85f60c81949d5175712cde8f73546ab073d",
-  "size": 38369665
+  "sha256": "1f3c4ce79dc6240f85ab0d6de114652f02147e4c78cd33399cfd3d87a5a3c58f",
+  "size": 38371772
  }
 }
