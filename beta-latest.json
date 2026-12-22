@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.18",
- "code": 18,
- "commit": "0d5de86",
- "commit_time": 1797973262,
- "notes": "Hunts have no time limit now: they run until you stop them (hours are optional). Safety: the low-PL flee stays armed when kills raise your PL (it could switch itself off during a hunt). AOE mode no longer reads each room twice. Attestation covers area attacks and their kills.",
+ "name": "0.6.3-beta.19",
+ "code": 19,
+ "commit": "9596700",
+ "commit_time": 1797973906,
+ "notes": "The Hunt page is simpler: choose where, how to fight and what to loot, then press one Hunt button. Your saved choices carry over. Rest below and Flee at now count for every hunt, and Melee only really sends no ki attacks.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "af71208db56afeec3fd7e5ed5a187bd130b41baae46283b1a871cb6572d5c493",
-  "size": 38359156
+  "sha256": "2bcf3bd85c3a018dc425d55de7d6873388d2e21916e36915fe20e1af22055905",
+  "size": 38361299
  }
 }
