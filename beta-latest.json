@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.11",
- "code": 11,
- "commit": "58d05b1",
- "commit_time": 1797954483,
- "notes": "Planet travel works from the first start: /go earth, or tap a room on any planet's map. Alerts and stop triggers stay on during hunts, macro triggers come back after them. Quests hand in every item. Lag no longer ends a hunt early.",
+ "name": "0.6.3-beta.12",
+ "code": 12,
+ "commit": "265b70c",
+ "commit_time": 1797957223,
+ "notes": "/go walks short ways instead of flying: the space station near recall no longer costs a flight. Looking for a place to rest no longer gives up after one step in the desert.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "067aab03e64cebd98806b516c75e582ac3d831e407f95c45adbd33402c68ca78",
-  "size": 38331633
+  "sha256": "bd4c56aa1621727f5c023f90b471abb44594fc5311c9ef43ad170b4dcb36be16",
+  "size": 38332234
  }
 }
