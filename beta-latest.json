@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.16",
- "code": 16,
- "commit": "a1db7e4",
- "commit_time": 1797969191,
- "notes": "AOE mode (Hunt panel, /aoe clear on): hunts clear whole rooms with your race's area attack or Chaos Bomb, loot once and move on. Closed webs, doors and hatches are opened and unlocked by name, also after sense. Triggers take * as a wildcard: The * is closed. -> open *",
+ "name": "0.6.3-beta.17",
+ "code": 17,
+ "commit": "2d439de",
+ "commit_time": 1797970530,
+ "notes": "Triggers: nine recommended ones (Macros and triggers), door triggers save on the PC again and never loop, a macro that starts with a game message can become a trigger. Looting: one get all corpse per blast instead of one per kill. AOE mode (Hunt panel, /aoe clear on) loots rooms with a sarcophagus or zenni too.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "5bd7e0d2bc55412bfa4e8b48fb7fd43e5699183b1fc119224e15d09d05328027",
-  "size": 38354544
+  "sha256": "13568157843719f7b0634c280c096ecdfee43988d8f8d15350d7288c125499b2",
+  "size": 38357914
  }
 }
