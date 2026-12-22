@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.7",
- "code": 7,
- "commit": "fa2d27c",
- "commit_time": 1797861016,
- "notes": "Hunts now use Big Bang when it is in your rotation. Zanzoken waits for you to stand up instead of being retried while resting.",
+ "name": "0.6.3-beta.8",
+ "code": 8,
+ "commit": "a16a744",
+ "commit_time": 1797915431,
+ "notes": "/buffs off now stops every buff, including the focus buffs hunts added on their own.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "cb9dffa365826e7e8e2c895acc3030138c2c9df658b73012da3c99ac94675432",
-  "size": 38265271
+  "sha256": "498896e3c5c6f5e8754361d4bc4237d6076fa6b328804281d35551450af1668a",
+  "size": 38265382
  }
 }
