@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.19",
- "code": 19,
- "commit": "9596700",
- "commit_time": 1797973906,
- "notes": "The Hunt page is simpler: choose where, how to fight and what to loot, then press one Hunt button. Your saved choices carry over. Rest below and Flee at now count for every hunt, and Melee only really sends no ki attacks.",
+ "name": "0.6.3-beta.20",
+ "code": 20,
+ "commit": "26b4c01",
+ "commit_time": 1797974895,
+ "notes": "Explore, Routes and Automation are one card each: choose what you want, then press one button. More > Send game log now takes a comment, so you can say what happened. Your saved macros, triggers, scripts and stops carry over.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "2bcf3bd85c3a018dc425d55de7d6873388d2e21916e36915fe20e1af22055905",
-  "size": 38361299
+  "sha256": "18837063d13c014069cf89bfbf9bb011546b5e290efcdae57097bd889a3af338",
+  "size": 38362671
  }
 }
