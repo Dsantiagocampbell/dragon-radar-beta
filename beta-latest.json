@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.13",
- "code": 13,
- "commit": "28e9707",
- "commit_time": 1797961084,
- "notes": "Map: the app always knows where you are on the planet map now, names the rooms as you look, and walks to the room you tap",
+ "name": "0.6.3-beta.14",
+ "code": 14,
+ "commit": "e442757",
+ "commit_time": 1797962301,
+ "notes": "Training: Train, Autopilot and suggested plans no longer end in an error when there is nothing left to train; rests camp first, so fatigue comes down; far less waiting between rounds. New: Sparring check and Sparring result.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "e7d05e16afe390b36a35dfdf6669c27629cd06f776725ee0d2008db2fa8b4423",
-  "size": 38335647
+  "sha256": "08dcc6472d7025642f69377fee09101588a62feb3c2b8926988f9219be96e3b5",
+  "size": 38342777
  }
 }
