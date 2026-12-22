@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.14",
- "code": 14,
- "commit": "e442757",
- "commit_time": 1797962301,
- "notes": "Training: Train, Autopilot and suggested plans no longer end in an error when there is nothing left to train; rests camp first, so fatigue comes down; far less waiting between rounds. New: Sparring check and Sparring result.",
+ "name": "0.6.3-beta.15",
+ "code": 15,
+ "commit": "6a71b57",
+ "commit_time": 1797962658,
+ "notes": "Walks: when the game refuses a step, /go looks where you are and finds the way by the exits it sees (Tree of Might). Training: no more error when there is nothing left to train, camp first, less waiting. New: Sparring check and Sparring result.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "08dcc6472d7025642f69377fee09101588a62feb3c2b8926988f9219be96e3b5",
-  "size": 38342777
+  "sha256": "099e49a1f5ba67511accff1e8f16fca5c2cd6b5d40f93711813e56b8eedafdc0",
+  "size": 38343309
  }
 }
