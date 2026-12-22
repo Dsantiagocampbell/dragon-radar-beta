@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.21",
- "code": 21,
- "commit": "952f5ad",
- "commit_time": 1797975329,
- "notes": "More > Send game log has a new button, Save log to a file: it saves the last 2 days with your comment on top, so you can report a problem without a token. Tells, whispers and chat channels are left out unless you untick that.",
+ "name": "0.6.3-beta.22",
+ "code": 22,
+ "commit": "3492787",
+ "commit_time": 1797976264,
+ "notes": "AOE mode: the hunt now goes to the room with the most to kill in scan range, instead of the first creature it reads, and loots rooms you cleared earlier.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "75bb9c214e8a21b10f566d9eeae75dca846d700e998819e2a972a77481ae809d",
-  "size": 38364508
+  "sha256": "8752a76ad223c8d98a1abbeb008a77851e8c56bba7e54854a017ae2a8288c9d8",
+  "size": 38365878
  }
 }
