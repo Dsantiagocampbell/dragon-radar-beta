@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.17",
- "code": 17,
- "commit": "2d439de",
- "commit_time": 1797970530,
- "notes": "Triggers: nine recommended ones (Macros and triggers), door triggers save on the PC again and never loop, a macro that starts with a game message can become a trigger. Looting: one get all corpse per blast instead of one per kill. AOE mode (Hunt panel, /aoe clear on) loots rooms with a sarcophagus or zenni too.",
+ "name": "0.6.3-beta.18",
+ "code": 18,
+ "commit": "0d5de86",
+ "commit_time": 1797973262,
+ "notes": "Hunts have no time limit now: they run until you stop them (hours are optional). Safety: the low-PL flee stays armed when kills raise your PL (it could switch itself off during a hunt). AOE mode no longer reads each room twice. Attestation covers area attacks and their kills.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "13568157843719f7b0634c280c096ecdfee43988d8f8d15350d7288c125499b2",
-  "size": 38357914
+  "sha256": "af71208db56afeec3fd7e5ed5a187bd130b41baae46283b1a871cb6572d5c493",
+  "size": 38359156
  }
 }
