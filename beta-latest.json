@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.15",
- "code": 15,
- "commit": "6a71b57",
- "commit_time": 1797962658,
- "notes": "Walks: when the game refuses a step, /go looks where you are and finds the way by the exits it sees (Tree of Might). Training: no more error when there is nothing left to train, camp first, less waiting. New: Sparring check and Sparring result.",
+ "name": "0.6.3-beta.16",
+ "code": 16,
+ "commit": "a1db7e4",
+ "commit_time": 1797969191,
+ "notes": "AOE mode (Hunt panel, /aoe clear on): hunts clear whole rooms with your race's area attack or Chaos Bomb, loot once and move on. Closed webs, doors and hatches are opened and unlocked by name, also after sense. Triggers take * as a wildcard: The * is closed. -> open *",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "099e49a1f5ba67511accff1e8f16fca5c2cd6b5d40f93711813e56b8eedafdc0",
-  "size": 38343309
+  "sha256": "5bd7e0d2bc55412bfa4e8b48fb7fd43e5699183b1fc119224e15d09d05328027",
+  "size": 38354544
  }
 }
