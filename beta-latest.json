@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.27",
- "code": 27,
- "commit": "283dde2",
- "commit_time": 1797981361,
- "notes": "Hunts stand still less: a Dinosaur Nest no longer stops AOE mode, the second shot of a fight comes on time, closed ways are tried once, trips start sooner, and a grind compares zones by where it really hunted.",
+ "name": "0.6.3-beta.28",
+ "code": 28,
+ "commit": "fb91532",
+ "commit_time": 1797982648,
+ "notes": "Every shopkeeper is named (all 75 saved shops) and people have their own list. AOE hunts scout creatures with no reading before the first cast. New button in a shop: Inspect this shop's gear (it only looks, never buys). Inspected items now keep damage, hitroll and damroll and reach your other devices.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "25736c6232a1389da44db931a96f2dd88a33ade004279a03039f316467dff587",
-  "size": 38372926
+  "sha256": "181593c24ad65f056e8b0c99d0aa79cadb8368171b7c21dd222b858d057964ca",
+  "size": 38384655
  }
 }
