@@ -4,7 +4,7 @@ A client and helper for Dragon Ball Evolution (DBE), for Windows.
 
 ## Download
 
-**[DragonRadar-Beta-Windows.zip](https://github.com/Dsantiagocampbell/dragon-radar-beta/raw/main/DragonRadar-Beta-Windows.zip)** (beta 24, 2026-12-22). From this one on, **Check for updates** and **Update now** in the app keep it current.
+**[DragonRadar-Beta-Windows.zip](https://github.com/Dsantiagocampbell/dragon-radar-beta/raw/main/DragonRadar-Beta-Windows.zip)** (beta 25, 2026-12-22). From this one on, **Check for updates** and **Update now** in the app keep it current.
 
 1. Unzip it anywhere (for example your Documents folder).
 2. Double-click **Start Dragon Radar.bat**. Your browser opens the app.
@@ -42,4 +42,4 @@ Never post the token anywhere. **Remove** on the same card deletes it from your 
 
 If it will not start, send the file `%LOCALAPPDATA%\DragonRadar\server.log` to the beta testers' Discord.
 
-SHA-256 of the zip: `e22a40fd4cd54f950c131296903594ad651d0d715c9fe1d8746669a1e335b8b4`
+SHA-256 of the zip: `4a8ef7c0264d8604e030e51a81a2e85f60c81949d5175712cde8f73546ab073d`

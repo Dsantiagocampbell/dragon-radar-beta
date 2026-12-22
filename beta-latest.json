@@ -1,12 +1,12 @@
 {
- "name": "0.6.3-beta.24",
- "code": 24,
- "commit": "0344896",
- "commit_time": 1797978369,
- "notes": "The beta repository's owner is hidden in the app.",
+ "name": "0.6.3-beta.25",
+ "code": 25,
+ "commit": "20e9b16",
+ "commit_time": 1797979380,
+ "notes": "AOE looting no longer opens your bag. The login line shows what your own race and skills use; Final Flash is never tried by a character without it.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "e22a40fd4cd54f950c131296903594ad651d0d715c9fe1d8746669a1e335b8b4",
-  "size": 38368246
+  "sha256": "4a8ef7c0264d8604e030e51a81a2e85f60c81949d5175712cde8f73546ab073d",
+  "size": 38369665
  }
 }
