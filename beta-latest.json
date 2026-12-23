@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.44",
- "code": 44,
- "commit": "dab7a50",
- "commit_time": 1798043183,
- "notes": "\"Include my triggers, macros and aliases\" on the log form stays ticked until you clear it. /aoe off now really switches the AOE mode off (it only changed an older setting before); /aoe packs on|off is the one Final Shine on packs. /seek follows a creature or person the whole way instead of stopping after 60 steps. When a way goes through the air (\"You need to be flying to go there\"), the app takes off and goes on. /karma says where Sacred Water is sold: Korin, at the top of Korin's Tower on Earth.",
+ "name": "0.6.3-beta.45",
+ "code": 45,
+ "commit": "eeee57b",
+ "commit_time": 1798047505,
+ "notes": "Quest givers such as the Icer Warden are off the Hunt list, and hunts never target them; ticks saved before drop out. The attack boxes show only what your own character can learn (an Icer saw a Saiyan's four). /autolearn detect karma (or any skill in your learn table) saves learning points for that skill first. Frozen Steaks and other known foods count as food: eaten when hungry, and picked up near your recall. A hunt in a place with no known way back from recall rests on the spot instead of recalling. Danger warnings name the creature that is really there.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "87206f59b7f38e78254e311ee172c75eeb5da69a3509513bc97409648597fec7",
-  "size": 40435791
+  "sha256": "6e6c92b8b0563a030ac0e1e0801a07c389c13bfddb52456e7fc3bdd6cc522065",
+  "size": 40439684
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "7306854e7169176d6c67dd46cdc71f860fc775f1e3410ded119d216977e791ed",
-  "size": 49572554
+  "sha256": "b616cc0f0ba1e49e6406a0dc76bdbe270b877cc38bbbb5d520f5950d47ff48eb",
+  "size": 49572482
  }
 }

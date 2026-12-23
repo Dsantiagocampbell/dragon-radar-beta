@@ -145,11 +145,11 @@ Choices follow your race: a Saiyan sees Final Flash and Final Shine, other races
 
 ### More options
 
-Your attack order, buffs to keep up, melee skills, fighting back when something attacks you, flying, Zanzoken, and picking up essences. Leave a box empty and Dragon Radar uses what your character has learned.
+Your attack order, buffs to keep up, melee skills, fighting back when something attacks you, flying, Zanzoken, and picking up essences. Leave a box empty and Dragon Radar uses what your character has learned. The attacks offered are your own character's; one with no ki attack yet fights with kill and its melee skills.
 
 **Pick the cheapest of these that finishes the creature** is on to start with. Once two of your fights have shown how much health a creature has, a hunt uses the attack of your list that finishes it for the least Ki, and saves the big ones for tougher creatures. Turn it off to always fight in your own order.
 
-A creature that killed you, or hurt you badly, is left out of hunts. Kill it three times yourself and hunts take it on again. Bosses are never hunted.
+A creature that killed you, or hurt you badly, is left out of hunts. Kill it three times yourself and hunts take it on again. Bosses are never hunted. Neither are people who give quests or sell things.
 
 **Leave when two or more strong creatures hurt me at once** is on to start with. The hunt flees, checks that nothing follows, and hunts on; after three packs in a row without a kill it stops. In a fight you play yourself you only get a warning.
 
@@ -373,6 +373,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/packs off` | Stay in a fight with several strong creatures (`on` brings the safety back) |
 | `/buffs off` | Stop using buffs (`on` brings them back) |
 | `/loot own` | Loot only your own kills. Also `on`, `hunts` and `never` |
+| `/autolearn detect karma` | Save learning points for one skill, and learn it at the first recall rest that can pay for it. `/autolearn any` ends the saving, `/autolearn off` leaves all learning to you |
 | `/skills auto` | Choose the melee skills by itself. `/skills roundhouse sweep` sets your own |
 | `/karma` | Your karma, and which creatures lower or raise it. `/karma high` leaves the good ones out of hunts, `/karma low` the evil ones, `/karma off` neither |
 
