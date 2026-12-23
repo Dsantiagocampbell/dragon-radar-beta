@@ -107,7 +107,7 @@ New to the game, or not sure where to go? Start with the [Leveling guide](#level
 
 ![Choosing creatures](images/hunt-pick.png)
 
-**Not sure where to hunt?** The orange box is Sensei's suggestion for your level. **Use Sensei's pick** fills everything in, and **Why, and other places** opens the Leveling guide. Or tick **Let Sensei choose what to hunt**, and it tries creatures and keeps the ones worth your time.
+**Not sure where to hunt?** The orange box is Sensei's suggestion for your level. **Use Sensei's pick** fills everything in, and **Why, and other places** opens the Leveling guide. Or tick **Let Sensei choose what to hunt**, and it tries creatures and keeps the ones worth your time. What you ticked yourself is always hunted too. When a hunt walks past a creature, it says why.
 
 A creature marked **not seen since** a date has left, usually with an old event. It is not suggested or counted any more.
 
@@ -220,6 +220,8 @@ Type `look` and `list` in a shop to add its stock. **Inspect this shop's gear** 
 - Dots mark what is there: bosses, quest givers, shops and people.
 
 You can also type it: `/go Capsule Corporation`, or `/near shop go`. A trip can cross planets and fly where it has to: `/go dead zone` takes the ship to Earth, climbs Korin's Tower, takes off, and goes on past Kami's Lookout. The creatures there are very strong, so check them with your scouter first.
+
+**Hunting in the Dead Zone.** Start a hunt there with `/hunt`. When you need rest, Dragon Radar walks back to the Room of Spirit and Time behind Kami's house, drinks from the pool, camps, rests and sleeps (an Android terminates and restarts instead), then walks back and hunts again. It goes on until you stop it. Nothing on the way gives food, so carry some if you want it to eat.
 
 **Explore and map** walks to rooms you have not seen, writes them down and stops at your limits. It never fights. **Routes** walks to a room or a list of stops and back. **Observed creatures and loot** and **Map coverage by planet** show what is known so far.
 

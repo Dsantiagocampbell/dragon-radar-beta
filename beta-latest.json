@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.48",
- "code": 48,
- "commit": "d89288e",
- "commit_time": 1798051391,
- "notes": "Place names work without the spaces: /go deadzone on earth walks to the Dead Zone instead of exploring for it. Detect Karma: creatures with its star are read like any other, and the app learns what the star colours mean, so it knows who is good or evil without a kill. focus detect gets the quotes the game wants. After a flee with no senzu on you the app recalls to heal, and a hunt says when it passes a creature because it hits too hard.",
+ "name": "0.6.3-beta.49",
+ "code": 49,
+ "commit": "c0873b8",
+ "commit_time": 1798060089,
+ "notes": "Hunting in the Dead Zone now goes round by itself until you stop it: when you need rest it walks back to the room behind Kami's house, drinks from the pool, camps, rests and sleeps (Androids terminate), then goes back and hunts on. What you ticked is always hunted, also while Sensei chooses, and a hunt gives the real reason when it passes a creature. The attack picker shows your race's own attacks first and the ones any race can learn apart. A step refused because you are camped packs the camp and goes on. Shops: earrings are read too.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "f0b1f1bc379976024fe0a881267c549711fa13dbfb56d064be568e309df755b8",
-  "size": 40448170
+  "sha256": "42ebab89836a793b4c3918ea9dab21f329cf57395eef1674f6cf5522af90842c",
+  "size": 40456783
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "da2c11604ef430fe377c843a9363415931ad19ad651a3e60cfc81fbdd1337975",
-  "size": 49588850
+  "sha256": "269f8cee1a1c7b8cc9133073dd12f058dfd69889dd67abb52fc8b03b97a34e2f",
+  "size": 49621802
  }
 }
