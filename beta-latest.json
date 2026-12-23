@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.35",
- "code": 35,
- "commit": "35e5cf8",
- "commit_time": 1798018483,
- "notes": "/go no longer walks into a wall on the way out of the Vegeta Space Station: it takes the known road to Fire Marsh at once. New: /go fire marsh on vegeta and hunt there travels to a place on any planet and then hunts what you ticked until you /stop; name creatures with /go fire marsh on vegeta and hunt swamp beast. A /go to a place on the wrong planet is refused before any ship is paid.",
+ "name": "0.6.3-beta.36",
+ "code": 36,
+ "commit": "1cb97df",
+ "commit_time": 1798019574,
+ "notes": "/go plans its way at once: it stood about 20 seconds on the landing pad working out the last part. /take me to fire marsh on vegeta and hunt there works as a command too, and small typos such as an hunt there are understood. Androids no longer wait for a food and drink check before a trip.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "f73c4796fb5613e67cca6b18c0e1d2786ce7465be87a71b23c1966e4c7193394",
-  "size": 40381901
+  "sha256": "2747d9c65d1c86e915fc7e02c3424ac276c0ec0ef551c9ef8ef5c91fc1037235",
+  "size": 40382546
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "aed5574c760950da102351a8dee2a24a3df21897010b1d28fa1e01c4a65869da",
-  "size": 49437838
+  "sha256": "fdabaa4b48ec9f58fa1be57d71a9f3b004836708daf60c74ddd04214c453ace5",
+  "size": 49437650
  }
 }
