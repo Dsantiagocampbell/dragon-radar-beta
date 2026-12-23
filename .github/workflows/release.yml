@@ -13,12 +13,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
       - name: Check the files and publish
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
+          # A plain clone: this repository uses SHA-256 objects, which actions/checkout@v4 does not set up.
+          git clone -q --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY.git" repo
+          cd repo
+          commit=$(git rev-parse HEAD)
           code=$(jq -er '.code|numbers' beta-latest.json)
           zip=DragonRadar-Beta-Windows.zip; apk=DragonRadar-Beta-Android.apk
           echo "$(jq -er .zip.sha256 beta-latest.json)  $zip" | sha256sum -c -
@@ -29,4 +33,4 @@ jobs:
             exit 0
           fi
           { jq -r .notes beta-latest.json; echo; echo "Guide with pictures: https://github.com/$GITHUB_REPOSITORY/blob/main/GUIDE.md"; } > "$RUNNER_TEMP/notes.md"
-          gh release create "$tag" "$zip" "$apk" --target "$GITHUB_SHA" --title "Dragon Radar beta $code" --notes-file "$RUNNER_TEMP/notes.md" --latest
+          gh release create "$tag" "$zip" "$apk" --target "$commit" --title "Dragon Radar beta $code" --notes-file "$RUNNER_TEMP/notes.md" --latest
