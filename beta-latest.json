@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.39",
- "code": 39,
- "commit": "8e05359",
- "commit_time": 1798025801,
- "notes": "Pack safety: a hunt leaves when two or more strong creatures hurt you at once, gets away and hunts on; in your own fights you get a warning (/packs off to turn it off). Your kills, creature health, gear and the stats of every item you read now sync to your other devices. Reading a shop's gear works in shops that refuse item numbers. /inspect bag reads what you wear and carry, /inspect list shows it.",
+ "name": "0.6.3-beta.40",
+ "code": 40,
+ "commit": "f5bd0fe",
+ "commit_time": 1798027792,
+ "notes": "Finds your place again: steps typed quickly are followed in order, streets saved several times on your map are joined, and one Look is enough for /train and other plans. /inspect bag now reads each item under its own name (before, a carried item could get another item's reading; run it once more). /inspect shop adds a room that is not on your map by itself. The map no longer holds up your commands. Send game log has a new box, off by default: Include my triggers, macros and aliases (locked like the log, passwords taken out).",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "37166e02b7de8887124d8ae0bbc3807f6fe9af3487ce79d69507d59a37498920",
-  "size": 40404395
+  "sha256": "b494f2aff23d19fcf4cbdd0d095ae66f9737750f75af281e5343ce52110ae664",
+  "size": 40411793
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "26a894344eb03baa12a22ec5bbe8173e6e04fc16e88ca7821e6843c942e15ce6",
-  "size": 49487834
+  "sha256": "c7e510ea698fda6c7e918dd42538b13ae63d043dcf2efa941014d18a3a2bc9f9",
+  "size": 49504586
  }
 }

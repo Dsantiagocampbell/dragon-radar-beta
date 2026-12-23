@@ -260,8 +260,9 @@ Choose one under **What**. **Preview** is ticked at first: untick it when you wa
    - **What you expected**
    - Your character's race and level, and PC or phone
    - For an idea: what you were doing, and what would have made it better
-3. Press **Save log to a file**. It goes to your Downloads folder (on a phone: Download/DragonRadar).
-4. Post that file in the beta channel on Discord.
+3. If it is about a trigger or macro, or you want to share yours for testing, tick **Include my triggers, macros and aliases**. It is off by default and counts for that one log. Passwords and the messages your macros send to people are taken out; names you wrote in a trigger stay in.
+4. Press **Save log to a file**. It goes to your Downloads folder (on a phone: Download/DragonRadar).
+5. Post that file in the beta channel on Discord.
 
 **If you were given a tester token,** paste it once under **Tester log token** and press **Save tester log upload**. From then on just press **Send game log**. Never post the token anywhere.
 
