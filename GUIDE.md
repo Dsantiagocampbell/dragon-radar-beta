@@ -161,6 +161,8 @@ Your Score shows your karma. Killing a good creature lowers it, an evil one rais
 
 The app works out what each creature is from your own kills and Scores, and tells you the first time one moves your karma. Type `/karma` to see your points, the creatures known so far, and which of your skills care.
 
+With the Detect Karma skill (`focus 'detect'`) the game puts a coloured star in front of each creature. The app learns what the colours mean when you look at a creature (its description ends in `[Evil]`, for example) or type `help detectkarma` once. From then on it notes every starred creature you see, without you having to kill one.
+
 - `/karma high` leaves good creatures out of your hunts, so your karma does not drop.
 - `/karma low` leaves the evil ones out.
 - `/karma off` hunts everything again. This is how it starts.

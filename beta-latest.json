@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.47",
- "code": 47,
- "commit": "04a19f2",
- "commit_time": 1798049644,
- "notes": "Stop always stops. Typing a command or /stop in Fado while a hunt was walking back could end only the walk: the hunt set out again and Fado's input was no longer read. Now a typed command, /stop or the Stop button ends everything at once. The way from the Subzero spaceport to the Polar Arena is built in room by room, and walks from every character's own recall room are remembered, so /go no longer searches the landing pads. The game's printed directions can be one room short on a street; the app now notices. A death is blamed on the creature whose blow killed you, and a hunt rests after a death instead of ending.",
+ "name": "0.6.3-beta.48",
+ "code": 48,
+ "commit": "d89288e",
+ "commit_time": 1798051391,
+ "notes": "Place names work without the spaces: /go deadzone on earth walks to the Dead Zone instead of exploring for it. Detect Karma: creatures with its star are read like any other, and the app learns what the star colours mean, so it knows who is good or evil without a kill. focus detect gets the quotes the game wants. After a flee with no senzu on you the app recalls to heal, and a hunt says when it passes a creature because it hits too hard.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "93b340f4238f1b82c47ddd473d0044a2f95d36601e6e5e1692ee152acd3d7ff1",
-  "size": 40445449
+  "sha256": "f0b1f1bc379976024fe0a881267c549711fa13dbfb56d064be568e309df755b8",
+  "size": 40448170
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "3d43b533a5d84aab537ecb2f665c071a0637401851f8186db03b3095c486fb18",
-  "size": 49588966
+  "sha256": "da2c11604ef430fe377c843a9363415931ad19ad651a3e60cfc81fbdd1337975",
+  "size": 49588850
  }
 }
