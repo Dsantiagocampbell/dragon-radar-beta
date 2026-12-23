@@ -167,6 +167,8 @@ The app works out what each creature is from your own kills and Scores, and tell
 
 A creature that attacks you is always fought back, whatever you chose.
 
+To raise your karma quickly, drink Sacred Water (`consume sacred`, 1,000 points). Korin sells it at the top of Korin's Tower on Earth: `/seek korin` walks there.
+
 ### The other cards on this tab
 
 - **Sensei plays:** it hunts, rests, trains and explores by itself. **Train strength** raises Upper and Lower Body. **Sparring check** tells you whether you are ready to spar.
@@ -306,7 +308,7 @@ To go looking for them instead of waiting to meet one, type `/hunt event`: it se
    - **What you expected**
    - Your character's race and level, and PC or phone
    - For an idea: what you were doing, and what would have made it better
-3. If it is about a trigger or macro, or you want to share yours for testing, tick **Include my triggers, macros and aliases**. It is off by default and counts for that one log. Passwords and the messages your macros send to people are taken out; names you wrote in a trigger stay in.
+3. If it is about a trigger or macro, or you want to share yours for testing, tick **Include my triggers, macros and aliases**. It is off until you tick it, and the app then remembers it. Logs the app sends by itself never include them. Passwords and the messages your macros send to people are taken out; names you wrote in a trigger stay in.
 4. Press **Save log to a file**. It goes to your Downloads folder (on a phone: Download/DragonRadar).
 5. Post that file in the beta channel on Discord.
 
@@ -366,6 +368,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | Command | What it does |
 |---|---|
 | `/style aoe` | Clear whole rooms. Also `packs`, `single` and `melee` |
+| `/aoe off` | Fight one creature at a time. `/aoe on` clears whole rooms again |
 | `/attacks smart` | Use the cheapest of your attacks that finishes the creature. `/attacks order` always keeps your order |
 | `/packs off` | Stay in a fight with several strong creatures (`on` brings the safety back) |
 | `/buffs off` | Stop using buffs (`on` brings them back) |
