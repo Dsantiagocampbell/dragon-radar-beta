@@ -155,6 +155,18 @@ A creature that killed you, or hurt you badly, is left out of hunts. Kill it thr
 
 <img src="images/hunt-options.png" width="520" alt="More hunt options">
 
+### Karma
+
+Your Score shows your karma. Killing a good creature lowers it, an evil one raises it, and a neutral one does nothing. Some skills need good or evil karma, and some creatures turn aggressive depending on yours.
+
+The app works out what each creature is from your own kills and Scores, and tells you the first time one moves your karma. Type `/karma` to see your points, the creatures known so far, and which of your skills care.
+
+- `/karma high` leaves good creatures out of your hunts, so your karma does not drop.
+- `/karma low` leaves the evil ones out.
+- `/karma off` hunts everything again. This is how it starts.
+
+A creature that attacks you is always fought back, whatever you chose.
+
 ### The other cards on this tab
 
 - **Sensei plays:** it hunts, rests, trains and explores by itself. **Train strength** raises Upper and Lower Body. **Sparring check** tells you whether you are ready to spar.
@@ -359,6 +371,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/buffs off` | Stop using buffs (`on` brings them back) |
 | `/loot own` | Loot only your own kills. Also `on`, `hunts` and `never` |
 | `/skills auto` | Choose the melee skills by itself. `/skills roundhouse sweep` sets your own |
+| `/karma` | Your karma, and which creatures lower or raise it. `/karma high` leaves the good ones out of hunts, `/karma low` the evil ones, `/karma off` neither |
 
 ### Travel and the map
 
@@ -368,7 +381,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/go <place> on <planet> and hunt there` | Travel there from any planet, then hunt what you ticked until `/stop`. To name the creatures: `/go fire marsh on vegeta and hunt swamp beast` |
 | `/near shop go` | Walk to the nearest shop. Also `transport`, `blacksmith` and more; without `go` it only tells you |
 | `/spots` | The nearest rooms to rest in |
-| `/seek <name>` | Walk where sense points until the creature or person is in the room |
+| `/seek <name>` | Walk where sense points until the creature or person is in the room. `/seek and hunt <names>` does the same as `/hunt sense` |
 | `/explore 40` | Explore 40 new rooms of this planet |
 | `/skymap` | Launch and survey the sky, to learn where you can land |
 | `/path start` | Record a walk. `/path save farm`, then `/path run farm` or `/path back farm` |

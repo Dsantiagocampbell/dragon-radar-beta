@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.42",
- "code": 42,
- "commit": "61e1f1d",
- "commit_time": 1798032165,
- "notes": "The Leveling guide is new: its own card on the Hunt tab, and /level. For the character you are playing it lists the places that pay best, how long a level takes there, what to fight and what to be careful of, with buttons to go and hunt there. It also shows event creatures, your race's newbie zone below level 1,000, and what your next levels bring. Creatures that left the game with an old event are no longer suggested or counted. Cooler counts as a boss and is never hunted.",
+ "name": "0.6.3-beta.43",
+ "code": 43,
+ "commit": "e2f6ce7",
+ "commit_time": 1798042478,
+ "notes": "Karma: the app now learns which creatures lower or raise your karma. Type /karma. /karma high leaves the good ones out of hunts. Walks that come out in the wrong room find another way, closed doors and manholes are opened on every walk, exploring no longer ends at the first surprise, event hunts give up a creature they cannot reach, and /inspect is quicker.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "9f39fe2fc60a4559e66f29a6b865ec87ccb044a7a38abefee53322b96ebf09fe",
-  "size": 40424822
+  "sha256": "ac6c16531617e921d1a66455f41518430eb10e19ca6e2c96fa80f0d5f055df07",
+  "size": 40434739
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "dbdc52ed017a33b11a12f9f896ffb30abf1e34d6d751b10c1032d9c36c60fc4f",
-  "size": 49539666
+  "sha256": "43bf1a631c3966c74e27dd60b2860c50572891070c568e0bd36dbee1037709cc",
+  "size": 49572370
  }
 }
