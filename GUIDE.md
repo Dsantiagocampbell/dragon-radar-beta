@@ -152,6 +152,9 @@ Open **Sensei**, type a question and press **Ask Sensei**. It answers from your 
 - `where should I level?`
 - `how do I get to Castle Vegeta?`
 - `what does help kaioken say?`
+- `what is the current event?`
+- `what is the experience multiplier?`
+- `what does unlocked potential do?`
 
 These need no download. For open questions you can add a free AI model that runs on your own device: on the phone, **Sensei options** then **Free on-device Sensei** (790 MB or 1.6 GB, use Wi-Fi). On a PC, install [Ollama](https://ollama.com) and pick a model under **Sensei options**. Model answers can be wrong, so check them.
 
@@ -287,6 +290,9 @@ Type these in the command box, or in your own client through the bridge. They ne
 | `/quests` | Your quests |
 | `/buffs off` | Hunts stop using buffs (`on` brings them back) |
 | `/debrief` | This session: experience, kills, zenni |
+| `/event` | The event that is on: what earns its points, its quest, and which targets are bosses |
+| `/exp` | The experience multiplier now, and how hunting places are compared with it |
+| `/potential` | What your unlocked potential does |
 | `/race` | What applies to your race and what does not |
 | `/update` | Your version, and whether a newer one is out |
 

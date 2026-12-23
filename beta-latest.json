@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.29",
- "code": 29,
- "commit": "3b385a6",
- "commit_time": 1797985116,
- "notes": "First Android beta. New installs start with the map, creatures, shops and quests learned so far. Game logs are locked on your device before they are sent: only the beta team can open them. Planet maps read from different starting rooms now join. Hunt: Where I am works right after login. Credits, with thanks to ThanatosKeres for the community triggers. New guide with pictures on the beta page.",
+ "name": "0.6.3-beta.30",
+ "code": 30,
+ "commit": "4ce55b0",
+ "commit_time": 1797997342,
+ "notes": "New: Dragon Radar knows the experience multiplier (players online, Double, Triple or Quad EXP) and compares hunting places at today's. /event shows the season's event: what earns points, its quest and which targets are bosses. /exp and /potential explain the multiplier and unlocked potential. Attack damage now comes from the game's own help, not the old wiki. Rooms saved with a cut-off title get their name back, and people such as the Saiyan Geologist are off the hunt list.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "e88f507a3e36dfe772b8d3809cc636849c821ea391ce31b7cd5310870f127e08",
-  "size": 40347458
+  "sha256": "c56caeba02e8af3fc2290e4f3144a942b52c2248286c51d9d1e77b58120c02e6",
+  "size": 40362351
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "20e06b2ec24234bb979c8c09593521162ebc3ba838b2202562c3da6343f1ea5d",
-  "size": 49351642
+  "sha256": "77ff2d4a1232dffdb21bdbf74e033360d34c8d7226453491c22a548b79fd54be",
+  "size": 49385238
  }
 }
