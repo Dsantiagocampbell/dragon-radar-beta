@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.34",
- "code": 34,
- "commit": "47646ff",
- "commit_time": 1798018041,
- "notes": "Sensei's hunt advice uses the kills of the character you are playing; another character's kills are only an estimate. Sensei understands more hunt questions, such as what can I hunt here, and lists a planet's creatures. Your Sensei questions, /commands and the answers are in the game log. Android attacks and area attacks no longer make the app forget the room, and an Android's kills now count.",
+ "name": "0.6.3-beta.35",
+ "code": 35,
+ "commit": "35e5cf8",
+ "commit_time": 1798018483,
+ "notes": "/go no longer walks into a wall on the way out of the Vegeta Space Station: it takes the known road to Fire Marsh at once. New: /go fire marsh on vegeta and hunt there travels to a place on any planet and then hunts what you ticked until you /stop; name creatures with /go fire marsh on vegeta and hunt swamp beast. A /go to a place on the wrong planet is refused before any ship is paid.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "92d6ca63fdf5cadac607912411e3e4ccfc6f967a6a563359f5f8864037c2df20",
-  "size": 40379759
+  "sha256": "f73c4796fb5613e67cca6b18c0e1d2786ce7465be87a71b23c1966e4c7193394",
+  "size": 40381901
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "e8107bdebc81a01f49549414f5ac7cb468d7301155b8e921f4e80b0237ad39d5",
-  "size": 49437634
+  "sha256": "aed5574c760950da102351a8dee2a24a3df21897010b1d28fa1e01c4a65869da",
+  "size": 49437838
  }
 }

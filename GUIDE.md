@@ -283,6 +283,7 @@ Type these in the command box, or in your own client through the bridge. They ne
 | `/hunt` | Hunt the creatures you ticked. `/hunt sand troll 10` hunts ten of one kind |
 | `/hunt newbie` | Walk to your race's newbie zone and hunt there |
 | `/go <place>` | Travel there |
+| `/go <place> on <planet> and hunt there` | Travel there from any planet, then hunt what you ticked until `/stop`. To name the creatures: `/go fire marsh on vegeta and hunt swamp beast` |
 | `/near shop go` | Walk to the nearest shop |
 | `/where <thing>` | Where it was seen |
 | `/lookup <name>` | A boss or item: where, level, stats, drops |
