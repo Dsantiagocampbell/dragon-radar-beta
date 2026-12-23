@@ -116,7 +116,7 @@ On the phone, the same six tabs are along the bottom:
 | **Where** | Right where you stand, from a Peaceful room, or Castle Vegeta (Super Saiyan only) |
 | **How to fight** | Clear whole rooms (AOE mode), area attack on packs, one at a time, or melee |
 | **Loot** | Every kill, only in hunts, only your own kills, or never |
-| **Keep going until I stop it** | When worn out it recalls, drinks, sleeps and walks back. No time limit |
+| **Keep going until I stop it** | When worn out it recalls, drinks, sleeps and walks back (Androids camp and terminate instead). No time limit |
 
 Choices follow your race: a Saiyan sees Final Flash and Final Shine, other races see their own attacks.
 
@@ -206,6 +206,8 @@ Choose one under **What**. **Preview** is ticked at first: untick it when you wa
 
 <img src="images/routines.png" width="400" alt="Routines"> <img src="images/scripts.png" width="400" alt="Scripts">
 
+**Group leader** (under Triggers): type your leader's character name, and Dragon Radar follows three orders on the group channel, from that player only. `xpo vegeta` takes the ship to that planet (stand on a landing pad; it costs you the fare), `ess` picks up every essence in the room, and `flee` flees. If your group calls you by a nickname (`pum ess`), type that too. Based on the group triggers by ThanatosKeres.
+
 **Self-care** eats, drinks and rests. **Training circuit** does pushups, situps and jogging, with breaks to recover.
 
 <img src="images/self-care.png" width="400" alt="Self-care"> <img src="images/training.png" width="400" alt="Training circuit">
@@ -281,6 +283,7 @@ Type these in the command box, or in your own client through the bridge. They ne
 | `/stop` | Stop everything |
 | `/status` | What Dragon Radar is doing |
 | `/hunt` | Hunt the creatures you ticked. `/hunt sand troll 10` hunts ten of one kind |
+| `/leader Goku` | Follow only this player's group orders: `xpo <planet>`, `ess`, `flee`. `/leader Goku pum` adds your nickname, `/leader off` stops it |
 | `/hunt newbie` | Walk to your race's newbie zone and hunt there |
 | `/go <place>` | Travel there |
 | `/go <place> on <planet> and hunt there` | Travel there from any planet, then hunt what you ticked until `/stop`. To name the creatures: `/go fire marsh on vegeta and hunt swamp beast` |

@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.36",
- "code": 36,
- "commit": "1cb97df",
- "commit_time": 1798019574,
- "notes": "/go plans its way at once: it stood about 20 seconds on the landing pad working out the last part. /take me to fire marsh on vegeta and hunt there works as a command too, and small typos such as an hunt there are understood. Androids no longer wait for a food and drink check before a trip.",
+ "name": "0.6.3-beta.37",
+ "code": 37,
+ "commit": "e6fbfb1",
+ "commit_time": 1798022382,
+ "notes": "Group leader (Auto > Triggers, or /leader Name): only the player you name can call xpo, ess or flee on the group channel. Androids no longer rest or sleep: they camp and terminate, and with full health a hunt never stops to recover. An attack that hits nothing no longer ends a hunt. In Fado, [Radar] messages no longer cut the map in half.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "2747d9c65d1c86e915fc7e02c3424ac276c0ec0ef551c9ef8ef5c91fc1037235",
-  "size": 40382546
+  "sha256": "e5b5b2c34ec2406101de6216a395baf3779a30310496bfddaebad7cf7aec7047",
+  "size": 40387682
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "fdabaa4b48ec9f58fa1be57d71a9f3b004836708daf60c74ddd04214c453ace5",
-  "size": 49437650
+  "sha256": "4becd26e161cc5e663432c4ece8ba2dd12bec85b516907cfb5dfa03d095a2ae4",
+  "size": 49454554
  }
 }
