@@ -1,0 +1,32 @@
+name: Publish release
+# Publishes the beta named in beta-latest.json as a GitHub release, so downloads are counted.
+on:
+  push:
+    branches: [main]
+    paths: [beta-latest.json, .github/workflows/release.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: release
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the files and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          code=$(jq -er '.code|numbers' beta-latest.json)
+          zip=DragonRadar-Beta-Windows.zip; apk=DragonRadar-Beta-Android.apk
+          echo "$(jq -er .zip.sha256 beta-latest.json)  $zip" | sha256sum -c -
+          echo "$(jq -er .apk.sha256 beta-latest.json)  $apk" | sha256sum -c -
+          tag="beta-$code"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "$tag is already published; left as it is."
+            exit 0
+          fi
+          { jq -r .notes beta-latest.json; echo; echo "Guide with pictures: https://github.com/$GITHUB_REPOSITORY/blob/main/GUIDE.md"; } > "$RUNNER_TEMP/notes.md"
+          gh release create "$tag" "$zip" "$apk" --target "$GITHUB_SHA" --title "Dragon Radar beta $code" --notes-file "$RUNNER_TEMP/notes.md" --latest
