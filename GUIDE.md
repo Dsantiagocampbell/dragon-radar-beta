@@ -57,7 +57,7 @@ Open **More**, then the **Sync** card, and press **Check for updates**. When a n
 4. Type `look`, then `score`. Dragon Radar now knows where you are and how strong you are.
 5. If you wear a scouter, open **Map** and press **Refresh map**. The planet appears and you are the ringed square.
 
-You do not start from nothing. The app comes with what has been learned so far: over 4,600 rooms, 7 planet maps, creatures and where they stand, shops and their stock, and 18 quests. Each update adds more, and never removes what you found yourself.
+You do not start from nothing. The app comes with what has been learned so far: over 4,600 rooms, 8 planet maps, creatures and where they stand, shops and their stock, and 18 quests. Each update adds more, and never removes what you found yourself.
 
 ---
 
@@ -171,7 +171,7 @@ Type `look` and `list` in a shop to add its stock. **Inspect this shop's gear** 
 ![The planet map](images/map.png)
 
 - **Refresh map** reads the game's own planet map. You need to wear a scouter.
-- **Tap a room**, then **Walk here**. For a room on another planet, choose the **Planet** and tap **Go there**: it works out recall, launch, flight or transport from the ways it knows.
+- **Tap a room**, or choose it under **Room by name**. The button names the room you picked; if your finger hit the one next to it, tap the right name under **Or did you mean**. Then tap **Walk to** or, for a room on another planet (choose the **Planet** first), **Go to**: it works out recall, launch, flight or transport from the ways it knows.
 - **Nearest** finds the closest shop, Peaceful room and so on.
 - **Lock room** keeps the app from walking through it. **Note** saves your own remark.
 - Dots mark what is there: bosses, quest givers, shops and people.

@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.31",
- "code": 31,
- "commit": "61f5d82",
- "commit_time": 1797999257,
- "notes": "Infravision is a buff, not an attack: it is no longer offered in the attack picker, and hunts keep it up. Hunts open each fight with the rotation you saved (an Android's Absorb had taken its place). Area attacks in a rotation wait for a room with only this hunt's creatures. A weaker character no longer trusts kills a stronger one made on the same map profile. The attack picker shows an estimate until your log has measured an attack.",
+ "name": "0.6.3-beta.32",
+ "code": 32,
+ "commit": "5dfd8f0",
+ "commit_time": 1798016147,
+ "notes": "Planet map: the Go button names the room you picked, rooms near your tap are offered by name, and you can pick a room by name. All your characters now share every map, room and creature this device knows, and Cereal's map is included. Hunts never wander toward a boss the scan shows, leave a boss's room at once, and get away before resting.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "d2ec242bce3d64a6bec8c84655a4e33cff842aa4c31128eb5d63cddfa645a87d",
-  "size": 40365188
+  "sha256": "69da6920041a00bc50dda8257127937b97f857991c2bb47a0f7d851668154cb1",
+  "size": 40372187
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "d9cede30eb13c56fdc274c9f325c1ecdb10a1a2793ce10b0d46b7e7a159ef514",
-  "size": 49401818
+  "sha256": "f2f292b4bf813c6f75822cdc3de275138f85b8ac0a9dbfa5778ee169524d63d9",
+  "size": 49403598
  }
 }
