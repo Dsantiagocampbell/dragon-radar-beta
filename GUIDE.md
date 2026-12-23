@@ -1,0 +1,321 @@
+# Dragon Radar: how to use it
+
+Dragon Radar is a fan-made client and helper for Dragonball Evolution (DBE), for Windows and Android. You play in it as in any MUD client. It also draws the map, remembers creatures, shops and quests, and can hunt, train, explore and travel for you while you watch.
+
+**New here?** Read [Install](#1-install), [First five minutes](#2-first-five-minutes) and [Staying in control](#3-staying-in-control). Look up the rest when you need it.
+
+**Something wrong, or an idea?** [Send your log with a comment](#10-tell-us-what-happened). That is what this beta is for.
+
+| | |
+|---|---|
+| [1. Install](#1-install) | [7. Map: see it, tap it, go there](#7-map-see-it-tap-it-go-there) |
+| [2. First five minutes](#2-first-five-minutes) | [8. Auto: macros, triggers, scripts](#8-auto-macros-triggers-scripts) |
+| [3. Staying in control](#3-staying-in-control) | [9. More: login, alerts, other clients](#9-more-login-alerts-other-clients) |
+| [4. Play](#4-play) | [10. Tell us what happened](#10-tell-us-what-happened) |
+| [5. Hunt](#5-hunt) | [11. Useful commands](#11-useful-commands) |
+| [6. Sensei: ask it anything](#6-sensei-ask-it-anything) | [12. Problems and answers](#12-problems-and-answers) |
+
+The pictures were taken with a practice copy of the game, so your numbers will differ.
+
+---
+
+## 1. Install
+
+### Windows
+
+1. Download **[DragonRadar-Beta-Windows.zip](https://github.com/Dsantiagocampbell/dragon-radar-beta/raw/main/DragonRadar-Beta-Windows.zip)**.
+2. Right-click it and choose **Extract All**. Do not run it from inside the zip.
+3. Open the new folder and double-click **Start Dragon Radar.bat**. The app opens in your browser.
+4. If Windows shows a blue "Windows protected your PC" box, choose **More info**, then **Run anyway**. It appears because the app is new and has no paid certificate.
+
+There is nothing else to install. Keep the browser tab open while Dragon Radar is hunting or training.
+
+### Android
+
+You need Android 8 or newer on a 64-bit phone (nearly all phones since 2017).
+
+1. On the phone, open **[DragonRadar-Beta-Android.apk](https://github.com/Dsantiagocampbell/dragon-radar-beta/raw/main/DragonRadar-Beta-Android.apk)** and let it download (47 MB).
+2. Tap the finished download. Android asks whether your browser may install apps: allow it, then go back and tap **Install**.
+3. If Play Protect says it does not know the app, choose **More details**, then **Install anyway**.
+4. Open **Dragon Radar Beta**. Allow notifications and, if asked, let it ignore battery saving. Without those, Android may close it when the screen is off.
+
+There is no iPhone version.
+
+### Updating
+
+Open **More**, then the **Sync** card, and press **Check for updates**. When a newer beta is out, press **Update now**. Your settings, maps and logs stay. No GitHub account or token is needed.
+
+---
+
+## 2. First five minutes
+
+![The app before connecting](images/start.png)
+
+1. Press **Connect** at the top.
+2. Type your character's name, press Send, then your password, as in any client. **Hide input / no history** is ticked while you log in, so the password is hidden and not remembered.
+3. Once you are in, **Login complete** ticks itself. If it does not, tick it yourself. Nothing is logged or automated before that.
+4. Type `look`, then `score`. Dragon Radar now knows where you are and how strong you are.
+5. If you wear a scouter, open **Map** and press **Refresh map**. The planet appears and you are the ringed square.
+
+You do not start from nothing. The app comes with what has been learned so far: over 4,600 rooms, 7 planet maps, creatures and where they stand, shops and their stock, and 18 quests. Each update adds more, and never removes what you found yourself.
+
+---
+
+## 3. Staying in control
+
+- **Stop** (top right, or the **Esc** key, or type `/stop`) ends everything Dragon Radar is doing.
+- **Typing a command yourself** also takes over from most things that are running.
+- Buttons marked **(LIVE)** send commands to the game. **Preview** shows the plan and sends nothing. Try Preview first.
+- **BotCheck:** if staff send one, automation stops and you get an alert. Answer it yourself. The app never answers for you.
+- **Stay at your keyboard or phone.** Follow DBE's own botting rules (`help botting` in the game). The app will not use public channels, mine ore or bid in auctions for you.
+- It never picks a fight with another player, and its hunts never attack bosses, shopkeepers or quest givers.
+
+---
+
+## 4. Play
+
+![Playing on Windows](images/play.png)
+
+| Part | What it does |
+|---|---|
+| Top bar | Your power level, and what Dragon Radar is doing right now |
+| Black screen | The game. **Screen size** makes the text area bigger, **Fullscreen MUD** hides everything else |
+| Command box | Type and press Enter. Up and down bring back earlier commands, **Tab** takes a suggestion |
+| Arrow keys | Walk, when the command box is empty |
+| **Move** pad and **Joysticks** | Walk by tapping or dragging, handy on a phone |
+| Magnifying glass | Find any card or setting by name |
+
+Typing shortcuts: `#3n2e` walks three north and two east, and `look;score` sends both.
+
+On the phone, the same six tabs are along the bottom:
+
+<img src="images/phone-play.png" width="260" alt="Playing on a phone"> <img src="images/phone-hunt.png" width="260" alt="Choosing a hunt on a phone"> <img src="images/phone-map.png" width="260" alt="The map on a phone">
+
+---
+
+## 5. Hunt
+
+### Your first hunt
+
+1. Go to the area you want to hunt in and type `look`.
+2. Open **Hunt**, then **Hunt: fight approved creatures**, and press **Where I am**.
+3. Tick the creatures you want. Only ticked ones are fought. **Tick the best 5 in these zones** chooses for you.
+4. Set **Kills**, **Rest below %** and **Flee at %**. Start with 5 kills until you trust it.
+5. Press **Preview**, then **Hunt (LIVE)**.
+
+![Choosing creatures](images/hunt-pick.png)
+
+**Not sure where to hunt?** The orange box is Sensei's suggestion for your level. **Use Sensei's pick** fills everything in, and **Why?** explains the choice. Or tick **Let Sensei choose what to hunt**, and it tries creatures and keeps the ones worth your time.
+
+### How it fights
+
+![Where, how to fight, loot](images/hunt-fight.png)
+
+| Setting | Choices |
+|---|---|
+| **Where** | Right where you stand, from a Peaceful room, or Castle Vegeta (Super Saiyan only) |
+| **How to fight** | Clear whole rooms (AOE mode), area attack on packs, one at a time, or melee |
+| **Loot** | Every kill, only in hunts, only your own kills, or never |
+| **Keep going until I stop it** | When worn out it recalls, drinks, sleeps and walks back. No time limit |
+
+Choices follow your race: a Saiyan sees Final Flash and Final Shine, other races see their own attacks.
+
+![A hunt running](images/hunting.png)
+
+### More options
+
+Your attack order, buffs to keep up, melee skills, fighting back when something attacks you, flying, Zanzoken, and picking up essences. Leave a box empty and Dragon Radar uses what your character has learned.
+
+<img src="images/hunt-options.png" width="520" alt="More hunt options">
+
+### The other cards on this tab
+
+- **Leveling guide:** the best spots, measured from your own kills.
+- **Sensei plays:** it hunts, rests, trains and explores by itself. **Train strength** raises Upper and Lower Body. **Sparring check** tells you whether you are ready to spar.
+- **Low-PL flee trigger:** sends FLEE once when your power level falls too low in a fight. Fleeing can fail, so keep watching.
+- **Quests:** every quest an NPC told you about: who, where, what they want. **Do this quest** walks there and does the parts it knows.
+- **Training Academy:** for a brand-new character. Sensei walks the whole newbie tutorial.
+
+<img src="images/autopilot.png" width="440" alt="Sensei plays"> <img src="images/quests.png" width="380" alt="Quests">
+
+<img src="images/academy.png" width="440" alt="Training Academy">
+
+---
+
+## 6. Sensei: ask it anything
+
+![Asking Sensei](images/sensei.png)
+
+Open **Sensei**, type a question and press **Ask Sensei**. It answers from your own maps, shops and logs, the DBE wiki and the game's help. Try:
+
+- `where can I buy a Shimmering Katana?`
+- `where should I level?`
+- `how do I get to Castle Vegeta?`
+- `what does help kaioken say?`
+
+These need no download. For open questions you can add a free AI model that runs on your own device: on the phone, **Sensei options** then **Free on-device Sensei** (790 MB or 1.6 GB, use Wi-Fi). On a PC, install [Ollama](https://ollama.com) and pick a model under **Sensei options**. Model answers can be wrong, so check them.
+
+**Library** has the wiki, plus two searchable lists:
+
+<img src="images/shops.png" width="400" alt="Shops and prices"> <img src="images/people.png" width="400" alt="People and NPCs">
+
+Type `look` and `list` in a shop to add its stock. **Inspect this shop's gear** reads the stats of everything you can wear. It never buys.
+
+---
+
+## 7. Map: see it, tap it, go there
+
+![The planet map](images/map.png)
+
+- **Refresh map** reads the game's own planet map. You need to wear a scouter.
+- **Tap a room**, then **Walk here**. For a room on another planet, choose the **Planet** and tap **Go there**: it works out recall, launch, flight or transport from the ways it knows.
+- **Nearest** finds the closest shop, Peaceful room and so on.
+- **Lock room** keeps the app from walking through it. **Note** saves your own remark.
+- Dots mark what is there: bosses, quest givers, shops and people.
+
+You can also type it: `/go Capsule Corporation`, or `/near shop go`.
+
+**Explore and map** walks to rooms you have not seen, writes them down and stops at your limits. It never fights. **Routes** walks to a room or a list of stops and back. **Observed creatures and loot** and **Map coverage by planet** show what is known so far.
+
+<img src="images/explore.png" width="440" alt="Explore"> <img src="images/routes.png" width="440" alt="Routes">
+
+---
+
+## 8. Auto: macros, triggers, scripts
+
+Choose one under **What**. **Preview** is ticked at first: untick it when you want commands to be sent.
+
+| Kind | Use it for | Example |
+|---|---|---|
+| **Macro** | A button that sends 1 to 4 commands | `sleep` / `@wait 5` / `wake` |
+| **Trigger** | Something to do when a game line shows | When `The * is closed.` shows, send `open *` |
+| **Routine** | A list that repeats | `@repeat 5`, `look`, `@wait 2`, `@end` |
+| **Script** | Small Python programs | `send('kill rat')`, then `expect('is dead', 20)` |
+
+<img src="images/macros.png" width="400" alt="Macros"> <img src="images/triggers.png" width="400" alt="Triggers">
+
+**Make a trigger:** press **Pick a game line** and tap a line the game just showed. Put `*` where the words change. Write the commands, press **Save trigger**, try it with **Test trigger match**, then tick **Arm triggers for this session**.
+
+**Ready-made ones:** open **Recommended triggers**, or **Community triggers**: 127 triggers **written and shared by ThanatosKeres** ([pastebin.com/u/ThanatosKeres](https://pastebin.com/u/ThanatosKeres)). Tick **Only ones Dragon Radar can run** to see the ones that work here.
+
+<img src="images/community-triggers.png" width="400" alt="Community triggers by ThanatosKeres">
+
+<img src="images/routines.png" width="400" alt="Routines"> <img src="images/scripts.png" width="400" alt="Scripts">
+
+**Self-care** eats, drinks and rests. **Training circuit** does pushups, situps and jogging, with breaks to recover.
+
+<img src="images/self-care.png" width="400" alt="Self-care"> <img src="images/training.png" width="400" alt="Training circuit">
+
+---
+
+## 9. More: login, alerts, other clients
+
+**Saved character login.** Saves your name and password in Windows Credential Manager, or in Android's Keystore on a phone. They never leave the device, and never go in a log. The app can then log you back in after a dropped connection.
+
+<img src="images/saved-login.png" width="480" alt="Saved login">
+
+**Play in Fado, or another MUD client.** Turn the bridge on, then point your client at `127.0.0.1`, port `4000`. You play there as usual, and `/hunt`, `/go`, `/sensei` and `/help` work inside it.
+
+<img src="images/other-client.png" width="480" alt="Bridge to another client">
+
+**Scouter alerts.** A sound or notification for tells, your name, and level-ups.
+
+<img src="images/alerts.png" width="480" alt="Alerts">
+
+**Game log.** Everything the game showed you, kept on your device. **Download game log** gives you a copy you can read.
+
+<img src="images/game-log.png" width="480" alt="Game log">
+
+**Sync.** Optional, for people with two devices. It shares maps, notes and routines between them through a *private* GitHub repository of your own. With sync on, a copy of your game log also goes to that private repository of yours once a day (`/uploadlog off` stops it). Testers can leave this alone and only use **Check for updates** here.
+
+<img src="images/sync.png" width="480" alt="Sync and updates">
+
+<img src="images/credits.png" width="480" alt="Credits">
+
+**Also here:** Fight recorder (saves three minutes of one fight), Session activity, Getting started, Credits, and Display (compact view).
+
+---
+
+## 10. Tell us what happened
+
+**Please send a log with every problem and every idea.** It shows us exactly what the game said and what the app did, which a description alone cannot.
+
+<img src="images/send-log.png" width="480" alt="Send game log">
+
+1. Open **More**, then **Send game log**. Do it soon after it happened: the file covers the last 2 days.
+2. Write a comment:
+   - **What happened**, and about what time
+   - **What you expected**
+   - Your character's race and level, and PC or phone
+   - For an idea: what you were doing, and what would have made it better
+3. Press **Save log to a file**. It goes to your Downloads folder (on a phone: Download/DragonRadar).
+4. Post that file in the beta channel on Discord.
+
+**If you were given a tester token,** paste it once under **Tester log token** and press **Save tester log upload**. From then on just press **Send game log**. Never post the token anywhere.
+
+**Example of a good comment:** *"8:15 pm, Saiyan, level 4000, PC. The hunt stopped after one kill in Forbidden Desert. I expected it to go on to 10."*
+
+### Who can read it
+
+Only the beta team. The log and your comment are locked (encrypted) on your device before they are saved or sent, and only the team's key opens them. The file looks like scrambled text to everyone else, including you. To read your own log, use **Game log**, **Download game log**.
+
+| In the log | Left out |
+|---|---|
+| What the game showed, commands you typed, character names, what people say in the room | Your login and password, your device's name, and tells, whispers and chat channels (in a saved file, as long as that box stays ticked) |
+
+Nothing is sent until you press the button. Please do not type a password into the comment.
+
+---
+
+## 11. Useful commands
+
+Type these in the command box, or in your own client through the bridge. They never reach the game.
+
+| Command | What it does |
+|---|---|
+| `/help` | The full list |
+| `/stop` | Stop everything |
+| `/status` | What Dragon Radar is doing |
+| `/hunt` | Hunt the creatures you ticked. `/hunt sand troll 10` hunts ten of one kind |
+| `/hunt newbie` | Walk to your race's newbie zone and hunt there |
+| `/go <place>` | Travel there |
+| `/near shop go` | Walk to the nearest shop |
+| `/where <thing>` | Where it was seen |
+| `/lookup <name>` | A boss or item: where, level, stats, drops |
+| `/npcs <name>` | Where a trainer, shopkeeper or quest giver stands |
+| `/level` | Best places to level |
+| `/quests` | Your quests |
+| `/buffs off` | Hunts stop using buffs (`on` brings them back) |
+| `/debrief` | This session: experience, kills, zenni |
+| `/race` | What applies to your race and what does not |
+| `/update` | Your version, and whether a newer one is out |
+
+---
+
+## 12. Problems and answers
+
+**The app did not open (Windows).** Make sure you extracted the zip first. If it still fails, post `server.log` from `%LOCALAPPDATA%\DragonRadar` in the beta channel (paste that path into File Explorer).
+
+**Buttons do nothing.** Check that **Login complete** is ticked, then type `look` and `score`. For macros, triggers and routines, check whether **Preview** is still ticked.
+
+**The map is empty or shows the wrong place.** Wear a scouter, type `look`, then press **Refresh map**.
+
+**The creature list is for the wrong area.** Type `look`, then press **Where I am**.
+
+**The phone stops when the screen is off.** In Android settings, open Apps, Dragon Radar Beta, Battery, and choose **Unrestricted**.
+
+**The phone says "App not installed".** Free some space and try again. If it still happens, tell us your phone model.
+
+**How do I remove it?** On a PC, delete the folder you extracted, and `%LOCALAPPDATA%\DragonRadar` if you also want your data gone. Forget your saved login first (**More**, **Saved character login**). On a phone, uninstall it as usual.
+
+---
+
+## Credits
+
+- **Community triggers:** written and shared by **ThanatosKeres** ([pastebin.com/u/ThanatosKeres](https://pastebin.com/u/ThanatosKeres)). Thank you!
+- **Tier bosses, loot and shop stock:** the players who keep the "DBE Tier Bosses & Loot" sheet on the DBE Discord.
+- **Game help:** the writers of the [DBE wiki](http://dbe.wikidot.com) and the game's own help files.
+- **Ideas for maps, triggers and scripts:** the [MUSHclient](https://github.com/nickgammon/mushclient) and [Mudlet](https://github.com/Mudlet/Mudlet) projects.
+- **Dragonball Evolution:** its staff and builders.
+
+Dragon Radar is made by a player. It is not made or endorsed by the DBE staff.

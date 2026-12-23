@@ -1,45 +1,55 @@
 # Dragon Radar (beta)
 
-A client and helper for Dragon Ball Evolution (DBE), for Windows.
+A fan-made client and helper for Dragonball Evolution (DBE), for **Windows** and **Android**. Play the game in it, see the planet map, look up creatures, shops and quests, and let it hunt, train, explore and travel while you watch.
 
 ## Download
 
-**[DragonRadar-Beta-Windows.zip](https://github.com/Dsantiagocampbell/dragon-radar-beta/raw/main/DragonRadar-Beta-Windows.zip)** (beta 28, 2026-12-22). From this one on, **Check for updates** and **Update now** in the app keep it current.
+Beta 29, 2026-12-23
 
-1. Unzip it anywhere (for example your Documents folder).
-2. Double-click **Start Dragon Radar.bat**. Your browser opens the app.
-3. Log in to the game inside the app.
+| | |
+|---|---|
+| **Windows** | **[DragonRadar-Beta-Windows.zip](https://github.com/Dsantiagocampbell/dragon-radar-beta/raw/main/DragonRadar-Beta-Windows.zip)** (extract it, then double-click *Start Dragon Radar.bat*) |
+| **Android 8 or newer** | **[DragonRadar-Beta-Android.apk](https://github.com/Dsantiagocampbell/dragon-radar-beta/raw/main/DragonRadar-Beta-Android.apk)** (open it on the phone and allow your browser to install it) |
 
-It brings its own Python, so there is nothing else to install. Windows may warn that the file is from the internet: choose **More info**, then **Run anyway**.
+Later versions come through the app: **More**, **Sync**, **Check for updates**. No account or token is needed.
+
+## **[Read the guide, with pictures](GUIDE.md)**
+
+Installing, your first hunt, the map, Sensei, triggers, and what to do when something goes wrong.
+
+![Dragon Radar](images/map.png)
+
+## Please send your log
+
+With every problem **and** every recommendation:
+
+1. In the app, open **More**, then **Send game log**.
+2. Write what happened, about when, and what you expected. For an idea, write what would make it better.
+3. Press **Save log to a file** and post the file in the beta channel on Discord.
+
+The log is locked on your device before it is saved or sent, and only the beta team can open it. [More about this](GUIDE.md#10-tell-us-what-happened).
 
 ## Your privacy
 
-- Your game login is kept in Windows Credential Manager on your own PC. It is never written to logs and never uploaded.
-- The app only listens on your own PC (127.0.0.1).
-- Your data stays in `%LOCALAPPDATA%\DragonRadar`.
-- Game logs leave your PC only if you save and share one, or set up log upload (both below).
+- Your game login stays in Windows Credential Manager or Android's Keystore on your own device. It is never in a log.
+- Nothing is sent to this page until you press the button.
+- The app is only reachable from your own device (127.0.0.1). Your data stays there: on Windows in `%LOCALAPPDATA%\DragonRadar`.
+- Beta 28 and older sent logs to this page unlocked. Update before you send one.
 
-## Report a problem
+## Please play fair
 
-1. In the app, open **More**, then **Send game log**.
-2. Write what happened, what you expected, and about when.
-3. Press **Save log to a file**. It saves the last 2 days, with your comment on top, to your Downloads folder.
-4. Send that file to the beta testers' Discord.
+Stay at your keyboard, follow DBE's botting rules (`help botting`), and answer a BotCheck yourself. The app stops when one arrives.
 
-The file holds what the game showed you, including character names and what people say in the room, and the commands you typed. Tells, whispers and chat channels are left out as long as that box stays ticked. If you would rather not post it in a channel, send it privately.
+## Credits
 
-### If you were given a tester token
+- **Community triggers:** written and shared by **ThanatosKeres** ([pastebin.com/u/ThanatosKeres](https://pastebin.com/u/ThanatosKeres)). Thank you!
+- **Tier bosses, loot and shop stock:** the players who keep the "DBE Tier Bosses & Loot" sheet on the DBE Discord.
+- **Game help:** the [DBE wiki](http://dbe.wikidot.com) writers and the game's own help files.
+- **Ideas:** [MUSHclient](https://github.com/nickgammon/mushclient) and [Mudlet](https://github.com/Mudlet/Mudlet).
 
-1. In the app, open **More**, then **Send game log**. The repository is already filled in.
-2. Paste the token under **Tester log token** and press **Save tester log upload**.
-3. From then on, write your comment and press **Send game log**. No file to hand over.
+Not made or endorsed by the DBE staff.
 
-**These logs are public.** Each one becomes an issue on this page that anyone can read. Tells, whispers, chat channels, your game login and your computer's name are left out, but what people say in a room, character names and the commands you typed are in it. Nothing is sent until you press the button. If you would rather not post in public, use **Save log to a file** instead.
+## Checksums (SHA-256)
 
-Never post the token anywhere. **Remove** on the same card deletes it from your PC.
-
-## Problems
-
-If it will not start, send the file `%LOCALAPPDATA%\DragonRadar\server.log` to the beta testers' Discord.
-
-SHA-256 of the zip: `181593c24ad65f056e8b0c99d0aa79cadb8368171b7c21dd222b858d057964ca`
+- Zip: `e88f507a3e36dfe772b8d3809cc636849c821ea391ce31b7cd5310870f127e08`
+- APK: `20e06b2ec24234bb979c8c09593521162ebc3ba838b2202562c3da6343f1ea5d`

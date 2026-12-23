@@ -1,12 +1,18 @@
 {
- "name": "0.6.3-beta.28",
- "code": 28,
- "commit": "fb91532",
- "commit_time": 1797982648,
- "notes": "Every shopkeeper is named (all 75 saved shops) and people have their own list. AOE hunts scout creatures with no reading before the first cast. New button in a shop: Inspect this shop's gear (it only looks, never buys). Inspected items now keep damage, hitroll and damroll and reach your other devices.",
+ "name": "0.6.3-beta.29",
+ "code": 29,
+ "commit": "3b385a6",
+ "commit_time": 1797985116,
+ "notes": "First Android beta. New installs start with the map, creatures, shops and quests learned so far. Game logs are locked on your device before they are sent: only the beta team can open them. Planet maps read from different starting rooms now join. Hunt: Where I am works right after login. Credits, with thanks to ThanatosKeres for the community triggers. New guide with pictures on the beta page.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "181593c24ad65f056e8b0c99d0aa79cadb8368171b7c21dd222b858d057964ca",
-  "size": 38384655
+  "sha256": "e88f507a3e36dfe772b8d3809cc636849c821ea391ce31b7cd5310870f127e08",
+  "size": 40347458
+ },
+ "apk": {
+  "ref": "main",
+  "path": "DragonRadar-Beta-Android.apk",
+  "sha256": "20e06b2ec24234bb979c8c09593521162ebc3ba838b2202562c3da6343f1ea5d",
+  "size": 49351642
  }
 }
