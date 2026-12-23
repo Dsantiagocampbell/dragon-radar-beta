@@ -170,7 +170,8 @@ Type `look` and `list` in a shop to add its stock. **Inspect this shop's gear** 
 
 ![The planet map](images/map.png)
 
-- **Refresh map** reads the game's own planet map. You need to wear a scouter.
+- **Refresh map** reads the game's own planet map. You need to wear a scouter. The scouter needs about 5 minutes between readings; tap once and the app reads the map when it is ready.
+- **Find me** shows where you are, and looks around first when the app does not know.
 - **Tap a room**, or choose it under **Room by name**. The button names the room you picked; if your finger hit the one next to it, tap the right name under **Or did you mean**. Then tap **Walk to** or, for a room on another planet (choose the **Planet** first), **Go to**: it works out recall, launch, flight or transport from the ways it knows.
 - **Nearest** finds the closest shop, Peaceful room and so on.
 - **Lock room** keeps the app from walking through it. **Note** saves your own remark.

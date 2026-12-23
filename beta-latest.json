@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.32",
- "code": 32,
- "commit": "5dfd8f0",
- "commit_time": 1798016147,
- "notes": "Planet map: the Go button names the room you picked, rooms near your tap are offered by name, and you can pick a room by name. All your characters now share every map, room and creature this device knows, and Cereal's map is included. Hunts never wander toward a boss the scan shows, leave a boss's room at once, and get away before resting.",
+ "name": "0.6.3-beta.33",
+ "code": 33,
+ "commit": "45be33c",
+ "commit_time": 1798017256,
+ "notes": "The planet map is there again right after an update: the app looks once to learn where you are, keeps a map extend read before that, and always shows a map. Find me looks around when your place is not known. Refresh map says when your scouter is recharging and reads the map once it is ready. Hunts are quicker: a corpse the game already emptied is not searched again.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "69da6920041a00bc50dda8257127937b97f857991c2bb47a0f7d851668154cb1",
-  "size": 40372187
+  "sha256": "67cd88dbf0c5f53a64ebf1677ae1b678a15bb4bd774b42b2608856e4da848f2b",
+  "size": 40375035
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "f2f292b4bf813c6f75822cdc3de275138f85b8ac0a9dbfa5778ee169524d63d9",
-  "size": 49403598
+  "sha256": "094c6ba391204edc18d4b6f231336cbe4dedb17c3dfb8147d9bcb358029c8a43",
+  "size": 49421198
  }
 }
