@@ -97,6 +97,8 @@ On the phone, the same six tabs are along the bottom:
 
 ### Your first hunt
 
+New to the game, or not sure where to go? Start with the [Leveling guide](#leveling-guide-where-you-level-fastest).
+
 1. Go to the area you want to hunt in and type `look`.
 2. Open **Hunt**, then **Hunt: fight approved creatures**, and press **Where I am**.
 3. Tick the creatures you want. Only ticked ones are fought. **Tick the best 5 in these zones** chooses for you.
@@ -105,7 +107,26 @@ On the phone, the same six tabs are along the bottom:
 
 ![Choosing creatures](images/hunt-pick.png)
 
-**Not sure where to hunt?** The orange box is Sensei's suggestion for your level. **Use Sensei's pick** fills everything in, and **Why?** explains the choice. Or tick **Let Sensei choose what to hunt**, and it tries creatures and keeps the ones worth your time.
+**Not sure where to hunt?** The orange box is Sensei's suggestion for your level. **Use Sensei's pick** fills everything in, and **Why, and other places** opens the Leveling guide. Or tick **Let Sensei choose what to hunt**, and it tries creatures and keeps the ones worth your time.
+
+A creature marked **not seen since** a date has left, usually with an old event. It is not suggested or counted any more.
+
+### Leveling guide: where you level fastest
+
+The first card on the **Hunt** tab, and `/level` in the command box. It is made for the character you are playing, so type `score` once after you log in.
+
+<img src="images/leveling-guide.png" width="560" alt="Leveling guide">
+
+- **Up to five places**, those you can go to first. Each shows the experience a minute, how long a level takes, what to fight, how far it is, and what to be careful of.
+- **Go and hunt there** travels to the place and hunts until you press **Stop**. In the place itself the button is **Hunt here**. A trip to another planet can cost a ship fare.
+- **Tick these** only ticks the creatures, so you can start the hunt yourself.
+- **Start here** appears below level 1,000: your race's newbie zone, with a button that walks there.
+- **Event creatures** appears while the season runs: what one kill is worth to you, a button that looks for them, and one that turns on [Kill on sight](#kill-on-sight).
+- **Coming up** shows your next goal, transformation and gear, with the time to each. Set a goal with `/goal level 10000`; type `learn` once so it knows your transformations.
+
+Before your first kills it lists places to try. A creature nobody has fought or read with a scouter gets a warning instead of a button, because its strength is not known.
+
+The numbers come from your own kills and the time they really took, at the experience multiplier of now. A `~` marks an estimate. After a few kills in a new place, press **Refresh**.
 
 ### How it fights
 
@@ -136,7 +157,6 @@ A creature that killed you, or hurt you badly, is left out of hunts. Kill it thr
 
 ### The other cards on this tab
 
-- **Leveling guide:** the best spots, measured from your own kills.
 - **Sensei plays:** it hunts, rests, trains and explores by itself. **Train strength** raises Upper and Lower Body. **Sparring check** tells you whether you are ready to spar.
 - **Low-PL flee trigger:** sends FLEE once when your power level falls too low in a fight. Fleeing can fail, so keep watching.
 - **Quests:** every quest an NPC told you about: who, where, what they want. **Do this quest** walks there and does the parts it knows.
@@ -206,7 +226,19 @@ Choose one under **What**. **Preview** is ticked at first: untick it when you wa
 
 **Make a trigger:** press **Pick a game line** and tap a line the game just showed. Put `*` where the words change. Write the commands, press **Save trigger**, try it with **Test trigger match**, then tick **Arm triggers for this session**.
 
-**Kill on sight** (top of Triggers, or `/onsight`): list creatures, and Dragon Radar attacks one with your attack rotation when it is in the room you walk into, or walks in. **Add the event creatures** fills in the season's: Sentient Snow Flurry, Festive Citizen, Happy Snowman, Santa's Helper Elf and Five Wise Men. Then tick **Kill on sight**. It never attacks players, bosses or creatures too strong for you, and nothing in Peaceful rooms, under half your power level, or after ten minutes without a command from you. Typing takes over; **Stop** turns it off until you tick it again. `/hunt event` goes looking for the event creatures with sense.
+### Kill on sight
+
+At the top of **Triggers**, or `/onsight`.
+
+<img src="images/kill-on-sight.png" width="560" alt="Kill on sight">
+
+List creatures, and Dragon Radar attacks one with your attack rotation when it is in the room you walk into, or walks in. **Add the event creatures** fills in the season's: Sentient Snow Flurry, Festive Citizen, Happy Snowman, Santa's Helper Elf and Five Wise Men. Then tick **Kill on sight**. It never attacks players, bosses or creatures too strong for you, and nothing in Peaceful rooms, under half your power level, or after ten minutes without a command from you. Typing takes over; **Stop** turns it off until you tick it again.
+
+To go looking for them instead of waiting to meet one, type `/hunt event`: it senses each kind, walks where sense points, and fights. The answers look like this:
+
+<img src="images/command-event.png" width="640" alt="The onsight and hunt event commands">
+
+### Ready-made triggers, routines and scripts
 
 **Ready-made ones:** open **Recommended triggers**, or **Community triggers**: 127 triggers **written and shared by ThanatosKeres** ([pastebin.com/u/ThanatosKeres](https://pastebin.com/u/ThanatosKeres)). Tick **Only ones Dragon Radar can run** to see the ones that work here.
 
@@ -284,34 +316,97 @@ Nothing is sent until you press the button. Please do not type a password into t
 
 ## 11. Useful commands
 
-Type these in the command box, or in your own client through the bridge. They never reach the game.
+Type these in the command box, or in your own client through the bridge. They start with `/` and never reach the game. `/help` lists all of them; these are the ones most people use.
+
+<img src="images/command-find.png" width="640" alt="Commands and their answers">
+
+### Always
 
 | Command | What it does |
 |---|---|
 | `/help` | The full list |
 | `/stop` | Stop everything |
 | `/status` | What Dragon Radar is doing |
+| `/sensei <question>` | Ask Sensei without leaving the game screen |
+| `/update` | Your version, and whether a newer one is out |
+| `/uploadlog it got lost on Vegeta` | Send your game log now with a comment (it needs a tester token; see [section 10](#10-tell-us-what-happened)) |
+
+### Leveling and hunting
+
+| Command | What it does |
+|---|---|
+| `/level` | The [Leveling guide](#leveling-guide-where-you-level-fastest): where you level fastest now |
 | `/hunt` | Hunt the creatures you ticked. `/hunt sand troll 10` hunts ten of one kind |
-| `/leader Goku` | Follow only this player's group orders: `xpo <planet>`, `ess`, `flee`. `/leader Goku pum` adds your nickname, `/leader off` stops it |
 | `/hunt newbie` | Walk to your race's newbie zone and hunt there |
+| `/hunt event` | Look for the season's event creatures with sense, and fight them |
+| `/hunt sense swamp beast on vegeta` | The same for any creature, on any planet you can reach |
+| `/onsight event` | [Kill on sight](#kill-on-sight) for the event creatures. `/onsight sand troll, cobra` makes your own list; `/onsight on`, `/onsight off` |
+| `/grind sand troll` | Hunt where you stand until `/stop`, resting at recall and walking back |
+| `/hunt aoe` | Clear whole rooms with your race's area attack |
+| `/next` | One attack on the next creature here that you ticked |
+| `/fightback creatures` | Fight back only creatures. `on` includes a player who attacks you, `off` leaves it all to you |
+| `/debrief` | This session: experience, kills, zenni |
+| `/report` | Today and yesterday: experience, kills, deaths, stops |
+| `/goal level 10000` | Set a goal. `/goals` shows them with the time to each |
+
+### How hunts fight
+
+| Command | What it does |
+|---|---|
+| `/style aoe` | Clear whole rooms. Also `packs`, `single` and `melee` |
+| `/attacks smart` | Use the cheapest of your attacks that finishes the creature. `/attacks order` always keeps your order |
+| `/packs off` | Stay in a fight with several strong creatures (`on` brings the safety back) |
+| `/buffs off` | Stop using buffs (`on` brings them back) |
+| `/loot own` | Loot only your own kills. Also `on`, `hunts` and `never` |
+| `/skills auto` | Choose the melee skills by itself. `/skills roundhouse sweep` sets your own |
+
+### Travel and the map
+
+| Command | What it does |
+|---|---|
 | `/go <place>` | Travel there |
 | `/go <place> on <planet> and hunt there` | Travel there from any planet, then hunt what you ticked until `/stop`. To name the creatures: `/go fire marsh on vegeta and hunt swamp beast` |
-| `/near shop go` | Walk to the nearest shop |
-| `/inspect` | Read the stats of the gear in the shop you stand in. `/inspect planet` visits every shop there with unread gear, `/inspect bag` reads what you wear and carry, `/inspect list` shows it |
-| `/packs off` | Hunts stay in a fight with several strong creatures (`on` brings the safety back) |
-| `/attacks smart` | Hunts use the cheapest of your attacks that finishes the creature. `/attacks order` always keeps your order |
+| `/near shop go` | Walk to the nearest shop. Also `transport`, `blacksmith` and more; without `go` it only tells you |
+| `/spots` | The nearest rooms to rest in |
+| `/seek <name>` | Walk where sense points until the creature or person is in the room |
+| `/explore 40` | Explore 40 new rooms of this planet |
+| `/skymap` | Launch and survey the sky, to learn where you can land |
+| `/path start` | Record a walk. `/path save farm`, then `/path run farm` or `/path back farm` |
+| `/pace 1` | Seconds between steps |
+
+### Finding things
+
+| Command | What it does |
+|---|---|
 | `/where <thing>` | Where it was seen |
 | `/lookup <name>` | A boss or item: where, level, stats, drops |
 | `/npcs <name>` | Where a trainer, shopkeeper or quest giver stands |
-| `/level` | Best places to level |
-| `/quests` | Your quests |
-| `/buffs off` | Hunts stop using buffs (`on` brings them back) |
-| `/debrief` | This session: experience, kills, zenni |
+| `/quests` | Your quests. `/quest <giver>` does the parts it knows |
+| `/inspect` | Read the stats of the gear in the shop you stand in. `/inspect planet` visits every shop there with unread gear, `/inspect bag` reads what you wear and carry, `/inspect list` shows it |
+| `/log <words>` | Search your game log |
+
+### Your character and the game
+
+| Command | What it does |
+|---|---|
+| `/race` | What applies to your race and what does not |
 | `/event` | The event that is on: what earns its points, its quest, and which targets are bosses |
 | `/exp` | The experience multiplier now, and how hunting places are compared with it |
 | `/potential` | What your unlocked potential does |
-| `/race` | What applies to your race and what does not |
-| `/update` | Your version, and whether a newer one is out |
+| `/gear` | Gear that needs a higher level, and where you keep it |
+| `/spar` | Whether you are ready to spar. `/spar done` shows what it gave you |
+| `/strength` | Train Upper and Lower Body, with breaks to eat, drink and rest |
+| `/academy` | Walk a new character through the Training Academy |
+
+### Groups, messages and your screen
+
+| Command | What it does |
+|---|---|
+| `/leader Goku` | Follow only this player's group orders: `xpo <planet>`, `ess`, `flee`. `/leader Goku pum` adds your nickname, `/leader off` stops it |
+| `/inbox` | Messages players sent you. `/reply 1 thanks` answers the first |
+| `/alias ff = final %1` | Then `ff rat` sends `final rat` |
+| `/highlight essence = yellow` | Color matching lines. `/gag <words>` hides them |
+| `/triggers on` | Arm your triggers. `off` disarms them |
 
 ---
 

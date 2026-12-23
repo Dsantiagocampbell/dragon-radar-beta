@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.41",
- "code": 41,
- "commit": "dc24dce",
- "commit_time": 1798029437,
- "notes": "New: Kill on sight (Auto > Triggers, or /onsight). List creatures and Dragon Radar attacks them with your attack rotation when one is in the room you walk into, or walks in. The event creatures are one tap: Sentient Snow Flurry, Festive Citizen, Happy Snowman, Santa's Helper Elf, Five Wise Men. Never players, bosses or creatures too strong for you; not in Peaceful rooms or under half PL; typing takes over; Stop turns it off. Hunts take the list along, and /hunt event looks for them by sense. Fixed: a trigger's own macro is named after what it sends; fight-back stopped after the first kill in rooms the map does not know; an old room could be read as a new Look; the corpse note no longer appears for event creatures.",
+ "name": "0.6.3-beta.42",
+ "code": 42,
+ "commit": "61e1f1d",
+ "commit_time": 1798032165,
+ "notes": "The Leveling guide is new: its own card on the Hunt tab, and /level. For the character you are playing it lists the places that pay best, how long a level takes there, what to fight and what to be careful of, with buttons to go and hunt there. It also shows event creatures, your race's newbie zone below level 1,000, and what your next levels bring. Creatures that left the game with an old event are no longer suggested or counted. Cooler counts as a boss and is never hunted.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "da5afd4f9d0fabc4d59e3ba26ea5fba4746706b615dcd35d9f89fb33e3439aab",
-  "size": 40417051
+  "sha256": "9f39fe2fc60a4559e66f29a6b865ec87ccb044a7a38abefee53322b96ebf09fe",
+  "size": 40424822
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "91f7b358a19c15e8a5e3179344a01b2e62e8304d4c44315a9fb917c59ad680a2",
-  "size": 49521858
+  "sha256": "dbdc52ed017a33b11a12f9f896ffb30abf1e34d6d751b10c1032d9c36c60fc4f",
+  "size": 49539666
  }
 }
