@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.45",
- "code": 45,
- "commit": "eeee57b",
- "commit_time": 1798047505,
- "notes": "Quest givers such as the Icer Warden are off the Hunt list, and hunts never target them; ticks saved before drop out. The attack boxes show only what your own character can learn (an Icer saw a Saiyan's four). /autolearn detect karma (or any skill in your learn table) saves learning points for that skill first. Frozen Steaks and other known foods count as food: eaten when hungry, and picked up near your recall. A hunt in a place with no known way back from recall rests on the spot instead of recalling. Danger warnings name the creature that is really there.",
+ "name": "0.6.3-beta.46",
+ "code": 46,
+ "commit": "30bbb46",
+ "commit_time": 1798048783,
+ "notes": "/go dead zone now knows the whole way, from any planet: the ship to Earth, Korin's Tower, up through the air (it takes off by itself), Kami's Lookout, the Red Slit in the Sky and in. /go kami's lookout and /go korin's room work too. Rooms you walk by sense now count for routes and your map. Go on the map also works from a room the planet map does not draw, such as the Subzero Spaceport waiting room. Skinny Icers in the Polar Arena, and other creatures the app read past, can now be ticked and hunted. The Angry Icer is a quest giver, never a target.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "6e6c92b8b0563a030ac0e1e0801a07c389c13bfddb52456e7fc3bdd6cc522065",
-  "size": 40439684
+  "sha256": "e9fb14234ef3266e37313365856fd047829c4265d8e8549c9bfc91fa029ff44d",
+  "size": 40443047
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "b616cc0f0ba1e49e6406a0dc76bdbe270b877cc38bbbb5d520f5950d47ff48eb",
-  "size": 49572482
+  "sha256": "7f33d275a4016ec562abd789e7193306f2c7537745bef818709b3b1994c81346",
+  "size": 49588822
  }
 }

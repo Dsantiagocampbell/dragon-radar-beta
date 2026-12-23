@@ -217,7 +217,7 @@ Type `look` and `list` in a shop to add its stock. **Inspect this shop's gear** 
 - **Lock room** keeps the app from walking through it. **Note** saves your own remark.
 - Dots mark what is there: bosses, quest givers, shops and people.
 
-You can also type it: `/go Capsule Corporation`, or `/near shop go`.
+You can also type it: `/go Capsule Corporation`, or `/near shop go`. A trip can cross planets and fly where it has to: `/go dead zone` takes the ship to Earth, climbs Korin's Tower, takes off, and goes on past Kami's Lookout. The creatures there are very strong, so check them with your scouter first.
 
 **Explore and map** walks to rooms you have not seen, writes them down and stops at your limits. It never fights. **Routes** walks to a room or a list of stops and back. **Observed creatures and loot** and **Map coverage by planet** show what is known so far.
 
