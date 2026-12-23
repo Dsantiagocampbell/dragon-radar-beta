@@ -126,6 +126,10 @@ Choices follow your race: a Saiyan sees Final Flash and Final Shine, other races
 
 Your attack order, buffs to keep up, melee skills, fighting back when something attacks you, flying, Zanzoken, and picking up essences. Leave a box empty and Dragon Radar uses what your character has learned.
 
+**Pick the cheapest of these that finishes the creature** is on to start with. Once two of your fights have shown how much health a creature has, a hunt uses the attack of your list that finishes it for the least Ki, and saves the big ones for tougher creatures. Turn it off to always fight in your own order.
+
+A creature that killed you, or hurt you badly, is left out of hunts. Kill it three times yourself and hunts take it on again. Bosses are never hunted.
+
 <img src="images/hunt-options.png" width="520" alt="More hunt options">
 
 ### The other cards on this tab
@@ -162,7 +166,7 @@ These need no download. For open questions you can add a free AI model that runs
 
 <img src="images/shops.png" width="400" alt="Shops and prices"> <img src="images/people.png" width="400" alt="People and NPCs">
 
-Type `look` and `list` in a shop to add its stock. **Inspect this shop's gear** reads the stats of everything you can wear. It never buys.
+Type `look` and `list` in a shop to add its stock. **Inspect this shop's gear** reads the stats of everything you can wear. **Inspect every shop on this planet** walks to each known shop with gear nobody has read. **Inspect what I wear and carry** reads your own gear with your scouter and says what is better than what you wear. None of them ever buys, wears or drops anything.
 
 ---
 
@@ -288,6 +292,8 @@ Type these in the command box, or in your own client through the bridge. They ne
 | `/go <place>` | Travel there |
 | `/go <place> on <planet> and hunt there` | Travel there from any planet, then hunt what you ticked until `/stop`. To name the creatures: `/go fire marsh on vegeta and hunt swamp beast` |
 | `/near shop go` | Walk to the nearest shop |
+| `/inspect` | Read the stats of the gear in the shop you stand in. `/inspect planet` visits every shop there with unread gear, `/inspect bag` reads what you wear and carry, `/inspect list` shows it |
+| `/attacks smart` | Hunts use the cheapest of your attacks that finishes the creature. `/attacks order` always keeps your order |
 | `/where <thing>` | Where it was seen |
 | `/lookup <name>` | A boss or item: where, level, stats, drops |
 | `/npcs <name>` | Where a trainer, shopkeeper or quest giver stands |

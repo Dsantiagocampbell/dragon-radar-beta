@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.37",
- "code": 37,
- "commit": "e6fbfb1",
- "commit_time": 1798022382,
- "notes": "Group leader (Auto > Triggers, or /leader Name): only the player you name can call xpo, ess or flee on the group channel. Androids no longer rest or sleep: they camp and terminate, and with full health a hunt never stops to recover. An attack that hits nothing no longer ends a hunt. In Fado, [Radar] messages no longer cut the map in half.",
+ "name": "0.6.3-beta.38",
+ "code": 38,
+ "commit": "4c596cb",
+ "commit_time": 1798024628,
+ "notes": "Hunts trust your own kills: three kills of a creature by your character and it is hunted again, even if it once killed a stronger character. Short attack words (hells a) now count, teach and loot. Hunts learn how much health each creature has and use the cheapest attack of your list that finishes it (Hunt > More options, or /attacks order for your own order). New: read the stats of what you wear and carry, or visit every shop on the planet to read its gear (Sensei > Library > Merchants, or /inspect bag and /inspect planet). It never buys.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "e5b5b2c34ec2406101de6216a395baf3779a30310496bfddaebad7cf7aec7047",
-  "size": 40387682
+  "sha256": "4e99aaf5a94ace1216986dcffdb330e5f2a85e5c6fc5245f5e9ddbebef7a583f",
+  "size": 40399906
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "4becd26e161cc5e663432c4ece8ba2dd12bec85b516907cfb5dfa03d095a2ae4",
-  "size": 49454554
+  "sha256": "ae123e5d90e5b2d0c1004c593abe5d25c0bb7ede785fa52c57a99246c213112a",
+  "size": 49471454
  }
 }
