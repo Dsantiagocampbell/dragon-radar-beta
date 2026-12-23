@@ -206,6 +206,8 @@ Choose one under **What**. **Preview** is ticked at first: untick it when you wa
 
 **Make a trigger:** press **Pick a game line** and tap a line the game just showed. Put `*` where the words change. Write the commands, press **Save trigger**, try it with **Test trigger match**, then tick **Arm triggers for this session**.
 
+**Kill on sight** (top of Triggers, or `/onsight`): list creatures, and Dragon Radar attacks one with your attack rotation when it is in the room you walk into, or walks in. **Add the event creatures** fills in the season's: Sentient Snow Flurry, Festive Citizen, Happy Snowman, Santa's Helper Elf and Five Wise Men. Then tick **Kill on sight**. It never attacks players, bosses or creatures too strong for you, and nothing in Peaceful rooms, under half your power level, or after ten minutes without a command from you. Typing takes over; **Stop** turns it off until you tick it again. `/hunt event` goes looking for the event creatures with sense.
+
 **Ready-made ones:** open **Recommended triggers**, or **Community triggers**: 127 triggers **written and shared by ThanatosKeres** ([pastebin.com/u/ThanatosKeres](https://pastebin.com/u/ThanatosKeres)). Tick **Only ones Dragon Radar can run** to see the ones that work here.
 
 <img src="images/community-triggers.png" width="400" alt="Community triggers by ThanatosKeres">
