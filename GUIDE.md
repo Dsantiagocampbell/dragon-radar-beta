@@ -226,7 +226,7 @@ Choose one under **What**. **Preview** is ticked at first: untick it when you wa
 
 <img src="images/alerts.png" width="480" alt="Alerts">
 
-**Game log.** Everything the game showed you, kept on your device. **Download game log** gives you a copy you can read.
+**Game log.** Everything the game showed you, plus your Sensei questions, the `/` commands you typed and the answers, kept on your device. **Download game log** gives you a copy you can read.
 
 <img src="images/game-log.png" width="480" alt="Game log">
 
