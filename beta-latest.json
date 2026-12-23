@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.30",
- "code": 30,
- "commit": "4ce55b0",
- "commit_time": 1797997342,
- "notes": "New: Dragon Radar knows the experience multiplier (players online, Double, Triple or Quad EXP) and compares hunting places at today's. /event shows the season's event: what earns points, its quest and which targets are bosses. /exp and /potential explain the multiplier and unlocked potential. Attack damage now comes from the game's own help, not the old wiki. Rooms saved with a cut-off title get their name back, and people such as the Saiyan Geologist are off the hunt list.",
+ "name": "0.6.3-beta.31",
+ "code": 31,
+ "commit": "61f5d82",
+ "commit_time": 1797999257,
+ "notes": "Infravision is a buff, not an attack: it is no longer offered in the attack picker, and hunts keep it up. Hunts open each fight with the rotation you saved (an Android's Absorb had taken its place). Area attacks in a rotation wait for a room with only this hunt's creatures. A weaker character no longer trusts kills a stronger one made on the same map profile. The attack picker shows an estimate until your log has measured an attack.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "c56caeba02e8af3fc2290e4f3144a942b52c2248286c51d9d1e77b58120c02e6",
-  "size": 40362351
+  "sha256": "d2ec242bce3d64a6bec8c84655a4e33cff842aa4c31128eb5d63cddfa645a87d",
+  "size": 40365188
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "77ff2d4a1232dffdb21bdbf74e033360d34c8d7226453491c22a548b79fd54be",
-  "size": 49385238
+  "sha256": "d9cede30eb13c56fdc274c9f325c1ecdb10a1a2793ce10b0d46b7e7a159ef514",
+  "size": 49401818
  }
 }
