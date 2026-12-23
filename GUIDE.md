@@ -130,6 +130,8 @@ Your attack order, buffs to keep up, melee skills, fighting back when something 
 
 A creature that killed you, or hurt you badly, is left out of hunts. Kill it three times yourself and hunts take it on again. Bosses are never hunted.
 
+**Leave when two or more strong creatures hurt me at once** is on to start with. The hunt flees, checks that nothing follows, and hunts on; after three packs in a row without a kill it stops. In a fight you play yourself you only get a warning.
+
 <img src="images/hunt-options.png" width="520" alt="More hunt options">
 
 ### The other cards on this tab
@@ -293,6 +295,7 @@ Type these in the command box, or in your own client through the bridge. They ne
 | `/go <place> on <planet> and hunt there` | Travel there from any planet, then hunt what you ticked until `/stop`. To name the creatures: `/go fire marsh on vegeta and hunt swamp beast` |
 | `/near shop go` | Walk to the nearest shop |
 | `/inspect` | Read the stats of the gear in the shop you stand in. `/inspect planet` visits every shop there with unread gear, `/inspect bag` reads what you wear and carry, `/inspect list` shows it |
+| `/packs off` | Hunts stay in a fight with several strong creatures (`on` brings the safety back) |
 | `/attacks smart` | Hunts use the cheapest of your attacks that finishes the creature. `/attacks order` always keeps your order |
 | `/where <thing>` | Where it was seen |
 | `/lookup <name>` | A boss or item: where, level, stats, drops |

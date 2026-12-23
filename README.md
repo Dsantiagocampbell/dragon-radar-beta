@@ -4,7 +4,7 @@ A fan-made client and helper for Dragonball Evolution (DBE), for **Windows** and
 
 ## Download
 
-Beta 38, 2026-12-23
+Beta 39, 2026-12-23
 
 | | |
 |---|---|
@@ -51,5 +51,5 @@ Not made or endorsed by the DBE staff.
 
 ## Checksums (SHA-256)
 
-- Zip: `4e99aaf5a94ace1216986dcffdb330e5f2a85e5c6fc5245f5e9ddbebef7a583f`
-- APK: `ae123e5d90e5b2d0c1004c593abe5d25c0bb7ede785fa52c57a99246c213112a`
+- Zip: `37166e02b7de8887124d8ae0bbc3807f6fe9af3487ce79d69507d59a37498920`
+- APK: `26a894344eb03baa12a22ec5bbe8173e6e04fc16e88ca7821e6843c942e15ce6`

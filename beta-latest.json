@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.38",
- "code": 38,
- "commit": "4c596cb",
- "commit_time": 1798024628,
- "notes": "Hunts trust your own kills: three kills of a creature by your character and it is hunted again, even if it once killed a stronger character. Short attack words (hells a) now count, teach and loot. Hunts learn how much health each creature has and use the cheapest attack of your list that finishes it (Hunt > More options, or /attacks order for your own order). New: read the stats of what you wear and carry, or visit every shop on the planet to read its gear (Sensei > Library > Merchants, or /inspect bag and /inspect planet). It never buys.",
+ "name": "0.6.3-beta.39",
+ "code": 39,
+ "commit": "8e05359",
+ "commit_time": 1798025801,
+ "notes": "Pack safety: a hunt leaves when two or more strong creatures hurt you at once, gets away and hunts on; in your own fights you get a warning (/packs off to turn it off). Your kills, creature health, gear and the stats of every item you read now sync to your other devices. Reading a shop's gear works in shops that refuse item numbers. /inspect bag reads what you wear and carry, /inspect list shows it.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "4e99aaf5a94ace1216986dcffdb330e5f2a85e5c6fc5245f5e9ddbebef7a583f",
-  "size": 40399906
+  "sha256": "37166e02b7de8887124d8ae0bbc3807f6fe9af3487ce79d69507d59a37498920",
+  "size": 40404395
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "ae123e5d90e5b2d0c1004c593abe5d25c0bb7ede785fa52c57a99246c213112a",
-  "size": 49471454
+  "sha256": "26a894344eb03baa12a22ec5bbe8173e6e04fc16e88ca7821e6843c942e15ce6",
+  "size": 49487834
  }
 }
