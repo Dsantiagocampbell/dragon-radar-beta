@@ -23,7 +23,7 @@ The pictures were taken with a practice copy of the game, so your numbers will d
 
 ### Windows
 
-1. Download **[DragonRadar-Beta-Windows.zip](https://github.com/Dsantiagocampbell/dragon-radar-beta/raw/main/DragonRadar-Beta-Windows.zip)**.
+1. Download **[DragonRadar-Beta-Windows.zip](https://github.com/Dsantiagocampbell/dragon-radar-beta/releases/latest/download/DragonRadar-Beta-Windows.zip)**.
 2. Right-click it and choose **Extract All**. Do not run it from inside the zip.
 3. Open the new folder and double-click **Start Dragon Radar.bat**. The app opens in your browser.
 4. If Windows shows a blue "Windows protected your PC" box, choose **More info**, then **Run anyway**. It appears because the app is new and has no paid certificate.
@@ -34,7 +34,7 @@ There is nothing else to install. Keep the browser tab open while Dragon Radar i
 
 You need Android 8 or newer on a 64-bit phone (nearly all phones since 2017).
 
-1. On the phone, open **[DragonRadar-Beta-Android.apk](https://github.com/Dsantiagocampbell/dragon-radar-beta/raw/main/DragonRadar-Beta-Android.apk)** and let it download (47 MB).
+1. On the phone, open **[DragonRadar-Beta-Android.apk](https://github.com/Dsantiagocampbell/dragon-radar-beta/releases/latest/download/DragonRadar-Beta-Android.apk)** and let it download (47 MB).
 2. Tap the finished download. Android asks whether your browser may install apps: allow it, then go back and tap **Install**.
 3. If Play Protect says it does not know the app, choose **More details**, then **Install anyway**.
 4. Open **Dragon Radar Beta**. Allow notifications and, if asked, let it ignore battery saving. Without those, Android may close it when the screen is off.

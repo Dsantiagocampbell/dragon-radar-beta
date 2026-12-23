@@ -8,8 +8,8 @@ Beta 29, 2026-12-23
 
 | | |
 |---|---|
-| **Windows** | **[DragonRadar-Beta-Windows.zip](https://github.com/Dsantiagocampbell/dragon-radar-beta/raw/main/DragonRadar-Beta-Windows.zip)** (extract it, then double-click *Start Dragon Radar.bat*) |
-| **Android 8 or newer** | **[DragonRadar-Beta-Android.apk](https://github.com/Dsantiagocampbell/dragon-radar-beta/raw/main/DragonRadar-Beta-Android.apk)** (open it on the phone and allow your browser to install it) |
+| **Windows** | **[DragonRadar-Beta-Windows.zip](https://github.com/Dsantiagocampbell/dragon-radar-beta/releases/latest/download/DragonRadar-Beta-Windows.zip)** (extract it, then double-click *Start Dragon Radar.bat*) |
+| **Android 8 or newer** | **[DragonRadar-Beta-Android.apk](https://github.com/Dsantiagocampbell/dragon-radar-beta/releases/latest/download/DragonRadar-Beta-Android.apk)** (open it on the phone and allow your browser to install it) |
 
 Later versions come through the app: **More**, **Sync**, **Check for updates**. No account or token is needed.
 
