@@ -151,7 +151,7 @@ Your attack order, buffs to keep up, melee skills, fighting back when something 
 
 A creature that killed you, or hurt you badly, is left out of hunts. Kill it three times yourself and hunts take it on again. Bosses are never hunted. Neither are people who give quests or sell things.
 
-**Leave when two or more strong creatures hurt me at once** is on to start with. The hunt flees, checks that nothing follows, and hunts on; after three packs in a row without a kill it stops. In a fight you play yourself you only get a warning.
+**Leave when two or more strong creatures, or any four, are on me at once** is on to start with. Four or more only count when together they take 2% or more of your PL in 6 seconds, so weak ones do not chase you off. AOE mode is for crowds and keeps only the rule for strong ones. The hunt flees, checks that nothing follows, and hunts on; after three packs in a row without a kill it stops. In a fight you play yourself you only get a warning.
 
 <img src="images/hunt-options.png" width="520" alt="More hunt options">
 
@@ -219,7 +219,7 @@ Type `look` and `list` in a shop to add its stock. **Inspect this shop's gear** 
 - **Lock room** keeps the app from walking through it. **Note** saves your own remark.
 - Dots mark what is there: bosses, quest givers, shops and people.
 
-You can also type it: `/go Capsule Corporation`, or `/near shop go`. A trip can cross planets and fly where it has to: `/go dead zone` takes the ship to Earth, climbs Korin's Tower, takes off, and goes on past Kami's Lookout. The creatures there are very strong, so check them with your scouter first.
+You can also type it: `/go Capsule Corporation`, or `/near shop go`. When your clan's hall is on the planet you are going to and close enough, it uses `clanrecall` and saves the ship's fare (type `clanrecall` once, so it knows your hall). A trip can cross planets and fly where it has to: `/go dead zone` takes the ship to Earth, climbs Korin's Tower, takes off, and goes on past Kami's Lookout. The creatures there are very strong, so check them with your scouter first.
 
 **Hunting in the Dead Zone.** Start a hunt there with `/hunt`. When you need rest, Dragon Radar walks back to the Room of Spirit and Time behind Kami's house, drinks from the pool, camps, rests and sleeps (an Android terminates and restarts instead), then walks back and hunts again. It goes on until you stop it. Nothing on the way gives food, so carry some if you want it to eat.
 
