@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.53",
- "code": 53,
- "commit": "adc28e6",
- "commit_time": 1798117064,
- "notes": "Going to the Dead Zone works again: Korin's stairs are counted right. /go uses clanrecall to your own clan hall when it saves the ship (Z-Fighters' Sanctuary is beside Korin's Tower). Hunts leave when four or more creatures are on you. /inspect shop reads clan relics, and /explore goes on when there is nothing to eat or drink.",
+ "name": "0.6.3-beta.54",
+ "code": 54,
+ "commit": "9d7f8df",
+ "commit_time": 1798118978,
+ "notes": "Mastery mode for Saiyans in Super Saiyan 3 (Hunt > More options, or /mastery on): hunts stay below 50% PL. clanrecall: its one-hour cooldown is tracked, and /go uses it as a shortcut whenever it is ready and saves the fare or a long walk. /explore now starts inside a clan hall.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "3785b7a7d344caed8f85ba9e97c2a8e99637ea3983f7df3f66d4644908050f7d",
-  "size": 40465621
+  "sha256": "80d2ab27bc2e5ee27879d26ca790254570dc6639f2ad7d01ea848e361b152ae6",
+  "size": 40470499
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "91703471d52e23e77c4ea9f2cce8e924f003efef04ba4daf3aef539eaaa0d1fe",
-  "size": 49638246
+  "sha256": "20dc1829088041300dd0768cb65c91d42fd74641d3c9f3299d15763dc7b360df",
+  "size": 49638310
  }
 }

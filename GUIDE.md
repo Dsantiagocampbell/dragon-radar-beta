@@ -155,6 +155,20 @@ A creature that killed you, or hurt you badly, is left out of hunts. Kill it thr
 
 <img src="images/hunt-options.png" width="520" alt="More hunt options">
 
+### Mastering Super Saiyan 3 (Saiyans)
+
+The game lets a Saiyan master Super Saiyan 3 from level 50,000: in that form, each creature you kill while you are below 50% Powerlevel has a rare chance to do it (`help masteredssj3`). A normal hunt rests long before that, so there is a mode for it. Tick **Master Super Saiyan 3: hunt below 50% PL** in More options, or type `/mastery on`. Only Saiyans see the box.
+
+While it is on, a hunt:
+
+- waits for Super Saiyan 3. In any other form it hunts with your normal limits and says so.
+- flees at 30% PL, and rests only a little, awake and on the spot, so you stay below 50%.
+- fights one creature at a time once you are low, leaves when three are on you, and leaves alone what could take half of your remaining PL within seconds.
+- keeps Barrier down until you are at 42%, so your PL comes down sooner.
+- still takes a full rest when you are worn out, after a death, or after two low-PL flees within ten minutes.
+
+It counts your kills below 50% PL and switches itself off once the form looks mastered. It is riskier than a normal hunt, so stay close. Go where creatures really hurt you: in an easy place you heal faster than they hit, and never get below 50%.
+
 ### Karma
 
 Your Score shows your karma. Killing a good creature lowers it, an evil one raises it, and a neutral one does nothing. Some skills need good or evil karma, and some creatures turn aggressive depending on yours.
@@ -219,7 +233,7 @@ Type `look` and `list` in a shop to add its stock. **Inspect this shop's gear** 
 - **Lock room** keeps the app from walking through it. **Note** saves your own remark.
 - Dots mark what is there: bosses, quest givers, shops and people.
 
-You can also type it: `/go Capsule Corporation`, or `/near shop go`. When your clan's hall is on the planet you are going to and close enough, it uses `clanrecall` and saves the ship's fare (type `clanrecall` once, so it knows your hall). A trip can cross planets and fly where it has to: `/go dead zone` takes the ship to Earth, climbs Korin's Tower, takes off, and goes on past Kami's Lookout. The creatures there are very strong, so check them with your scouter first.
+You can also type it: `/go Capsule Corporation`, or `/near shop go`. When `clanrecall` is ready and saves you the ship's fare or a long walk, it goes through your clan's hall, also on the planet you are already on (type `clanrecall` once, so it knows your hall). The game allows it once an hour. The app keeps track of that, also when you typed it yourself, and tells you how many minutes are left when it has to take another way. A trip can cross planets and fly where it has to: `/go dead zone` takes the ship to Earth, climbs Korin's Tower, takes off, and goes on past Kami's Lookout. The creatures there are very strong, so check them with your scouter first.
 
 **Hunting in the Dead Zone.** Start a hunt there with `/hunt`. When you need rest, Dragon Radar walks back to the Room of Spirit and Time behind Kami's house, drinks from the pool, camps, rests and sleeps (an Android terminates and restarts instead), then walks back and hunts again. It goes on until you stop it. Nothing on the way gives food, so carry some if you want it to eat.
 
@@ -381,6 +395,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/aoe off` | Fight one creature at a time. `/aoe on` clears whole rooms again |
 | `/attacks smart` | Use the cheapest of your attacks that finishes the creature. `/attacks order` always keeps your order |
 | `/packs off` | Stay in a fight with several strong creatures (`on` brings the safety back) |
+| `/mastery on` | Saiyans from level 50,000: [hunt below 50% PL to master Super Saiyan 3](#mastering-super-saiyan-3-saiyans). `/mastery` shows your kills so far, `/mastery off` ends it |
 | `/buffs off` | Stop using buffs (`on` brings them back) |
 | `/loot own` | Loot only your own kills. Also `on`, `hunts` and `never` |
 | `/autolearn detect karma` | Save learning points for one skill, and learn it at the first recall rest that can pay for it. `/autolearn any` ends the saving, `/autolearn off` leaves all learning to you |
