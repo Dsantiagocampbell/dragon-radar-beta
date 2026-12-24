@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.55",
- "code": 55,
- "commit": "e41262f",
- "commit_time": 1798122405,
- "notes": "Walks take off by themselves when the way goes up through the air. One death in a crowd no longer bans a creature you have beaten dozens of times (Dark Shadow), so the Dead Zone hunt no longer stands still and Sensei suggests the Dead Zone again. The Super Computer and Relic Supplier are off the Hunt list. New: /oozaru shows what a Saiyan or Half-Breed still needs for that form.",
+ "name": "0.6.3-beta.56",
+ "code": 56,
+ "commit": "419f590",
+ "commit_time": 1798138987,
+ "notes": "Rests and sitting: a hunt left sitting after a rest now stands up by itself (attacks, steps and buffs were all refused until you typed stand). A rest that begins right after a fight no longer flees once more for nothing, so it walks to Kami's pool at once. A rest in a dangerous room camps instead of sleeping in the open, and a slow rest that still heals is not cut off after 15 minutes. /hunt here looks around first when it does not know the room. Reconnect tries are written to the game log.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "7bfede2fbc6360f7dde2b0e73f0b515a08b5e4b692d3726d59acd3adf0975ce7",
-  "size": 40472833
+  "sha256": "eb3faf7ffc809bd230fe938488b6ea25429b342becff0533d53ef284474ccb99",
+  "size": 40473898
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "804036721d3b0f0bad691f624e76bcac8cc99ced2f6cd377dd43fcf6f87a96af",
-  "size": 49654958
+  "sha256": "0315524d7cfed09bdfe54a40fab08595054136fa90167f35a070339529604b9f",
+  "size": 49654582
  }
 }
