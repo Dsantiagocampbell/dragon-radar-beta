@@ -149,7 +149,7 @@ Your attack order, buffs to keep up, melee skills, fighting back when something 
 
 **Pick the cheapest of these that finishes the creature** is on to start with. Once two of your fights have shown how much health a creature has, a hunt uses the attack of your list that finishes it for the least Ki, and saves the big ones for tougher creatures. Turn it off to always fight in your own order.
 
-A creature that killed you, or hurt you badly, is left out of hunts. Kill it three times yourself and hunts take it on again. Bosses are never hunted. Neither are people who give quests or sell things.
+A creature that killed you, or hurt you badly, is left out of hunts. Kill it three times yourself and hunts take it on again. The exception is a creature you have beaten dozens of times whose hits are tiny for you: then a crowd killed you, not that creature, and hunts keep it. Bosses are never hunted. Neither are people who give quests or sell things.
 
 **Leave when two or more strong creatures, or any four, are on me at once** is on to start with. Four or more only count when together they take 2% or more of your PL in 6 seconds, so weak ones do not chase you off. AOE mode is for crowds and keeps only the rule for strong ones. The hunt flees, checks that nothing follows, and hunts on; after three packs in a row without a kill it stops. In a fight you play yourself you only get a warning.
 
@@ -168,6 +168,16 @@ While it is on, a hunt:
 - still takes a full rest when you are worn out, after a death, or after two low-PL flees within ten minutes.
 
 It counts your kills below 50% PL and switches itself off once the form looks mastered. It is riskier than a normal hunt, so stay close. Go where creatures really hurt you: in an easy place you heal faster than they hit, and never get below 50%.
+
+### Oozaru (Saiyans and Half-Breeds)
+
+You cannot type yourself into Oozaru. It comes rarely, after you kill a creature, when all of this is true (`help oozaru`):
+
+- you are level 10,000 or higher, with 75 Rage or more.
+- you are in base form. In Super Saiyan, type `ssj revert` first.
+- it is between 7 PM and 6 AM in the game. From 12 AM to 6 AM the chance is much higher. A game hour is one real minute, so there is a night every 24 minutes.
+
+Type `/oozaru`, or ask Sensei "how do I turn Oozaru?", and it checks these against your last Score. Mastering Super Saiyan 3 needs that form, so you can only work on one of the two at a time.
 
 ### Karma
 
@@ -396,6 +406,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/attacks smart` | Use the cheapest of your attacks that finishes the creature. `/attacks order` always keeps your order |
 | `/packs off` | Stay in a fight with several strong creatures (`on` brings the safety back) |
 | `/mastery on` | Saiyans from level 50,000: [hunt below 50% PL to master Super Saiyan 3](#mastering-super-saiyan-3-saiyans). `/mastery` shows your kills so far, `/mastery off` ends it |
+| `/oozaru` | Saiyans and Half-Breeds: [what you still need for Oozaru](#oozaru-saiyans-and-half-breeds), and what it gives |
 | `/buffs off` | Stop using buffs (`on` brings them back) |
 | `/loot own` | Loot only your own kills. Also `on`, `hunts` and `never` |
 | `/autolearn detect karma` | Save learning points for one skill, and learn it at the first recall rest that can pay for it. `/autolearn any` ends the saving, `/autolearn off` leaves all learning to you |

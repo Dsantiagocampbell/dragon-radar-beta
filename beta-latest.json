@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.54",
- "code": 54,
- "commit": "9d7f8df",
- "commit_time": 1798118978,
- "notes": "Mastery mode for Saiyans in Super Saiyan 3 (Hunt > More options, or /mastery on): hunts stay below 50% PL. clanrecall: its one-hour cooldown is tracked, and /go uses it as a shortcut whenever it is ready and saves the fare or a long walk. /explore now starts inside a clan hall.",
+ "name": "0.6.3-beta.55",
+ "code": 55,
+ "commit": "e41262f",
+ "commit_time": 1798122405,
+ "notes": "Walks take off by themselves when the way goes up through the air. One death in a crowd no longer bans a creature you have beaten dozens of times (Dark Shadow), so the Dead Zone hunt no longer stands still and Sensei suggests the Dead Zone again. The Super Computer and Relic Supplier are off the Hunt list. New: /oozaru shows what a Saiyan or Half-Breed still needs for that form.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "80d2ab27bc2e5ee27879d26ca790254570dc6639f2ad7d01ea848e361b152ae6",
-  "size": 40470499
+  "sha256": "7bfede2fbc6360f7dde2b0e73f0b515a08b5e4b692d3726d59acd3adf0975ce7",
+  "size": 40472833
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "20dc1829088041300dd0768cb65c91d42fd74641d3c9f3299d15763dc7b360df",
-  "size": 49638310
+  "sha256": "804036721d3b0f0bad691f624e76bcac8cc99ced2f6cd377dd43fcf6f87a96af",
+  "size": 49654958
  }
 }
