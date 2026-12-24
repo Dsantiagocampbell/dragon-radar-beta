@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.50",
- "code": 50,
- "commit": "4871a7a",
- "commit_time": 1798074431,
- "notes": "When your phone signal drops, a hunt now sends nothing, waits, and goes on as soon as the game answers. Before, it counted the silence as rounds without creatures and then waited ten minutes. Resting behind Kami's house it drinks until you are full. The Void above the Dead Zone (19 rooms) is on the map, with the way out to Kami's pool that goes around the Demi-God Demon.",
+ "name": "0.6.3-beta.51",
+ "code": 51,
+ "commit": "ee4e9a8",
+ "commit_time": 1798075671,
+ "notes": "Hunts in the Void now rest at Kami's pool like Dead Zone hunts: out through the Rip in Time, drink, camp, sleep, and back until you stop. The way back leads through the Demi-God Demon's room: it enters with at least 70% health, goes straight through, flees if caught, and never fights there. /hunt camp still rests on the spot.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "c7612a56281916cad41fe26cd759688097d03a2c855230720b4fe70c7d94e217",
-  "size": 40458619
+  "sha256": "34d80628ca44253c87df34447f2a4913b3c2d23f3310068375ea8674697bf595",
+  "size": 40460036
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "3c4772e0b5177c7438c5c193a2acd592d628c84afaff883598e8d31d1c10af1e",
-  "size": 49621814
+  "sha256": "f3c014d060c4f67d98223b1d414b4b497b448d5e02d038829cfd3d6187305f2a",
+  "size": 49621834
  }
 }

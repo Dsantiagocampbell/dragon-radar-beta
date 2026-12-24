@@ -223,6 +223,8 @@ You can also type it: `/go Capsule Corporation`, or `/near shop go`. A trip can 
 
 **Hunting in the Dead Zone.** Start a hunt there with `/hunt`. When you need rest, Dragon Radar walks back to the Room of Spirit and Time behind Kami's house, drinks from the pool, camps, rests and sleeps (an Android terminates and restarts instead), then walks back and hunts again. It goes on until you stop it. Nothing on the way gives food, so carry some if you want it to eat.
 
+**Hunting in the Void.** The Void (Floating in the Void, Blackhole in the Void) works the same way: start with `/hunt` there, and Dragon Radar rests at the same pool. The way out passes nobody. The only known way back in is the Rip in Space, where the Demi-God Demon attacks. Dragon Radar enters only with at least 70% health, goes straight through, and flees if it is caught. It never fights there. Add `camp` to the hunt (`/hunt camp`) to rest on the spot instead.
+
 **When your signal drops.** On a phone in a car or the mountains, the game can go silent for minutes. A running hunt then sends nothing and waits, and goes on when the game answers again. If the connection is really gone, the app logs back in with your saved login and picks the hunt up.
 
 **Explore and map** walks to rooms you have not seen, writes them down and stops at your limits. It never fights. **Routes** walks to a room or a list of stops and back. **Observed creatures and loot** and **Map coverage by planet** show what is known so far.
