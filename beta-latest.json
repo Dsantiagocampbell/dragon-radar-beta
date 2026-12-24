@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.49",
- "code": 49,
- "commit": "c0873b8",
- "commit_time": 1798060089,
- "notes": "Hunting in the Dead Zone now goes round by itself until you stop it: when you need rest it walks back to the room behind Kami's house, drinks from the pool, camps, rests and sleeps (Androids terminate), then goes back and hunts on. What you ticked is always hunted, also while Sensei chooses, and a hunt gives the real reason when it passes a creature. The attack picker shows your race's own attacks first and the ones any race can learn apart. A step refused because you are camped packs the camp and goes on. Shops: earrings are read too.",
+ "name": "0.6.3-beta.50",
+ "code": 50,
+ "commit": "4871a7a",
+ "commit_time": 1798074431,
+ "notes": "When your phone signal drops, a hunt now sends nothing, waits, and goes on as soon as the game answers. Before, it counted the silence as rounds without creatures and then waited ten minutes. Resting behind Kami's house it drinks until you are full. The Void above the Dead Zone (19 rooms) is on the map, with the way out to Kami's pool that goes around the Demi-God Demon.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "42ebab89836a793b4c3918ea9dab21f329cf57395eef1674f6cf5522af90842c",
-  "size": 40456783
+  "sha256": "c7612a56281916cad41fe26cd759688097d03a2c855230720b4fe70c7d94e217",
+  "size": 40458619
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "269f8cee1a1c7b8cc9133073dd12f058dfd69889dd67abb52fc8b03b97a34e2f",
-  "size": 49621802
+  "sha256": "3c4772e0b5177c7438c5c193a2acd592d628c84afaff883598e8d31d1c10af1e",
+  "size": 49621814
  }
 }
