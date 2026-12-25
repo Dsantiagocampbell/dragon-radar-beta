@@ -99,7 +99,7 @@ The Play tab looks like the Fado MUD client: a title bar, the game from edge to 
 - **The three dots** at the top right open the menu: the other tabs, **Stop everything**, connect and disconnect, joysticks on or off, command suggestions, theme (dark, light or system), text size and clear screen. An orange dot means one of the tabs has something new.
 - While something runs, the title bar says what it is, with a red **Stop** beside it.
 - **Fado text colours** in the menu gives the game text Fado's softer colours. **Dragon Radar look** goes back to the earlier Play tab, and **Fado look** there returns.
-- **Theme** in the menu switches the whole app between **Dark**, **Light** and **System** (as your phone is set). It is also under **More**, **Display**, on every device. The game's colours are made darker on the light page so they stay readable.
+- **Theme** in the menu switches the whole app between **Dark**, **Light** and **System** (as your phone is set). It is also under **More**, **Display**, on every device. The game screen itself stays black in every theme, because the game's colours are made for it.
 
 <img src="images/phone-light.png" width="260" alt="The Play tab in light colours"> <img src="images/phone-light-hunt.png" width="260" alt="The Hunt tab in light colours">
 
