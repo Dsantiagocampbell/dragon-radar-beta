@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.67",
- "code": 67,
- "commit": "f68bfbd",
- "commit_time": 1798209189,
- "notes": "The login button now names the character it logs in, and uses the name and password in the boxes: picking another character from your phone's passwords no longer logs in the one saved before. Hunger and thirst no longer pop up over the game unless they really stopped something. Cerealians: hunts can use Charged Finger Beam. Your skill list is read right when another message came in between. No buff is cast before the app knows who you are. Event hunts stop walking back and forth after a creature they cannot reach. New game data from logs.",
+ "name": "0.6.3-beta.68",
+ "code": 68,
+ "commit": "8c612e4",
+ "commit_time": 1798210066,
+ "notes": "Creatures of an event that is over, such as the turkeys of November, are left out of the Hunt list and of Sensei's suggestions until the event is back; the search still finds them. \"Event creatures\" now means the event that is on. No more \"Stopped\" notice over the game while an event hunt simply moves on to its next creature. The Reconnect button on the phone is drawn whole.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "ba8238137487c266fa839d17208139f222040be41092cc67b5cba3bac28722d7",
-  "size": 40851288
+  "sha256": "d6e6875fc35d2c88394b8f5f90dd86ea40238155ed1f21380e348d4eb7fa1f22",
+  "size": 40854065
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "770efbb70349bb7e380e94ebd546b29c8ac088a00e4cf128c571e282a5f0b916",
-  "size": 50048612
+  "sha256": "32670d5a6caba773aa1bee59d44d5e316f2f65a9a48fb925fff815672ea58c72",
+  "size": 50049896
  }
 }

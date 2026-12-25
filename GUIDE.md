@@ -114,7 +114,7 @@ New to the game, or not sure where to go? Start with the [Leveling guide](#level
 
 1. Go to the area you want to hunt in and type `look`.
 2. Open **Hunt**, then **Hunt: fight approved creatures**, and press **Where I am**.
-3. Tick the creatures you want. Only ticked ones are fought. **Tick the best 5 in these zones** chooses for you, and **Tick the event creatures** ticks the season's. The search box finds a creature by name, also on other planets.
+3. Tick the creatures you want. Only ticked ones are fought. **Tick the best 5 in these zones** chooses for you, and **Tick the event creatures** ticks the season's. The search box finds a creature by name, also on other planets. Creatures of an event that is over, such as November's turkeys, are left out until the event is back; the search still finds them.
 4. Untick **Keep going until I stop it** and set **Kills** to 5 until you trust it. Set **Rest below %** and **Flee at %**.
 5. Press **Preview**, then **Hunt (LIVE)**.
 
@@ -307,7 +307,7 @@ At the top of **Triggers**, or `/onsight`.
 
 <img src="images/kill-on-sight.png" width="560" alt="Kill on sight">
 
-List creatures, and Dragon Radar attacks one with your attack rotation when it is in the room you walk into, or walks in. **Add the event creatures** fills in the season's: Sentient Snow Flurry, Festive Citizen, Happy Snowman, Santa's Helper Elf and Five Wise Men. Then tick **Kill on sight**. It never attacks players, bosses or creatures too strong for you, and nothing in Peaceful rooms, under half your power level, or after ten minutes without a command from you. Typing takes over; **Stop** turns it off until you tick it again.
+List creatures, and Dragon Radar attacks one with your attack rotation when it is in the room you walk into, or walks in. **Add the event creatures** fills in those of the event that is on; for Winter's Chill they are Sentient Snow Flurry, Festive Citizen, Happy Snowman, Santa's Helper Elf and Five Wise Men. Then tick **Kill on sight**. It never attacks players, bosses or creatures too strong for you, and nothing in Peaceful rooms, under half your power level, or after ten minutes without a command from you. Typing takes over; **Stop** turns it off until you tick it again.
 
 To go looking for them instead of waiting to meet one, type `/hunt event`: it senses each kind, walks where sense points, and fights. It fights only those creatures; `/hunt event ticked` also fights the ones you ticked in Hunt when it meets them. Your character needs the Sense skill for this. The answers look like this:
 
