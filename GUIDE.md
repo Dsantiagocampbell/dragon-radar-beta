@@ -445,6 +445,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/mastery on` | Saiyans from level 50,000: [hunt below 50% PL to master Super Saiyan 3](#mastering-super-saiyan-3-saiyans). `/mastery` shows your kills so far, `/mastery off` ends it |
 | `/oozaru` or `/ape` | Saiyans and Half-Breeds: [what you still need for Oozaru](#oozaru-saiyans-and-half-breeds), whether it is night in the game, and your tries so far |
 | `/oozaru on` | The Oozaru mode: hunts rest shortly before night and midnight when you are worn. `/oozaru off` ends it, `/hunt oozaru` switches it on and starts hunting |
+| `/buffs infravision` | Keep this buff up (name several with spaces). One you have not learned yet is saved and starts when you learn it |
 | `/buffs off` | Stop using buffs (`on` brings them back) |
 | `/loot own` | Loot only your own kills. Also `on`, `hunts` and `never` |
 | `/autolearn detect karma` | Save learning points for one skill, and learn it at the first recall rest that can pay for it. `/autolearn any` ends the saving, `/autolearn off` leaves all learning to you |

@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.65",
- "code": 65,
- "commit": "3a66627",
- "commit_time": 1798206163,
- "notes": "Rooms stay known while you buy, sell, wear, give, talk, follow and group, also with shortened commands. When a quest giver asks you something (General Graham's briefing), a notice shows the question and what to answer. The event hunt no longer walks away when one of its creatures cannot be sensed, and /hunt event ticked also fights what you ticked. The Hunt tab has Tick the event creatures, and its search finds creatures on other planets. /go suggests the right name for a misspelled place. Clearer messages for groups and for characters without Sense. New game data from logs: Cereal rooms and shops, item stats, help pages and quests.",
+ "name": "0.6.3-beta.66",
+ "code": 66,
+ "commit": "876a7e5",
+ "commit_time": 1798206674,
+ "notes": "A skill you just learned counts at once: /buffs infravision keeps it up right away, without typing learn again, also when it was refused before. Asking for a buff you have not learned yet says so and saves it for when you do. A focus that lost its concentration is tried again. New game data from logs.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "43d6e48873f484fd662835e717c2be2d8bc4bd08509d316a4ba891c1cd7e45ce",
-  "size": 40841414
+  "sha256": "045fd353084a4572d84533342f71cf4c293ae8658656278d22d8df4786c00709",
+  "size": 40842864
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "f45ea74cfb7cd55dec47e4bf145b2bb5534854e0496bc762c7bf24cd382f5937",
-  "size": 50039960
+  "sha256": "6d789226d8d18186071e17356184ce88d60c9f0e796e9cbccce3d0a96e9ddad9",
+  "size": 50040992
  }
 }
