@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.64",
- "code": 64,
- "commit": "b081e95",
- "commit_time": 1798201245,
- "notes": "Fixed: on a phone, the app could lose sight of its own running game. What you typed showed as dots, the bar said Connect, and connecting again logged the same character in twice, over and over. The page now takes its own game back. If your character is logged in somewhere else, the app no longer fights over the login. /train does about one pushup or situp a second instead of one every 3.5 seconds, no longer waits for food or drink it cannot get, and /academy no longer pauses after each help page. On a phone both go on when you look at another app. A mistyped command no longer makes the map forget the room. New game data from logs: help pages, item stats, creatures, drops, shops and the Cerealian skill list.",
+ "name": "0.6.3-beta.65",
+ "code": 65,
+ "commit": "3a66627",
+ "commit_time": 1798206163,
+ "notes": "Rooms stay known while you buy, sell, wear, give, talk, follow and group, also with shortened commands. When a quest giver asks you something (General Graham's briefing), a notice shows the question and what to answer. The event hunt no longer walks away when one of its creatures cannot be sensed, and /hunt event ticked also fights what you ticked. The Hunt tab has Tick the event creatures, and its search finds creatures on other planets. /go suggests the right name for a misspelled place. Clearer messages for groups and for characters without Sense. New game data from logs: Cereal rooms and shops, item stats, help pages and quests.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "f2f79f5f3e999d2c6dfe16c7a33fd0ce0d8081e8e2c09c71458ca9b472b3bb41",
-  "size": 40820745
+  "sha256": "43d6e48873f484fd662835e717c2be2d8bc4bd08509d316a4ba891c1cd7e45ce",
+  "size": 40841414
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "7aaf067146e580db8bdb587c0749546b0424bf0129012e2d196a508c75af5693",
-  "size": 50005564
+  "sha256": "f45ea74cfb7cd55dec47e4bf145b2bb5534854e0496bc762c7bf24cd382f5937",
+  "size": 50039960
  }
 }

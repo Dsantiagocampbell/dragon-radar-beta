@@ -114,7 +114,7 @@ New to the game, or not sure where to go? Start with the [Leveling guide](#level
 
 1. Go to the area you want to hunt in and type `look`.
 2. Open **Hunt**, then **Hunt: fight approved creatures**, and press **Where I am**.
-3. Tick the creatures you want. Only ticked ones are fought. **Tick the best 5 in these zones** chooses for you.
+3. Tick the creatures you want. Only ticked ones are fought. **Tick the best 5 in these zones** chooses for you, and **Tick the event creatures** ticks the season's. The search box finds a creature by name, also on other planets.
 4. Untick **Keep going until I stop it** and set **Kills** to 5 until you trust it. Set **Rest below %** and **Flee at %**.
 5. Press **Preview**, then **Hunt (LIVE)**.
 
@@ -226,7 +226,7 @@ To raise your karma quickly, drink Sacred Water (`consume sacred`, 1,000 points)
 
 - **Sensei plays:** it hunts, rests, trains and explores by itself. **Train strength** raises Upper and Lower Body. **Sparring check** tells you whether you are ready to spar.
 - **Low-PL flee trigger:** sends FLEE once when your power level falls too low in a fight. Fleeing can fail, so keep watching.
-- **Quests:** every quest an NPC told you about: who, where, what they want. **Do this quest** walks there and does the parts it knows.
+- **Quests:** every quest an NPC told you about: who, where, what they want. When one asks you something, a notice shows the question and the answer to type, usually `say yes`. **Do this quest** walks there and does the parts it knows.
 - **Training Academy:** for a brand-new character. Sensei walks the whole newbie tutorial.
 
 <img src="images/autopilot.png" width="440" alt="Sensei plays"> <img src="images/quests.png" width="380" alt="Quests">
@@ -309,7 +309,7 @@ At the top of **Triggers**, or `/onsight`.
 
 List creatures, and Dragon Radar attacks one with your attack rotation when it is in the room you walk into, or walks in. **Add the event creatures** fills in the season's: Sentient Snow Flurry, Festive Citizen, Happy Snowman, Santa's Helper Elf and Five Wise Men. Then tick **Kill on sight**. It never attacks players, bosses or creatures too strong for you, and nothing in Peaceful rooms, under half your power level, or after ten minutes without a command from you. Typing takes over; **Stop** turns it off until you tick it again.
 
-To go looking for them instead of waiting to meet one, type `/hunt event`: it senses each kind, walks where sense points, and fights. The answers look like this:
+To go looking for them instead of waiting to meet one, type `/hunt event`: it senses each kind, walks where sense points, and fights. It fights only those creatures; `/hunt event ticked` also fights the ones you ticked in Hunt when it meets them. Your character needs the Sense skill for this. The answers look like this:
 
 <img src="images/command-event.png" width="640" alt="The onsight and hunt event commands">
 
@@ -320,6 +320,8 @@ To go looking for them instead of waiting to meet one, type `/hunt event`: it se
 <img src="images/community-triggers.png" width="400" alt="Community triggers by ThanatosKeres">
 
 <img src="images/routines.png" width="400" alt="Routines"> <img src="images/scripts.png" width="400" alt="Scripts">
+
+**Playing in a group:** the others type `follow <leader>`, then the leader types `group <name>` for each of them, and `group self`. Everyone in the room then shares the experience of a kill, plus the group bonus. Only the leader needs to run a hunt: the others are led from room to room, and their map keeps up. The hunt watches only the leader's health, so keep an eye on weaker members.
 
 **Group leader** (under Triggers): type your leader's character name, and Dragon Radar follows three orders on the group channel, from that player only. `xpo vegeta` takes the ship to that planet (stand on a landing pad; it costs you the fare), `ess` picks up every essence in the room, and `flee` flees. If your group calls you by a nickname (`pum ess`), type that too. Based on the group triggers by ThanatosKeres.
 
@@ -421,7 +423,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/level` | The [Leveling guide](#leveling-guide-where-you-level-fastest): where you level fastest now |
 | `/hunt` | Hunt the creatures you ticked. `/hunt sand troll 10` hunts ten of one kind |
 | `/hunt newbie` | Walk to your race's newbie zone and hunt there |
-| `/hunt event` | Look for the season's event creatures with sense, and fight them |
+| `/hunt event` | Look for the season's event creatures with sense, and fight them. `/hunt event ticked` also fights what you ticked in Hunt |
 | `/hunt sense swamp beast on vegeta` | The same for any creature, on any planet you can reach |
 | `/onsight event` | [Kill on sight](#kill-on-sight) for the event creatures. `/onsight sand troll, cobra` makes your own list; `/onsight on`, `/onsight off` |
 | `/grind sand troll` | Hunt where you stand until `/stop`, resting at recall and walking back |
@@ -453,7 +455,7 @@ Type these in the command box, or in your own client through the bridge. They st
 
 | Command | What it does |
 |---|---|
-| `/go <place>` | Travel there |
+| `/go <place>` | Travel there. A misspelled place gets a suggestion |
 | `/go <place> on <planet> and hunt there` | Travel there from any planet, then hunt what you ticked until `/stop`. To name the creatures: `/go fire marsh on vegeta and hunt swamp beast` |
 | `/near shop go` | Walk to the nearest shop. Also `transport`, `blacksmith` and more; without `go` it only tells you |
 | `/spots` | The nearest rooms to rest in |
