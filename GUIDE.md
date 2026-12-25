@@ -68,6 +68,7 @@ You do not start from nothing. The app comes with what has been learned so far: 
 - Buttons marked **(LIVE)** send commands to the game. **Preview** shows the plan and sends nothing. Try Preview first.
 - **BotCheck:** if staff send one, automation stops and you get an alert. Answer it yourself. The app never answers for you.
 - **Stay at your keyboard or phone.** Follow DBE's own botting rules (`help botting` in the game). The app will not use public channels, mine ore or bid in auctions for you.
+- **Leaving the screen:** on a phone, what you started goes on when you look at another app; open Dragon Radar and press **Stop** to end it. On a PC, a hidden or minimized window stops it.
 - It never picks a fight with another player, and its hunts never attack bosses, shopkeepers or quest givers.
 
 ---
@@ -386,6 +387,14 @@ Only the beta team. The log and your comment are locked (encrypted) on your devi
 
 Nothing is sent until you press the button. Please do not type a password into the comment.
 
+### What your log gives everyone
+
+Besides helping us fix problems, your log fills in the game data that comes with every new version of the app: rooms and exits, planet maps, creatures and what they drop, NPCs, quests, shops and prices, item stats, the game's help pages, and each race's skills with their prices.
+
+Player names, chat, your settings, your kills and your equipment are left out of that shared data. The beta team adds a log by hand and looks at the result before anyone gets it.
+
+**An easy way to help:** play somewhere new, or with a race the app knows little about. Type `learn` and `score` once, open the help pages you use (`help <word>`), look at the shops you pass (`list`), then send a log.
+
 ---
 
 ## 11. Useful commands
@@ -501,6 +510,10 @@ Type these in the command box, or in your own client through the bridge. They st
 **The creature list is for the wrong area.** Type `look`, then press **Where I am**.
 
 **The phone stops when the screen is off.** In Android settings, open Apps, Dragon Radar Beta, Battery, and choose **Unrestricted**.
+
+**What I type shows as dots.** That is **Hide input / no history**, which is on only until you are in the game. If you are in the game and still see dots, or a **Connect** button although the game is running, update to Beta 64 or later.
+
+**It says my character was logged in somewhere else.** Another app or device logged in with the same character, and the game keeps only the newest login. Dragon Radar stays out until you press **Connect**.
 
 **The phone says "App not installed".** Free some space and try again. If it still happens, tell us your phone model.
 

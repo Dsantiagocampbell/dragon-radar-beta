@@ -4,7 +4,7 @@ A fan-made client and helper for Dragonball Evolution (DBE), for **Windows** and
 
 ## Download
 
-Beta 63, 2026-12-25
+Beta 64, 2026-12-25
 
 | | |
 |---|---|
@@ -29,6 +29,8 @@ With every problem **and** every recommendation:
 
 The log is locked on your device before it is saved or sent, and only the beta team can open it. [More about this](GUIDE.md#10-tell-us-what-happened).
 
+Logs also fill in the shared game data: rooms, creatures, NPCs, quests, shops, items and help pages from your log reach every player with the next version. Player names and chat are left out.
+
 ## Your privacy
 
 - Your game login stays in Windows Credential Manager or Android's Keystore on your own device. It is never in a log.
@@ -51,5 +53,5 @@ Not made or endorsed by the DBE staff.
 
 ## Checksums (SHA-256)
 
-- Zip: `073636b113abd90b0b3398bec123373aa7b4f05f15b209a413f5a8a7918ee974`
-- APK: `328f9c275858e1e4c61dd67e25c3dfd3a6cca98895685733e0640ee4369b1c4a`
+- Zip: `f2f79f5f3e999d2c6dfe16c7a33fd0ce0d8081e8e2c09c71458ca9b472b3bb41`
+- APK: `7aaf067146e580db8bdb587c0749546b0424bf0129012e2d196a508c75af5693`
