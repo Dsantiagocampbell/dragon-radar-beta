@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.69",
- "code": 69,
- "commit": "b002ffe",
- "commit_time": 1798210924,
- "notes": "Update now looks for the newest version first and downloads that exact version, so an update that comes out in between no longer ends in \"does not match its checksum\". The update bar no longer covers the Stop button.",
+ "name": "0.6.3-beta.70",
+ "code": 70,
+ "commit": "dc9aa98",
+ "commit_time": 1798212113,
+ "notes": "The Enter key beside the command box sends without opening the keyboard, so you can walk with the joysticks and repeat an attack as in Fado; the up and down keys leave the keyboard alone too. The keyboard opens when you tap the box, and typing replaces the last command. In the Dragon Radar look, the first tap on the box works.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "c486c40d49bedb5f52bc970ecd5205f498f565cc6a56b9c6dfc5d887bc2d6919",
-  "size": 40854876
+  "sha256": "0e58da0e234f073cdfab810fe69e62a9df776cfe3a0d430dc0e77ce60942d16d",
+  "size": 40861182
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "e5b5be5d7719d98c07a36ee23d6a57371455af4fb1cd0eabab9d4f1cf3b4db4f",
-  "size": 50050168
+  "sha256": "07213bd2d650652329f3b3266930123eda5d8bfe061c78eff09504d5ed059559",
+  "size": 50056352
  }
 }

@@ -95,7 +95,7 @@ The Play tab looks like the Fado MUD client: a title bar, the game from edge to 
 <img src="images/phone-play.png" width="260" alt="Playing on a phone"> <img src="images/phone-menu.png" width="260" alt="The menu of the Play tab">
 
 - **Joysticks:** the left one goes up and down, the right one walks in eight directions. Hold to keep walking, tap for `look`. They step aside while the keyboard is open.
-- **The three keys** beside the command box: send, earlier command, later command.
+- **The three keys** beside the command box: send, earlier command, later command. They never open the keyboard, so you can walk with the joysticks and tap send to repeat your last command. Tap the box when you want to type; typing replaces the last command.
 - **The three dots** at the top right open the menu: the other tabs, **Stop everything**, connect and disconnect, joysticks on or off, command suggestions, text size and clear screen. An orange dot means one of the tabs has something new.
 - While something runs, the title bar says what it is, with a red **Stop** beside it.
 - **Fado text colours** in the menu gives the game text Fado's softer colours. **Dragon Radar look** goes back to the earlier Play tab, and **Fado look** there returns.
