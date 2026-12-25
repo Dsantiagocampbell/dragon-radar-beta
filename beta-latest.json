@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.68",
- "code": 68,
- "commit": "8c612e4",
- "commit_time": 1798210066,
- "notes": "Creatures of an event that is over, such as the turkeys of November, are left out of the Hunt list and of Sensei's suggestions until the event is back; the search still finds them. \"Event creatures\" now means the event that is on. No more \"Stopped\" notice over the game while an event hunt simply moves on to its next creature. The Reconnect button on the phone is drawn whole.",
+ "name": "0.6.3-beta.69",
+ "code": 69,
+ "commit": "b002ffe",
+ "commit_time": 1798210924,
+ "notes": "Update now looks for the newest version first and downloads that exact version, so an update that comes out in between no longer ends in \"does not match its checksum\". The update bar no longer covers the Stop button.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "d6e6875fc35d2c88394b8f5f90dd86ea40238155ed1f21380e348d4eb7fa1f22",
-  "size": 40854065
+  "sha256": "c486c40d49bedb5f52bc970ecd5205f498f565cc6a56b9c6dfc5d887bc2d6919",
+  "size": 40854876
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "32670d5a6caba773aa1bee59d44d5e316f2f65a9a48fb925fff815672ea58c72",
-  "size": 50049896
+  "sha256": "e5b5be5d7719d98c07a36ee23d6a57371455af4fb1cd0eabab9d4f1cf3b4db4f",
+  "size": 50050168
  }
 }

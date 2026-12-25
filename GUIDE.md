@@ -43,7 +43,7 @@ There is no iPhone version.
 
 ### Updating
 
-Open **More**, then the **Sync** card, and press **Check for updates**. When a newer beta is out, press **Update now**. Your settings, maps and logs stay. No GitHub account or token is needed.
+Open **More**, then the **Sync** card, and press **Check for updates**. When a newer beta is out, press **Update now**. If it says the download does not match its checksum, a newer beta had just come out: press **Check for updates** again, then **Update now**. Your settings, maps and logs stay. No GitHub account or token is needed.
 
 ---
 
