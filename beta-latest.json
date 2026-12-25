@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.60",
- "code": 60,
- "commit": "219008f",
- "commit_time": 1798170483,
- "notes": "The Play tab on a phone now looks like Fado: its title bar, tight text, round joysticks near the top and the light input bar. The colours stay Dragon Radar's; Fado's are a switch. Hunt, Sensei, Map, Auto, More, text size and the old look are in the menu at the top right. Also: the exact hour of the game from any sunset, sunrise or nightfall line; a second warning when your PL halves again in a fight; sleep now ends Kaioken first; a rest walk can no longer go to and fro; /ape works like /oozaru.",
+ "name": "0.6.3-beta.61",
+ "code": 61,
+ "commit": "72aa8cc",
+ "commit_time": 1798171376,
+ "notes": "Hunt (LIVE) now works while a hunt you started in Fado is running: it restarts the hunt with the creatures you just ticked, as /hunt does. Before, it only said that Sensei was playing. Ticks are saved before a hunt starts and when you switch to Fado. Keep going until I stop it is remembered, and is on if you never chose. The hunt also starts when the room is not confirmed yet, and rests on the spot where no way back from recall is known. When a button cannot start something, the game log now says why.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "c03f08ffebc271dffe21b927eed6a1bfdf26af82be44794a0b8bd28e8104f4aa",
-  "size": 40486602
+  "sha256": "f9b48905052887f7d0348f2d37fafa3ba1d9b2be51decbf4a008be2ebb468cba",
+  "size": 40487775
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "6f53194e3230650f4124909cd0e53306ab7edd2433e990732a6e6d88af8185ab",
-  "size": 49675784
+  "sha256": "57cab18046fa575dcee4aba4c6f5f49f433bbd3801150dba3c46d1b6f57b706d",
+  "size": 49676400
  }
 }

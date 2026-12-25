@@ -114,8 +114,10 @@ New to the game, or not sure where to go? Start with the [Leveling guide](#level
 1. Go to the area you want to hunt in and type `look`.
 2. Open **Hunt**, then **Hunt: fight approved creatures**, and press **Where I am**.
 3. Tick the creatures you want. Only ticked ones are fought. **Tick the best 5 in these zones** chooses for you.
-4. Set **Kills**, **Rest below %** and **Flee at %**. Start with 5 kills until you trust it.
+4. Untick **Keep going until I stop it** and set **Kills** to 5 until you trust it. Set **Rest below %** and **Flee at %**.
 5. Press **Preview**, then **Hunt (LIVE)**.
+
+To change what a running hunt fights, tick or untick creatures and press **Hunt with these ticks (LIVE)**, the same button. It restarts the hunt with your new list, also when you started it with `/hunt` in Fado or another client. Preview works only while nothing runs.
 
 ![Choosing creatures](images/hunt-pick.png)
 
