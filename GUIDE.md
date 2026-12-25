@@ -179,7 +179,17 @@ You cannot type yourself into Oozaru. It comes rarely, after you kill a creature
 
 Type `/oozaru`, or ask Sensei "how do I turn Oozaru?", and it checks these against your last Score. `/oozaru` also asks the game for the hour (`time`), says how long the night still lasts, and shows your tries: every kill you made in base form with enough level and Rage, and how many of them at night. When you turn, the app tells you. If your Powerlevel jumps in the middle of a hunt, the low-PL flee stays on.
 
-There is no way to force it: stay in base form, keep hunting through the nights, and do your resting by day. In base form you have no aura to light the way, so outdoors at night the game leaves out the names of exits to dark rooms; the app fills them in from the map it knows and walks on. Mastering Super Saiyan 3 needs that form, so you can only work on one of the two at a time.
+There is no way to force it: stay in base form, keep hunting through the nights, and do your resting by day. The Oozaru mode does that last part for you. Tick **Oozaru: rest before nightfall, kill by night** in More options, or type `/oozaru on`, then start a hunt as usual (`/hunt oozaru` does both). Only Saiyans and Half-Breeds see the box.
+
+While it is on, a hunt:
+
+- asks the game for the hour when it starts. If the hour cannot be read, it goes by the last sunset or sunrise the app saw; if it has seen neither, it rests as usual until it does.
+- rests one and a half to four minutes before night when you are under 85% PL or 70% Ki, or at 50% fatigue or more, so you are back when it begins. It does the same before midnight when you are under 75% PL or 45% Ki, or at that fatigue.
+- says when the night begins and ends, and how many kills you made in it.
+- keeps your normal rest, flee and pack limits, by night too. Worn out in the middle of a night, it still goes to rest.
+- waits while you are in Super Saiyan or have less than 75 Rage, hunts normally, and says why. It never changes your form for you.
+
+When you turn, it tells you and switches itself off. In base form you have no aura to light the way, so outdoors at night the game leaves out the names of exits to dark rooms; the app fills them in from the map it knows and walks on. Mastering Super Saiyan 3 needs that form, so you can only work on one of the two at a time.
 
 ### Karma
 
@@ -409,6 +419,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/packs off` | Stay in a fight with several strong creatures (`on` brings the safety back) |
 | `/mastery on` | Saiyans from level 50,000: [hunt below 50% PL to master Super Saiyan 3](#mastering-super-saiyan-3-saiyans). `/mastery` shows your kills so far, `/mastery off` ends it |
 | `/oozaru` | Saiyans and Half-Breeds: [what you still need for Oozaru](#oozaru-saiyans-and-half-breeds), whether it is night in the game, and your tries so far |
+| `/oozaru on` | The Oozaru mode: hunts rest shortly before night and midnight when you are worn. `/oozaru off` ends it, `/hunt oozaru` switches it on and starts hunting |
 | `/buffs off` | Stop using buffs (`on` brings them back) |
 | `/loot own` | Loot only your own kills. Also `on`, `hunts` and `never` |
 | `/autolearn detect karma` | Save learning points for one skill, and learn it at the first recall rest that can pay for it. `/autolearn any` ends the saving, `/autolearn off` leaves all learning to you |
