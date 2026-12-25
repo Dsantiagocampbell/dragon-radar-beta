@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.59",
- "code": 59,
- "commit": "74a6e18",
- "commit_time": 1798166730,
- "notes": "Oozaru hunt mode for Saiyans and Half-Breeds: /oozaru on, or the new box in the Hunt options. When you are worn, hunts rest shortly before night and before midnight in the game, so the best hours go to killing. It tells you when the night starts and ends, counts your kills, and switches itself off when you turn. Your rest, flee and pack limits stay the same. Fixed: a Stop or a low-PL flee that came while the app was waking you up could leave you asleep or with the camp still up; it now always sends what is left of wake, stand and camp.",
+ "name": "0.6.3-beta.60",
+ "code": 60,
+ "commit": "219008f",
+ "commit_time": 1798170483,
+ "notes": "The Play tab on a phone now looks like Fado: its title bar, tight text, round joysticks near the top and the light input bar. The colours stay Dragon Radar's; Fado's are a switch. Hunt, Sensei, Map, Auto, More, text size and the old look are in the menu at the top right. Also: the exact hour of the game from any sunset, sunrise or nightfall line; a second warning when your PL halves again in a fight; sleep now ends Kaioken first; a rest walk can no longer go to and fro; /ape works like /oozaru.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "85829ad71a32e744abd55a54378eb5614b99b137e25c3e467512919e3085ae80",
-  "size": 40482015
+  "sha256": "c03f08ffebc271dffe21b927eed6a1bfdf26af82be44794a0b8bd28e8104f4aa",
+  "size": 40486602
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "76ec1715e370e3da68e722db1dec4efc759c04ac2c856f756f80640d4227b636",
-  "size": 49671526
+  "sha256": "6f53194e3230650f4124909cd0e53306ab7edd2433e990732a6e6d88af8185ab",
+  "size": 49675784
  }
 }

@@ -87,9 +87,21 @@ You do not start from nothing. The app comes with what has been learned so far: 
 
 Typing shortcuts: `#3n2e` walks three north and two east, and `look;score` sends both.
 
-On the phone, the same six tabs are along the bottom:
+### On a phone
 
-<img src="images/phone-play.png" width="260" alt="Playing on a phone"> <img src="images/phone-hunt.png" width="260" alt="Choosing a hunt on a phone"> <img src="images/phone-map.png" width="260" alt="The map on a phone">
+The Play tab looks like the Fado MUD client: a title bar, the game from edge to edge, two joysticks near the top and the command bar at the bottom.
+
+<img src="images/phone-play.png" width="260" alt="Playing on a phone"> <img src="images/phone-menu.png" width="260" alt="The menu of the Play tab">
+
+- **Joysticks:** the left one goes up and down, the right one walks in eight directions. Hold to keep walking, tap for `look`. They step aside while the keyboard is open.
+- **The three keys** beside the command box: send, earlier command, later command.
+- **The three dots** at the top right open the menu: the other tabs, **Stop everything**, connect and disconnect, joysticks on or off, command suggestions, text size and clear screen. An orange dot means one of the tabs has something new.
+- While something runs, the title bar says what it is, with a red **Stop** beside it.
+- **Fado text colours** in the menu gives the game text Fado's softer colours. **Dragon Radar look** goes back to the earlier Play tab, and **Fado look** there returns.
+
+On the other tabs, all six are along the bottom:
+
+<img src="images/phone-hunt.png" width="260" alt="Choosing a hunt on a phone"> <img src="images/phone-map.png" width="260" alt="The map on a phone">
 
 ---
 
@@ -183,7 +195,7 @@ There is no way to force it: stay in base form, keep hunting through the nights,
 
 While it is on, a hunt:
 
-- asks the game for the hour when it starts. If the hour cannot be read, it goes by the last sunset or sunrise the app saw; if it has seen neither, it rests as usual until it does.
+- asks the game for the hour when it starts, unless it knows it already: any sunset, sunrise, nightfall or daybreak line tells it the exact hour.
 - rests one and a half to four minutes before night when you are under 85% PL or 70% Ki, or at 50% fatigue or more, so you are back when it begins. It does the same before midnight when you are under 75% PL or 45% Ki, or at that fatigue.
 - says when the night begins and ends, and how many kills you made in it.
 - keeps your normal rest, flee and pack limits, by night too. Worn out in the middle of a night, it still goes to rest.
@@ -418,7 +430,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/attacks smart` | Use the cheapest of your attacks that finishes the creature. `/attacks order` always keeps your order |
 | `/packs off` | Stay in a fight with several strong creatures (`on` brings the safety back) |
 | `/mastery on` | Saiyans from level 50,000: [hunt below 50% PL to master Super Saiyan 3](#mastering-super-saiyan-3-saiyans). `/mastery` shows your kills so far, `/mastery off` ends it |
-| `/oozaru` | Saiyans and Half-Breeds: [what you still need for Oozaru](#oozaru-saiyans-and-half-breeds), whether it is night in the game, and your tries so far |
+| `/oozaru` or `/ape` | Saiyans and Half-Breeds: [what you still need for Oozaru](#oozaru-saiyans-and-half-breeds), whether it is night in the game, and your tries so far |
 | `/oozaru on` | The Oozaru mode: hunts rest shortly before night and midnight when you are worn. `/oozaru off` ends it, `/hunt oozaru` switches it on and starts hunting |
 | `/buffs off` | Stop using buffs (`on` brings them back) |
 | `/loot own` | Loot only your own kills. Also `on`, `hunts` and `never` |
