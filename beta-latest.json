@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.72",
- "code": 72,
- "commit": "3f04338",
- "commit_time": 1798216287,
- "notes": "Ask Sensei what you wear in a slot, for example: what do I have for arms slot? It answers from your equipment list, with what you carry for it. /seek no longer says it found someone when the room does not show them: sense can follow another player whose name starts the same way. It then names the known way, for example /go kami.",
+ "name": "0.6.3-beta.73",
+ "code": 73,
+ "commit": "1d7b437",
+ "commit_time": 1798217713,
+ "notes": "Ask Sensei: which class should I pick? It compares your race's three classes with your learned attacks, rolls and own hits, and names the class trainer. Type score and learn first. All 18 races, for example: what is the best class for a namek? Windows: Sensei now has the wiki, help pages and skill prices; they were in the download but never put in place.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "863c4f11bd139caffbaa19f72c5f87f5c079013e11238f26dde175862bc6a1e1",
-  "size": 40891701
+  "sha256": "961acacf125945c10f29a91abbfaca623593af7a753a88c33b8a561dbc4cc217",
+  "size": 40900277
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "f0b0587c5f16f3d4ca0b4124a805f035bc9bd7f57078efbabb7ceb6f002058ca",
-  "size": 50096760
+  "sha256": "f5d975681f46c677195b4dde40ec662a027ea9512411510eeee30cd0cbe7ac5f",
+  "size": 50113120
  }
 }

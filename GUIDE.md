@@ -249,6 +249,7 @@ Open **Sensei**, type a question and press **Ask Sensei**. It answers from your 
 - `what is the experience multiplier?`
 - `what does unlocked potential do?`
 - `what do I have for arms slot?` (or `what am I wearing`: from the equipment list you last read)
+- `which class should I pick?` (for your race, level and learned attacks; type `score` and `learn` first. Also `what is the best class for a namek?` and `where is the class trainer?`)
 
 These need no download. For open questions you can add a free AI model that runs on your own device: on the phone, **Sensei options** then **Free on-device Sensei** (790 MB or 1.6 GB, use Wi-Fi). On a PC, install [Ollama](https://ollama.com) and pick a model under **Sensei options**. Model answers can be wrong, so check them.
 
