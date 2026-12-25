@@ -456,11 +456,11 @@ Type these in the command box, or in your own client through the bridge. They st
 
 | Command | What it does |
 |---|---|
-| `/go <place>` | Travel there. A misspelled place gets a suggestion |
+| `/go <place>` | Travel there. A misspelled place gets a suggestion. When one way is lost, it tries the next one it knows |
 | `/go <place> on <planet> and hunt there` | Travel there from any planet, then hunt what you ticked until `/stop`. To name the creatures: `/go fire marsh on vegeta and hunt swamp beast` |
 | `/near shop go` | Walk to the nearest shop. Also `transport`, `blacksmith` and more; without `go` it only tells you |
 | `/spots` | The nearest rooms to rest in |
-| `/seek <name>` | Walk where sense points until the creature or person is in the room. `/seek and hunt <names>` does the same as `/hunt sense` |
+| `/seek <name>` | Walk where sense points until the creature or person is in the room. `/seek and hunt <names>` does the same as `/hunt sense`. `/sense` and `/seeker` do the same as `/seek`. When the game says there is no direct path, try `/go <place>`: `/go roshi` knows the way to Master Roshi's island |
 | `/explore 40` | Explore 40 new rooms of this planet |
 | `/skymap` | Launch and survey the sky, to learn where you can land |
 | `/path start` | Record a walk. `/path save farm`, then `/path run farm` or `/path back farm` |

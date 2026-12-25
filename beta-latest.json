@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.70",
- "code": 70,
- "commit": "dc9aa98",
- "commit_time": 1798212113,
- "notes": "The Enter key beside the command box sends without opening the keyboard, so you can walk with the joysticks and repeat an attack as in Fado; the up and down keys leave the keyboard alone too. The keyboard opens when you tap the box, and typing replaces the last command. In the Dragon Radar look, the first tap on the box works.",
+ "name": "0.6.3-beta.71",
+ "code": 71,
+ "commit": "261f991",
+ "commit_time": 1798213583,
+ "notes": "/go finds its way through Evolution City: 175 more rooms are known one by one, and /go to the Dead Zone or Master Roshi no longer gets lost at Boulder Field. When one way is lost, it tries the next. /sense and /seeker work like /seek. Group Infusion is no longer focused every minute while it is still up.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "0e58da0e234f073cdfab810fe69e62a9df776cfe3a0d430dc0e77ce60942d16d",
-  "size": 40861182
+  "sha256": "304730a95100ce543abbd439c9f62dbdfe1de97f4fa6a5fe0b986c2b3ea44adc",
+  "size": 40882130
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "07213bd2d650652329f3b3266930123eda5d8bfe061c78eff09504d5ed059559",
-  "size": 50056352
+  "sha256": "5e51a40fe9f39e06cf16130dd3688edeaa4e06a43240f85e5a485b4b35cd7d45",
+  "size": 50088684
  }
 }
