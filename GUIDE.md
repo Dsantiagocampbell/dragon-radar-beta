@@ -95,10 +95,13 @@ The Play tab looks like the Fado MUD client: a title bar, the game from edge to 
 <img src="images/phone-play.png" width="260" alt="Playing on a phone"> <img src="images/phone-menu.png" width="260" alt="The menu of the Play tab">
 
 - **Joysticks:** the left one goes up and down, the right one walks in eight directions. Hold to keep walking, tap for `look`. They step aside while the keyboard is open.
-- **The three keys** beside the command box: send, earlier command, later command. They never open the keyboard, so you can walk with the joysticks and tap send to repeat your last command. Tap the box when you want to type; typing replaces the last command.
-- **The three dots** at the top right open the menu: the other tabs, **Stop everything**, connect and disconnect, joysticks on or off, command suggestions, text size and clear screen. An orange dot means one of the tabs has something new.
+- **The three keys** beside the command box: send, earlier command, later command. With the keyboard closed they leave it closed, so you can walk with the joysticks and tap send to repeat your last command. Tap the box when you want to type; typing replaces the last command.
+- **The three dots** at the top right open the menu: the other tabs, **Stop everything**, connect and disconnect, joysticks on or off, command suggestions, theme (dark, light or system), text size and clear screen. An orange dot means one of the tabs has something new.
 - While something runs, the title bar says what it is, with a red **Stop** beside it.
 - **Fado text colours** in the menu gives the game text Fado's softer colours. **Dragon Radar look** goes back to the earlier Play tab, and **Fado look** there returns.
+- **Theme** in the menu switches the whole app between **Dark**, **Light** and **System** (as your phone is set). It is also under **More**, **Display**, on every device. The game's colours are made darker on the light page so they stay readable.
+
+<img src="images/phone-light.png" width="260" alt="The Play tab in light colours"> <img src="images/phone-light-hunt.png" width="260" alt="The Hunt tab in light colours">
 
 On the other tabs, all six are along the bottom:
 
@@ -357,7 +360,7 @@ To go looking for them instead of waiting to meet one, type `/hunt event`: it se
 
 <img src="images/credits.png" width="480" alt="Credits">
 
-**Also here:** Fight recorder (saves three minutes of one fight), Session activity, Getting started, Credits, and Display (compact view).
+**Also here:** Fight recorder (saves three minutes of one fight), Session activity, Getting started, Credits, and Display (theme: dark, light or system, and compact view). The theme is kept on each device.
 
 ---
 
@@ -515,6 +518,8 @@ Type these in the command box, or in your own client through the bridge. They st
 **The creature list is for the wrong area.** Type `look`, then press **Where I am**.
 
 **The phone stops when the screen is off.** In Android settings, open Apps, Dragon Radar Beta, Battery, and choose **Unrestricted**.
+
+**The keyboard opens when I tap Enter or a joystick (phone).** Update to Beta 74 or later. Close the keyboard with Back first; from then on only a tap on the command box opens it.
 
 **What I type shows as dots.** That is **Hide input / no history**, which is on only until you are in the game. If you are in the game and still see dots, or a **Connect** button although the game is running, update to Beta 64 or later.
 

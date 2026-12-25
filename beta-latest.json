@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.73",
- "code": 73,
- "commit": "1d7b437",
- "commit_time": 1798217713,
- "notes": "Ask Sensei: which class should I pick? It compares your race's three classes with your learned attacks, rolls and own hits, and names the class trainer. Type score and learn first. All 18 races, for example: what is the best class for a namek? Windows: Sensei now has the wiki, help pages and skill prices; they were in the download but never put in place.",
+ "name": "0.6.3-beta.74",
+ "code": 74,
+ "commit": "246b654",
+ "commit_time": 1798223185,
+ "notes": "Phone: with the keyboard closed, Enter and the joysticks no longer open it; only a tap on the command box does. New theme choice: Dark, Light or System, in the Play tab's menu and under More, Display. Event hunts no longer mistake a corpse for the creature. Burst Shockwave counts as an area attack: hunts keep it away from bystanders.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "961acacf125945c10f29a91abbfaca623593af7a753a88c33b8a561dbc4cc217",
-  "size": 40900277
+  "sha256": "cbe278b1ce377b03817108bcf7b0cfefb5750bdf268ecf8dc758cd83662b3869",
+  "size": 40926494
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "f5d975681f46c677195b4dde40ec662a027ea9512411510eeee30cd0cbe7ac5f",
-  "size": 50113120
+  "sha256": "fe23b8517850a3085eebb0f25b7e2c57d63219f4749ef325d4d71b634a265f6d",
+  "size": 50139095
  }
 }
