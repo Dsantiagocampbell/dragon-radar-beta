@@ -333,7 +333,7 @@ To go looking for them instead of waiting to meet one, type `/hunt event`: it se
 
 ## 9. More: login, alerts, other clients
 
-**Saved character login.** Saves your name and password in Windows Credential Manager, or in Android's Keystore on a phone. They never leave the device, and never go in a log. The app can then log you back in after a dropped connection.
+**Saved character login.** Saves your name and password in Windows Credential Manager, or in Android's Keystore on a phone. They never leave the device, and never go in a log. The app can then log you back in after a dropped connection. The button names the character it logs in, for example **Log in as Danny**. To switch characters, fill in the other name and password (or pick them from your phone's saved passwords) and press it: that login is saved and used. One login is kept at a time.
 
 <img src="images/saved-login.png" width="480" alt="Saved login">
 

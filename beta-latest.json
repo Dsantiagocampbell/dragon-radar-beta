@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.66",
- "code": 66,
- "commit": "876a7e5",
- "commit_time": 1798206674,
- "notes": "A skill you just learned counts at once: /buffs infravision keeps it up right away, without typing learn again, also when it was refused before. Asking for a buff you have not learned yet says so and saves it for when you do. A focus that lost its concentration is tried again. New game data from logs.",
+ "name": "0.6.3-beta.67",
+ "code": 67,
+ "commit": "f68bfbd",
+ "commit_time": 1798209189,
+ "notes": "The login button now names the character it logs in, and uses the name and password in the boxes: picking another character from your phone's passwords no longer logs in the one saved before. Hunger and thirst no longer pop up over the game unless they really stopped something. Cerealians: hunts can use Charged Finger Beam. Your skill list is read right when another message came in between. No buff is cast before the app knows who you are. Event hunts stop walking back and forth after a creature they cannot reach. New game data from logs.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "045fd353084a4572d84533342f71cf4c293ae8658656278d22d8df4786c00709",
-  "size": 40842864
+  "sha256": "ba8238137487c266fa839d17208139f222040be41092cc67b5cba3bac28722d7",
+  "size": 40851288
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "6d789226d8d18186071e17356184ce88d60c9f0e796e9cbccce3d0a96e9ddad9",
-  "size": 50040992
+  "sha256": "770efbb70349bb7e380e94ebd546b29c8ac088a00e4cf128c571e282a5f0b916",
+  "size": 50048612
  }
 }
