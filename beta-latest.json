@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.75",
- "code": 75,
- "commit": "9e66237",
- "commit_time": 1798224860,
- "notes": "Light theme: the game screen stays black with its bright colours; only the app around it is light, and the Stop button is readable. Event hunts that find nobody sense again after 1 minute instead of standing still for 10. From beta 74: Enter and the joysticks leave a closed keyboard closed; theme Dark, Light or System under More, Display.",
+ "name": "0.6.3-beta.76",
+ "code": 76,
+ "commit": "d4ce2c0",
+ "commit_time": 1798229134,
+ "notes": "Hunts: a sleeping app page no longer holds up the game, and a fight gone silent is left in time. Hunts no longer stop when Group Infusion is refused. Attacks you never use are folded away. Sensei now answers: do I have a skill, how strong or boss, time to level, where to drink, SSJ 3 mastery, any /command, and how to use the app.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "3a7f5e6397dcc4236ebd99b265127b0e55b26c1821402a340674be5c50cafbde",
-  "size": 40964298
+  "sha256": "25f73cf96a5b79ed92dd6e20b360b5e67b76685af8e2280d2e678a27fb0a573a",
+  "size": 40977057
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "7e2e583317c25dd4e22a21b4ed0c6eab77b32b620459cb4d23199201bb4c4ad4",
-  "size": 50176639
+  "sha256": "c541cd8719dd94c3ae38b3a12835a2417688ad46d1a48ae8c2c6934f86c4e812",
+  "size": 50212939
  }
 }

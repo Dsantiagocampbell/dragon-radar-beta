@@ -118,7 +118,7 @@ New to the game, or not sure where to go? Start with the [Leveling guide](#level
 1. Go to the area you want to hunt in and type `look`.
 2. Open **Hunt**, then **Hunt: fight approved creatures**, and press **Where I am**.
 3. Tick the creatures you want. Only ticked ones are fought. **Tick the best 5 in these zones** chooses for you, and **Tick the event creatures** ticks the season's. The search box finds a creature by name, also on other planets. Creatures of an event that is over, such as November's turkeys, are left out until the event is back; the search still finds them.
-4. Untick **Keep going until I stop it** and set **Kills** to 5 until you trust it. Set **Rest below %** and **Flee at %**.
+4. Untick **Keep going until I stop it** and set **Kills** to 5 until you trust it. Set **Rest below %** (50 to 95) and **Flee at %** (30 to 80). A number outside that is set to the nearest one allowed.
 5. Press **Preview**, then **Hunt (LIVE)**.
 
 To change what a running hunt fights, tick or untick creatures and press **Hunt with these ticks (LIVE)**, the same button. It restarts the hunt with your new list, also when you started it with `/hunt` in Fado or another client. Preview works only while nothing runs.
@@ -252,6 +252,13 @@ Open **Sensei**, type a question and press **Ask Sensei**. It answers from your 
 - `what is the experience multiplier?`
 - `what does unlocked potential do?`
 - `what do I have for arms slot?` (or `what am I wearing`: from the equipment list you last read)
+- `how do I master Super Saiyan 3?`
+- `do I have Ki Shot?` (from your own `learn` list, so type `learn` once)
+- `how strong is a Mindless Soul?` or `is Santa Buu a boss?` (from your own fights and scouter readings, and the known boss lists)
+- `how long until I level?`
+- `where can I drink?`
+- `what are the event creatures?`
+- `what is /onsight?` (any Dragon Radar command)
 - `which class should I pick?` (for your race, level and learned attacks; type `score` and `learn` first. Also `what is the best class for a namek?` and `where is the class trainer?`)
 
 These need no download. For open questions you can add a free AI model that runs on your own device: on the phone, **Sensei options** then **Free on-device Sensei** (790 MB or 1.6 GB, use Wi-Fi). On a PC, install [Ollama](https://ollama.com) and pick a model under **Sensei options**. Model answers can be wrong, so check them.
@@ -510,6 +517,8 @@ Type these in the command box, or in your own client through the bridge. They st
 ## 12. Problems and answers
 
 **The app did not open (Windows).** Make sure you extracted the zip first. If it still fails, post `server.log` from `%LOCALAPPDATA%\DragonRadar` in the beta channel (paste that path into File Explorer).
+
+**The attack list shows moves I never use.** The game's own `learn` list marks them as Learned. Those open to every race that you never used are folded behind one button at the end of the list, under **More options** on the Hunt tab. Tap it to see them all.
 
 **Buttons do nothing.** Check that **Login complete** is ticked, then type `look` and `score`. For macros, triggers and routines, check whether **Preview** is still ticked.
 
