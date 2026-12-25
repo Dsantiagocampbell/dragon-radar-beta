@@ -177,7 +177,9 @@ You cannot type yourself into Oozaru. It comes rarely, after you kill a creature
 - you are in base form. In Super Saiyan, type `ssj revert` first.
 - it is between 7 PM and 6 AM in the game. From 12 AM to 6 AM the chance is much higher. A game hour is one real minute, so there is a night every 24 minutes.
 
-Type `/oozaru`, or ask Sensei "how do I turn Oozaru?", and it checks these against your last Score. Mastering Super Saiyan 3 needs that form, so you can only work on one of the two at a time.
+Type `/oozaru`, or ask Sensei "how do I turn Oozaru?", and it checks these against your last Score. `/oozaru` also asks the game for the hour (`time`), says how long the night still lasts, and shows your tries: every kill you made in base form with enough level and Rage, and how many of them at night. When you turn, the app tells you. If your Powerlevel jumps in the middle of a hunt, the low-PL flee stays on.
+
+There is no way to force it: stay in base form, keep hunting through the nights, and do your resting by day. Mastering Super Saiyan 3 needs that form, so you can only work on one of the two at a time.
 
 ### Karma
 
@@ -406,7 +408,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/attacks smart` | Use the cheapest of your attacks that finishes the creature. `/attacks order` always keeps your order |
 | `/packs off` | Stay in a fight with several strong creatures (`on` brings the safety back) |
 | `/mastery on` | Saiyans from level 50,000: [hunt below 50% PL to master Super Saiyan 3](#mastering-super-saiyan-3-saiyans). `/mastery` shows your kills so far, `/mastery off` ends it |
-| `/oozaru` | Saiyans and Half-Breeds: [what you still need for Oozaru](#oozaru-saiyans-and-half-breeds), and what it gives |
+| `/oozaru` | Saiyans and Half-Breeds: [what you still need for Oozaru](#oozaru-saiyans-and-half-breeds), whether it is night in the game, and your tries so far |
 | `/buffs off` | Stop using buffs (`on` brings them back) |
 | `/loot own` | Loot only your own kills. Also `on`, `hunts` and `never` |
 | `/autolearn detect karma` | Save learning points for one skill, and learn it at the first recall rest that can pay for it. `/autolearn any` ends the saving, `/autolearn off` leaves all learning to you |
