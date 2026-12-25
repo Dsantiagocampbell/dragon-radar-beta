@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.57",
- "code": 57,
- "commit": "d8325ed",
- "commit_time": 1798164587,
- "notes": "Oozaru: /oozaru now asks the game for the hour, says how long the night lasts and counts your tries, and the app tells you when you turn. The low-PL flee stays on when a transformation raises your PL in the middle of a hunt. /go to the Dead Zone from Earth no longer stops one room short in the sky above Korin's Tower. A chat line is no longer taken for someone in the room. The app does not start fighting back when you are already under your flee limit. A mistyped command names the one you may have meant.",
+ "name": "0.6.3-beta.58",
+ "code": 58,
+ "commit": "a32a0cd",
+ "commit_time": 1798165178,
+ "notes": "Walks at night: the game hides the names of exits to dark rooms while the sun is down, and the walk to Kami's pool went back and forth until sunrise. The app now fills those names in from the map it knows. Oozaru: /oozaru asks the game for the hour, says how long the night lasts and counts your tries, and the app tells you when you turn. The low-PL flee stays on when a transformation raises your PL in the middle of a hunt. /go to the Dead Zone from Earth no longer stops one room short in the sky. Kami's welcome no longer lands in your inbox. A mistyped command (/ape, /hunt herr) names the one you may have meant.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "17066d41a35035b6427763edb22327e0ee21cb2e5833999dc6723ec2bd632266",
-  "size": 40478603
+  "sha256": "96ce7d8c076ba52e706301677aa9fc945320c6632b197ccd74f0870ce6684f69",
+  "size": 40479708
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "2d48f8f058c609b826180dfc1bdd0bdc4e6f322b10075ffc51699c2a623c3205",
-  "size": 49654574
+  "sha256": "3eec35b2e485333f2c2dacce21dc025d0f308bde0e8a2ca1246599e21550d3e5",
+  "size": 49671154
  }
 }

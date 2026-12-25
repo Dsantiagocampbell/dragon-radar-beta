@@ -179,7 +179,7 @@ You cannot type yourself into Oozaru. It comes rarely, after you kill a creature
 
 Type `/oozaru`, or ask Sensei "how do I turn Oozaru?", and it checks these against your last Score. `/oozaru` also asks the game for the hour (`time`), says how long the night still lasts, and shows your tries: every kill you made in base form with enough level and Rage, and how many of them at night. When you turn, the app tells you. If your Powerlevel jumps in the middle of a hunt, the low-PL flee stays on.
 
-There is no way to force it: stay in base form, keep hunting through the nights, and do your resting by day. Mastering Super Saiyan 3 needs that form, so you can only work on one of the two at a time.
+There is no way to force it: stay in base form, keep hunting through the nights, and do your resting by day. In base form you have no aura to light the way, so outdoors at night the game leaves out the names of exits to dark rooms; the app fills them in from the map it knows and walks on. Mastering Super Saiyan 3 needs that form, so you can only work on one of the two at a time.
 
 ### Karma
 
