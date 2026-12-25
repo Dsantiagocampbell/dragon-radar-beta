@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.61",
- "code": 61,
- "commit": "72aa8cc",
- "commit_time": 1798171376,
- "notes": "Hunt (LIVE) now works while a hunt you started in Fado is running: it restarts the hunt with the creatures you just ticked, as /hunt does. Before, it only said that Sensei was playing. Ticks are saved before a hunt starts and when you switch to Fado. Keep going until I stop it is remembered, and is on if you never chose. The hunt also starts when the room is not confirmed yet, and rests on the spot where no way back from recall is known. When a button cannot start something, the game log now says why.",
+ "name": "0.6.3-beta.62",
+ "code": 62,
+ "commit": "529be4d",
+ "commit_time": 1798195420,
+ "notes": "Hunts and /go now survive the game restarting itself (COPYOVER). The room the game draws again when it comes back was taken for the answer to a step, and that could end an endless hunt. Recall, launch and steps now wait until the game is back, instead of being sent twice. The text under Explore now says correctly that a run goes on in the background only while you play through the Fado bridge.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "f9b48905052887f7d0348f2d37fafa3ba1d9b2be51decbf4a008be2ebb468cba",
-  "size": 40487775
+  "sha256": "8c235bf08e1fade5d808807fb4d964c4c22387eabde33ac5221a18d7e101b12e",
+  "size": 40488864
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "57cab18046fa575dcee4aba4c6f5f49f433bbd3801150dba3c46d1b6f57b706d",
-  "size": 49676400
+  "sha256": "1cc8954f930ca37cc72e8aa90a647efd225a5ef06b255ca6eca6a6717526814f",
+  "size": 49676200
  }
 }
