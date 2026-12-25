@@ -518,7 +518,7 @@ Type these in the command box, or in your own client through the bridge. They st
 
 **The app did not open (Windows).** Make sure you extracted the zip first. If it still fails, post `server.log` from `%LOCALAPPDATA%\DragonRadar` in the beta channel (paste that path into File Explorer).
 
-**The attack list shows moves I never use.** The game's own `learn` list marks them as Learned. Those open to every race that you never used are folded behind one button at the end of the list, under **More options** on the Hunt tab. Tap it to see them all.
+**The attack list shows moves I never use.** The game's own `learn` list marks them as Learned. Those open to every race that you never used are folded behind one button at the end of the list, under **More options** on the Hunt tab. Tap it to see them all. If the list shows too little, type `learn` once: Dragon Radar remembers it for each character, and the list updates.
 
 **Buttons do nothing.** Check that **Login complete** is ticked, then type `look` and `score`. For macros, triggers and routines, check whether **Preview** is still ticked.
 

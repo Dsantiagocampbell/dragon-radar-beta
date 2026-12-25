@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.76",
- "code": 76,
- "commit": "d4ce2c0",
- "commit_time": 1798229134,
- "notes": "Hunts: a sleeping app page no longer holds up the game, and a fight gone silent is left in time. Hunts no longer stop when Group Infusion is refused. Attacks you never use are folded away. Sensei now answers: do I have a skill, how strong or boss, time to level, where to drink, SSJ 3 mastery, any /command, and how to use the app.",
+ "name": "0.6.3-beta.77",
+ "code": 77,
+ "commit": "cdcb29c",
+ "commit_time": 1798230973,
+ "notes": "Your learned attacks are now kept for good for each character. An Android or any other race is never offered a Saiyan's Final Flash, Big Bang, Galick Gun and Kamehameha when its learn list is missing; the app reads learn by itself, before a hunt too, and the attack list updates at once.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "25f73cf96a5b79ed92dd6e20b360b5e67b76685af8e2280d2e678a27fb0a573a",
-  "size": 40977057
+  "sha256": "716f9a7f2b09b5f5678cc285eb3f7fef32a2bbd9db5a43ab7229df8218f8d52d",
+  "size": 40978143
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "c541cd8719dd94c3ae38b3a12835a2417688ad46d1a48ae8c2c6934f86c4e812",
-  "size": 50212939
+  "sha256": "0c7327980a4c5b4a078f18de6f4f7dabf766a54b31e96af7031155f863bd4832",
+  "size": 50212791
  }
 }
