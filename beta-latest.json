@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.77",
- "code": 77,
- "commit": "cdcb29c",
- "commit_time": 1798230973,
- "notes": "Your learned attacks are now kept for good for each character. An Android or any other race is never offered a Saiyan's Final Flash, Big Bang, Galick Gun and Kamehameha when its learn list is missing; the app reads learn by itself, before a hunt too, and the attack list updates at once.",
+ "name": "0.6.3-beta.78",
+ "code": 78,
+ "commit": "9806325",
+ "commit_time": 1798234350,
+ "notes": "New: Assist my leader (Automation > Triggers > Group leader, or /assist on): when your leader fights a creature in your room, the app types assist once and uses your attack rotation. Never players, bosses or creatures too strong for you. Also: warns when the leader is not in their own group (then nobody is paid for another's kills), and event hunts keep sensing every creature.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "716f9a7f2b09b5f5678cc285eb3f7fef32a2bbd9db5a43ab7229df8218f8d52d",
-  "size": 40978143
+  "sha256": "7a17b86dc7bfbe07724768d97a2289fc33d69525e6455a01bd58efd439da93d2",
+  "size": 40997685
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "0c7327980a4c5b4a078f18de6f4f7dabf766a54b31e96af7031155f863bd4832",
-  "size": 50212791
+  "sha256": "f99b612b49fe96b9c317570cfb560c1c5a13d56c72b68f87c17c5337e8246d30",
+  "size": 50242683
  }
 }

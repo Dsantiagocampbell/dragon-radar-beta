@@ -333,9 +333,21 @@ To go looking for them instead of waiting to meet one, type `/hunt event`: it se
 
 <img src="images/routines.png" width="400" alt="Routines"> <img src="images/scripts.png" width="400" alt="Scripts">
 
-**Playing in a group:** the others type `follow <leader>`, then the leader types `group <name>` for each of them, and `group self`. Everyone in the room then shares the experience of a kill, plus the group bonus. Only the leader needs to run a hunt: the others are led from room to room, and their map keeps up. The hunt watches only the leader's health, so keep an eye on weaker members.
+**Playing in a group:** the others type `follow <leader>`, then the leader types `group <name>` for each of them, and `group self`. Everyone in the room then shares the experience of a kill, plus the group bonus. Do not skip `group self`: without it nobody in the group is paid for another's kills. To check, type `group`: one name in the list must say (Head of Group). Dragon Radar warns you when it is missing. Only the leader needs to run a hunt: the others are led from room to room, and their map keeps up. The hunt watches only the leader's health, so keep an eye on weaker members.
 
 **Group leader** (under Triggers): type your leader's character name, and Dragon Radar follows three orders on the group channel, from that player only. `xpo vegeta` takes the ship to that planet (stand on a landing pad; it costs you the fare), `ess` picks up every essence in the room, and `flee` flees. If your group calls you by a nickname (`pum ess`), type that too. Based on the group triggers by ThanatosKeres.
+
+**Assist my leader** (in the same box, or `/assist on`): when your leader fights a creature in the room you are in, Dragon Radar types `assist <leader>` once, then uses your attack rotation until that creature is dead.
+
+- It never joins a fight with a player, a boss, a creature too strong for you, or one it does not know yet.
+- It stays out while you rest, for a few seconds after you type something, under half PL, and at very high fatigue. The low-PL flee is armed.
+- If you run a hunt of your own in the same room, it helps your leader first and then hunts on.
+- It does not follow your leader (type `follow <leader>` yourself) and it does not loot.
+- In a complete group (the leader typed `group self` too) you get your share of a kill whether you hit or not, so helping makes kills faster, not worth more.
+- Stop, a BotCheck and a chat alert turn it off until you turn it on again. A new leader has to be turned on too.
+- Leave it off during a solo leveling event: the game's `help sololeveling` says help from other players can cost you your event flag.
+
+<img src="images/group-leader.png" width="400" alt="The Group leader box with Assist my leader">
 
 **Self-care** eats, drinks and rests. **Training circuit** does pushups, situps and jogging, with breaks to recover.
 
@@ -507,6 +519,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | Command | What it does |
 |---|---|
 | `/leader Goku` | Follow only this player's group orders: `xpo <planet>`, `ess`, `flee`. `/leader Goku pum` adds your nickname, `/leader off` stops it |
+| `/assist on` | Join your leader's fights with creatures in your room; `/assist off` stops it |
 | `/inbox` | Messages players sent you. `/reply 1 thanks` answers the first |
 | `/alias ff = final %1` | Then `ff rat` sends `final rat` |
 | `/highlight essence = yellow` | Color matching lines. `/gag <words>` hides them |
