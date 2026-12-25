@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.71",
- "code": 71,
- "commit": "261f991",
- "commit_time": 1798213583,
- "notes": "/go finds its way through Evolution City: 175 more rooms are known one by one, and /go to the Dead Zone or Master Roshi no longer gets lost at Boulder Field. When one way is lost, it tries the next. /sense and /seeker work like /seek. Group Infusion is no longer focused every minute while it is still up.",
+ "name": "0.6.3-beta.72",
+ "code": 72,
+ "commit": "3f04338",
+ "commit_time": 1798216287,
+ "notes": "Ask Sensei what you wear in a slot, for example: what do I have for arms slot? It answers from your equipment list, with what you carry for it. /seek no longer says it found someone when the room does not show them: sense can follow another player whose name starts the same way. It then names the known way, for example /go kami.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "304730a95100ce543abbd439c9f62dbdfe1de97f4fa6a5fe0b986c2b3ea44adc",
-  "size": 40882130
+  "sha256": "863c4f11bd139caffbaa19f72c5f87f5c079013e11238f26dde175862bc6a1e1",
+  "size": 40891701
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "5e51a40fe9f39e06cf16130dd3688edeaa4e06a43240f85e5a485b4b35cd7d45",
-  "size": 50088684
+  "sha256": "f0b0587c5f16f3d4ca0b4124a805f035bc9bd7f57078efbabb7ceb6f002058ca",
+  "size": 50096760
  }
 }

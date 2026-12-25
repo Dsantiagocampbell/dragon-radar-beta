@@ -248,6 +248,7 @@ Open **Sensei**, type a question and press **Ask Sensei**. It answers from your 
 - `what is the current event?`
 - `what is the experience multiplier?`
 - `what does unlocked potential do?`
+- `what do I have for arms slot?` (or `what am I wearing`: from the equipment list you last read)
 
 These need no download. For open questions you can add a free AI model that runs on your own device: on the phone, **Sensei options** then **Free on-device Sensei** (790 MB or 1.6 GB, use Wi-Fi). On a PC, install [Ollama](https://ollama.com) and pick a model under **Sensei options**. Model answers can be wrong, so check them.
 
@@ -460,7 +461,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/go <place> on <planet> and hunt there` | Travel there from any planet, then hunt what you ticked until `/stop`. To name the creatures: `/go fire marsh on vegeta and hunt swamp beast` |
 | `/near shop go` | Walk to the nearest shop. Also `transport`, `blacksmith` and more; without `go` it only tells you |
 | `/spots` | The nearest rooms to rest in |
-| `/seek <name>` | Walk where sense points until the creature or person is in the room. `/seek and hunt <names>` does the same as `/hunt sense`. `/sense` and `/seeker` do the same as `/seek`. When the game says there is no direct path, try `/go <place>`: `/go roshi` knows the way to Master Roshi's island |
+| `/seek <name>` | Walk where sense points until the creature or person is in the room. `/seek and hunt <names>` does the same as `/hunt sense`. `/sense` and `/seeker` do the same as `/seek`. When the game says there is no direct path, try `/go <place>`: `/go roshi` knows the way to Master Roshi's island. `sense` follows the first name that starts with your word, players too: when the creature is not in the room at the end, Dragon Radar says so |
 | `/explore 40` | Explore 40 new rooms of this planet |
 | `/skymap` | Launch and survey the sky, to learn where you can land |
 | `/path start` | Record a walk. `/path save farm`, then `/path run farm` or `/path back farm` |
