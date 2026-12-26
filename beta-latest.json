@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.79",
- "code": 79,
- "commit": "c5d2af9",
- "commit_time": 1798244293,
- "notes": "Fixed: Assist my leader, Kill on sight and Fight back could all go silent until the app was restarted, when you typed a command in the same moment a fight was starting. They now start again by themselves.",
+ "name": "0.6.3-beta.80",
+ "code": 80,
+ "commit": "be8aebb",
+ "commit_time": 1798289295,
+ "notes": "Fixed: a jog the game refuses no longer blocks /train, /hunt, /go and /seek. /hunt event goes on after a death (three in 30 minutes end it) and turns back from bosses. Hunts and trips wait for daylight. Grinds stay on their planet and leave empty areas. Hunts skip ticked creatures of other planets. Assist says once why it is off. Rooms with cut-off names get them back.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "4803abeca80011782bf27c59f3cda05325db9e2d90aa8b03e3f29a3a5ea479e8",
-  "size": 41013422
+  "sha256": "2cd22373b29bc91518fb908c77cd73185d80658e60b8806f0dff6ac24bb4bc61",
+  "size": 41062827
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "39f776ba6b9f8323df70ebd9355c5958b8adc39030492e1deaa4d492fa5f84ef",
-  "size": 50257807
+  "sha256": "807f9b8fe67fd5297eee36b886dcc44acdd0c642017af951c77b4c87ae809a1f",
+  "size": 50304267
  }
 }

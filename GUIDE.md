@@ -321,7 +321,7 @@ At the top of **Triggers**, or `/onsight`.
 
 List creatures, and Dragon Radar attacks one with your attack rotation when it is in the room you walk into, or walks in. **Add the event creatures** fills in those of the event that is on; for Winter's Chill they are Sentient Snow Flurry, Festive Citizen, Happy Snowman, Santa's Helper Elf and Five Wise Men. Then tick **Kill on sight**. It never attacks players, bosses or creatures too strong for you, and nothing in Peaceful rooms, under half your power level, or after ten minutes without a command from you. Typing takes over; **Stop** turns it off until you tick it again.
 
-To go looking for them instead of waiting to meet one, type `/hunt event`: it senses each kind, walks where sense points, and fights. It fights only those creatures; `/hunt event ticked` also fights the ones you ticked in Hunt when it meets them. Your character needs the Sense skill for this. The answers look like this:
+To go looking for them instead of waiting to meet one, type `/hunt event`: it senses each kind, walks where sense points, and fights. It fights only those creatures; `/hunt event ticked` also fights the ones you ticked in Hunt when it meets them. Your character needs the Sense skill for this. It turns back when a boss is close by, and after a death it rests at recall and goes on; three deaths within 30 minutes end it. The answers look like this:
 
 <img src="images/command-event.png" width="640" alt="The onsight and hunt event commands">
 
@@ -340,7 +340,7 @@ To go looking for them instead of waiting to meet one, type `/hunt event`: it se
 **Assist my leader** (in the same box, or `/assist on`): when your leader fights a creature in the room you are in, Dragon Radar types `assist <leader>` once, then uses your attack rotation until that creature is dead.
 
 - It never joins a fight with a player, a boss, a creature too strong for you, or one it does not know yet.
-- It stays out while you rest, for a few seconds after you type something, under half PL, and at very high fatigue. The low-PL flee is armed.
+- It stays out while you rest, for a few seconds after you type something, under half PL, and at 90% fatigue (CPU for an Android) or more. That does not come down by itself: camp, then rest and sleep, or terminate and restart as an Android, in a Peaceful room. The low-PL flee is armed.
 - If you run a hunt of your own in the same room, it helps your leader first and then hunts on.
 - It does not follow your leader (type `follow <leader>` yourself) and it does not loot.
 - In a complete group (the leader typed `group self` too) you get your share of a kill whether you hit or not, so helping makes kills faster, not worth more.
@@ -349,7 +349,7 @@ To go looking for them instead of waiting to meet one, type `/hunt event`: it se
 
 <img src="images/group-leader.png" width="400" alt="The Group leader box with Assist my leader">
 
-**Self-care** eats, drinks and rests. **Training circuit** does pushups, situps and jogging, with breaks to recover.
+**Self-care** eats, drinks and rests. **Training circuit** does pushups, situps and jogging, with breaks to recover. The game does not let you jog while you follow someone; then it does the exercises only.
 
 <img src="images/self-care.png" width="400" alt="Self-care"> <img src="images/training.png" width="400" alt="Training circuit">
 
