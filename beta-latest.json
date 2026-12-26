@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.80",
- "code": 80,
- "commit": "be8aebb",
- "commit_time": 1798289295,
- "notes": "Fixed: a jog the game refuses no longer blocks /train, /hunt, /go and /seek. /hunt event goes on after a death (three in 30 minutes end it) and turns back from bosses. Hunts and trips wait for daylight. Grinds stay on their planet and leave empty areas. Hunts skip ticked creatures of other planets. Assist says once why it is off. Rooms with cut-off names get them back.",
+ "name": "0.6.3-beta.81",
+ "code": 81,
+ "commit": "e6d700b",
+ "commit_time": 1798290754,
+ "notes": "New: Rest when my leader rests (Auto > Triggers > Group leader). A follower who is tired camps and sleeps (Androids terminate), then finds the leader by sense and follows again. Rests for fatigue now really lower it, instead of ending at once. Creatures you kill by hand show up in the Hunt list, with seven of Cereal that were missing. Needs the Sense skill.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "2cd22373b29bc91518fb908c77cd73185d80658e60b8806f0dff6ac24bb4bc61",
-  "size": 41062827
+  "sha256": "b921e950be8e9b2fb6a0de6f4345b491aba9bc331c037c0bedbd921abbc0102e",
+  "size": 41068783
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "807f9b8fe67fd5297eee36b886dcc44acdd0c642017af951c77b4c87ae809a1f",
-  "size": 50304267
+  "sha256": "f01f36e8ec366987020d44f1ff1ad0d7df988fe9c27617a8351b783feb64523a",
+  "size": 50322675
  }
 }

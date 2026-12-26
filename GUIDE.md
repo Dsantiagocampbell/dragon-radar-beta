@@ -340,7 +340,10 @@ To go looking for them instead of waiting to meet one, type `/hunt event`: it se
 **Assist my leader** (in the same box, or `/assist on`): when your leader fights a creature in the room you are in, Dragon Radar types `assist <leader>` once, then uses your attack rotation until that creature is dead.
 
 - It never joins a fight with a player, a boss, a creature too strong for you, or one it does not know yet.
-- It stays out while you rest, for a few seconds after you type something, under half PL, and at 90% fatigue (CPU for an Android) or more. That does not come down by itself: camp, then rest and sleep, or terminate and restart as an Android, in a Peaceful room. The low-PL flee is armed.
+- It stays out while you rest, for a few seconds after you type something, under half PL, and at 90% fatigue (CPU for an Android) or more. That only comes down when you camp and sleep (an Android terminates), so rest now and then. The low-PL flee is armed.
+- **Rest when my leader rests** is on with it. When your leader camps or sits down in your room, and your fatigue (CPU) is at 50% or more, your PL under 70% or your Ki under 50%, you camp and sleep too; an Android terminates and restarts. While you sleep you do not follow. Once you have recovered you get up, look for your leader with `sense`, and follow again. This took an Android from 96% to 6% CPU in two minutes when done by hand.
+- It needs the Sense skill. Without it you only sit and rest until your leader gets up, which does not lower fatigue.
+- It only happens when your leader rests, so a leader who never rests leaves you tired. It stops, and tells you, if your leader took a ship or recalled, if a boss is on the way, or if something attacks you. `/assist rest off` turns it off.
 - If you run a hunt of your own in the same room, it helps your leader first and then hunts on.
 - It does not follow your leader (type `follow <leader>` yourself) and it does not loot.
 - In a complete group (the leader typed `group self` too) you get your share of a kill whether you hit or not, so helping makes kills faster, not worth more.
