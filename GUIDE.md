@@ -99,7 +99,7 @@ The Play tab looks like the Fado MUD client: a title bar, the game from edge to 
 - **The three dots** at the top right open the menu: the other tabs, **Stop everything**, connect and disconnect, joysticks on or off, command suggestions, theme (dark, light, system or Galo), text size and clear screen. An orange dot means one of the tabs has something new.
 - While something runs, the title bar says what it is, with a red **Stop** beside it.
 - **Fado text colours** in the menu gives the game text Fado's softer colours. **Dragon Radar look** goes back to the earlier Play tab, and **Fado look** there returns.
-- **Theme** in the menu switches the whole app between **Dark**, **Light**, **System** (as your phone is set) and **Galo**, the dark theme in black and white. It is also under **More**, **Display**, on every device. The game screen itself stays black in every theme, because the game's colours are made for it.
+- **Theme** in the menu switches the whole app between **Dark**, **Light**, **System** (as your phone is set) and **Galo**, the dark theme in black and white with a gold star. It is also under **More**, **Display**, on every device. The game screen itself stays black in every theme, because the game's colours are made for it.
 
 <img src="images/phone-light.png" width="260" alt="The Play tab in light colours"> <img src="images/phone-light-hunt.png" width="260" alt="The Hunt tab in light colours">
 
@@ -510,7 +510,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/go <place> on <planet> and hunt there` | Travel there from any planet, then hunt what you ticked until `/stop`. To name the creatures: `/go fire marsh on vegeta and hunt swamp beast`. `/go to earth and hunt in hyperbolic time chamber` works too |
 | `/near shop go` | Walk to the nearest shop. Also `transport`, `blacksmith` and more; without `go` it only tells you |
 | `/spots` | The nearest rooms to rest in |
-| `/seek <name>` | Walk where sense points until the creature or person is in the room. `/seek and hunt <names>` does the same as `/hunt sense`. `/sense` and `/seeker` do the same as `/seek`. When the game says there is no direct path, try `/go <place>`: `/go roshi` knows the way to Master Roshi's island. `sense` follows the first name that starts with your word, players too: when the creature is not in the room at the end, Dragon Radar says so |
+| `/seek <name>` | Walk where sense points until the creature or person is in the room. A creature that attacks on the way is fought, or fled from when it is too strong, and the walk goes on. `/seek and hunt <names>` does the same as `/hunt sense`. `/sense` and `/seeker` do the same as `/seek`. When the game says there is no direct path, try `/go <place>`: `/go roshi` knows the way to Master Roshi's island. `sense` follows the first name that starts with your word, players too: when the creature is not in the room at the end, Dragon Radar says so |
 | `/explore 40` | Explore 40 new rooms of this planet |
 | `/map extend` | The game's own scouter map, which also fills the map in Dragon Radar |
 | `/skymap` | Launch and survey the sky, to learn where you can land |
@@ -525,7 +525,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/lookup <name>` | A boss or item: where, level, stats, drops |
 | `/npcs <name>` | Where a trainer, shopkeeper or quest giver stands |
 | `/quests` | Your quests. `/quest <giver>` does the parts it knows |
-| `/inspect` | Read the stats of the gear in the shop you stand in. `/inspect planet` visits every shop there with unread gear, `/inspect bag` reads what you wear and carry, `/inspect list` shows it |
+| `/inspect` | Read the stats of the gear in the shop you stand in. `/inspect planet` visits every shop there with unread gear, `/inspect bag` reads what you wear and carry, `/inspect list` shows it. After `/inspect bag`, `/sensei what armor should i wear` names better pieces and where they are sold |
 | `/log <words>` | Search your game log |
 
 ### Your character and the game
