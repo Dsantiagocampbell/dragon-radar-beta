@@ -161,6 +161,17 @@ Choices follow your race: a Saiyan sees Final Flash and Final Shine, other races
 
 ![A hunt running](images/hunting.png)
 
+### AOE mode: whole rooms at once
+
+The fastest way to level where creatures stand in crowds. `/aoe on` switches it on, `/hunt aoe` starts such a hunt where you stand, `/aoe off` goes back to one at a time.
+
+- It casts your race's area attack, or Chaos Bomb if you have learned it, and keeps whichever does more damage. While creatures of the room are known to be standing it casts again at once; then it looks, loots once and moves on.
+- **Your group can stand beside you.** The game's help says these attacks do not work on other players, so group members no longer make the hunt fight one at a time. A Look shows players by their looks, not their names, so Dragon Radar types `group` once and goes by the members' races. Burst Shockwave and Diffusion Bullet are the exception: their help does not say so, and Dragon Radar does not use them next to a group member.
+- **Everyone in the group can cast.** A member who follows the leader with **Assist my leader** on and `/aoe on` clears the leader's room with their own area attack too.
+- It fights one at a time, and says why, when anybody who is not in your group is there, or a creature that is not ticked, a boss, or something too strong for a few casts.
+- A creature may take up to four casts, or up to six when at least that many creatures stand there. Everything an area attack hits fights back until it is dead, so for those longer clears the hunt first counts what the whole pack could do to you. If that is more than a quarter of your PL, it thins the room out one by one and then casts. `/aoe forget` clears what it has learned about creatures too tough for this.
+- It costs a lot of Ki. When that runs low the hunt rests as usual.
+
 ### More options
 
 Your attack order, buffs to keep up, melee skills, fighting back when something attacks you, flying, Zanzoken, and picking up essences. Leave a box empty and Dragon Radar uses what your character has learned. The attacks offered are your own character's; one with no ki attack yet fights with kill and its melee skills.
@@ -181,7 +192,9 @@ While it is on, a hunt:
 
 - waits for Super Saiyan 3. In any other form it hunts with your normal limits and says so.
 - flees at 30% PL, and rests only a little, awake and on the spot, so you stay below 50%.
-- fights one creature at a time once you are low, leaves when three are on you, and leaves alone what could take half of your remaining PL within seconds.
+- clears whole rooms if [AOE mode](#aoe-mode-whole-rooms-at-once) is on. Once you are low, only creatures that one cast finishes; the kills count.
+- tells you after 100 kills in a row above 50% PL that none of them can count: those creatures do not hurt you. Hunt stronger ones, or turn AOE mode on so that whole packs hit back.
+- otherwise fights one creature at a time once you are low, leaves when three are on you, and leaves alone what could take half of your remaining PL within seconds.
 - keeps Barrier down until you are at 42%, so your PL comes down sooner.
 - still takes a full rest when you are worn out, after a death, or after two low-PL flees within ten minutes.
 
@@ -341,9 +354,10 @@ To go looking for them instead of waiting to meet one, type `/hunt event`: it se
 
 - It never joins a fight with a player, a boss, a creature too strong for you, or one it does not know yet.
 - It stays out while you rest, for a few seconds after you type something, under half PL, and at 90% fatigue (CPU for an Android) or more. That only comes down when you camp and sleep (an Android terminates), so rest now and then. The low-PL flee is armed.
-- **Rest when my leader rests** is on with it. When your leader camps or sits down in your room, and your fatigue (CPU) is at 50% or more, your PL under 70% or your Ki under 50%, you camp and sleep too; an Android terminates and restarts. While you sleep you do not follow. Once you have recovered you get up, look for your leader with `sense`, and follow again. This took an Android from 96% to 6% CPU in two minutes when done by hand.
+- **Rest when my leader rests** is on with it. When your leader camps or sits down in your room, and your fatigue (CPU) is at 50% or more, your PL under 70% or your Ki under 50%, you camp and sleep too; an Android terminates and restarts. Next to creatures that attack on sight it does this for fatigue only from 65% on. While you sleep you do not follow. Once you have recovered you get up, look for your leader with `sense`, and follow again. This took an Android from 96% to 6% CPU in two minutes when done by hand.
 - It needs the Sense skill. Without it you only sit and rest until your leader gets up, which does not lower fatigue.
 - It only happens when your leader rests, so a leader who never rests leaves you tired. It stops, and tells you, if your leader took a ship or recalled, if a boss is on the way, or if something attacks you. `/assist rest off` turns it off.
+- With `/aoe on` it clears the leader's room with your area attack instead, when every creature there is one it may fight. See [AOE mode](#aoe-mode-whole-rooms-at-once).
 - If you run a hunt of your own in the same room, it helps your leader first and then hunts on.
 - It does not follow your leader (type `follow <leader>` yourself) and it does not loot.
 - In a complete group (the leader typed `group self` too) you get your share of a kill whether you hit or not, so helping makes kills faster, not worth more.
@@ -466,7 +480,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | Command | What it does |
 |---|---|
 | `/style aoe` | Clear whole rooms. Also `packs`, `single` and `melee` |
-| `/aoe off` | Fight one creature at a time. `/aoe on` clears whole rooms again |
+| `/aoe off` | Fight one creature at a time. `/aoe on` clears [whole rooms](#aoe-mode-whole-rooms-at-once) again, also with your group beside you |
 | `/attacks smart` | Use the cheapest of your attacks that finishes the creature. `/attacks order` always keeps your order |
 | `/packs off` | Stay in a fight with several strong creatures (`on` brings the safety back) |
 | `/mastery on` | Saiyans from level 50,000: [hunt below 50% PL to master Super Saiyan 3](#mastering-super-saiyan-3-saiyans). `/mastery` shows your kills so far, `/mastery off` ends it |
@@ -522,7 +536,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | Command | What it does |
 |---|---|
 | `/leader Goku` | Follow only this player's group orders: `xpo <planet>`, `ess`, `flee`. `/leader Goku pum` adds your nickname, `/leader off` stops it |
-| `/assist on` | Join your leader's fights with creatures in your room; `/assist off` stops it |
+| `/assist Goku` | Make Goku your leader and join their fights. `/assist on` joins your present leader's fights with creatures in your room; `/assist off` stops it |
 | `/inbox` | Messages players sent you. `/reply 1 thanks` answers the first |
 | `/alias ff = final %1` | Then `ff rat` sends `final rat` |
 | `/highlight essence = yellow` | Color matching lines. `/gag <words>` hides them |

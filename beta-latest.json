@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.81",
- "code": 81,
- "commit": "e6d700b",
- "commit_time": 1798290754,
- "notes": "New: Rest when my leader rests (Auto > Triggers > Group leader). A follower who is tired camps and sleeps (Androids terminate), then finds the leader by sense and follows again. Rests for fatigue now really lower it, instead of ending at once. Creatures you kill by hand show up in the Hunt list, with seven of Cereal that were missing. Needs the Sense skill.",
+ "name": "0.6.3-beta.82",
+ "code": 82,
+ "commit": "d37a6a8",
+ "commit_time": 1798378583,
+ "notes": "Hunts are faster: Score every 15 seconds, not after each kill. AOE mode casts again at once, takes crowds that need up to six casts, works beside your group and in Mastery mode, and for followers (Assist my leader and /aoe on). Mastery mode says when no kill counts. Sensei answers Dragonball questions. /assist <name>. Fixed: rivers read as creatures, going back and forth, rests that ended at once.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "b921e950be8e9b2fb6a0de6f4345b491aba9bc331c037c0bedbd921abbc0102e",
-  "size": 41068783
+  "sha256": "ccb4423e5333006e08dd4ae029f286b01f65327efe37ddad99b104172e001fff",
+  "size": 41137911
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "f01f36e8ec366987020d44f1ff1ad0d7df988fe9c27617a8351b783feb64523a",
-  "size": 50322675
+  "sha256": "5047b1441a5739570c6bba61175875685c51aa72287fed1e9316297b350069a7",
+  "size": 50400823
  }
 }
