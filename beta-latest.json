@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.82",
- "code": 82,
- "commit": "d37a6a8",
- "commit_time": 1798378583,
- "notes": "Hunts are faster: Score every 15 seconds, not after each kill. AOE mode casts again at once, takes crowds that need up to six casts, works beside your group and in Mastery mode, and for followers (Assist my leader and /aoe on). Mastery mode says when no kill counts. Sensei answers Dragonball questions. /assist <name>. Fixed: rivers read as creatures, going back and forth, rests that ended at once.",
+ "name": "0.6.3-beta.83",
+ "code": 83,
+ "commit": "c6290b9",
+ "commit_time": 1798380474,
+ "notes": "Joysticks walk only north, east, south, west, up and down: they follow the game's pace, stop at walls and light the exits. Low PL with creatures still after you: hunts and grinds now recall from any planet instead of resting there. Detect Karma can be added to your buffs. A place that nearly kills you twice in 30 minutes is left. Typed northeast and the like are answered, not sent.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "ccb4423e5333006e08dd4ae029f286b01f65327efe37ddad99b104172e001fff",
-  "size": 41137911
+  "sha256": "ad9f1645bf917be63e16cda3a262c95b36d9547c8b356c932cf94d033a749dd4",
+  "size": 41141480
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "5047b1441a5739570c6bba61175875685c51aa72287fed1e9316297b350069a7",
-  "size": 50400823
+  "sha256": "eee39b4b578436e4ba268926a4f117921457ba2d27f1b1912d879f240712472b",
+  "size": 50403167
  }
 }

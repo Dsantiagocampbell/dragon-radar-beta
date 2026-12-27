@@ -94,7 +94,7 @@ The Play tab looks like the Fado MUD client: a title bar, the game from edge to 
 
 <img src="images/phone-play.png" width="260" alt="Playing on a phone"> <img src="images/phone-menu.png" width="260" alt="The menu of the Play tab">
 
-- **Joysticks:** the left one goes up and down, the right one walks in eight directions. Hold to keep walking, tap for `look`. They step aside while the keyboard is open.
+- **Joysticks:** the left one goes up and down, the right one walks north, east, south and west (the game has no diagonal moves). The letters that light up are the exits of the room. Hold to keep walking: it takes the next step when the next room shows, and stops where there is no way on; let go and push again to try anyway. Tap for `look`. They step aside while the keyboard is open.
 - **The three keys** beside the command box: send, earlier command, later command. With the keyboard closed they leave it closed, so you can walk with the joysticks and tap send to repeat your last command. Tap the box when you want to type; typing replaces the last command.
 - **The three dots** at the top right open the menu: the other tabs, **Stop everything**, connect and disconnect, joysticks on or off, command suggestions, theme (dark, light or system), text size and clear screen. An orange dot means one of the tabs has something new.
 - While something runs, the title bar says what it is, with a red **Stop** beside it.
@@ -301,6 +301,8 @@ You can also type it: `/go Capsule Corporation`, or `/near shop go`. When `clanr
 
 **Hunting in the Void.** The Void (Floating in the Void, Blackhole in the Void) works the same way: start with `/hunt` there, and Dragon Radar rests at the same pool. The way out passes nobody. The only known way back in is the Rip in Space, where the Demi-God Demon attacks. Dragon Radar enters only with at least 70% health, goes straight through, and flees if it is caught. It never fights there. Add `camp` to the hunt (`/hunt camp`) to rest on the spot instead.
 
+**If your power level runs low with creatures still after you.** The hunt recalls you to heal, even from another planet, and then travels back. In a hunt that keeps going until you stop it, a place that does this twice within 30 minutes is left for another one Dragon Radar knows; the third time, with nowhere else to go, the hunt ends after the rest.
+
 **If your character dies.** A hunt that rests and walks back on its own rests at recall after a death and then returns to the same place. Three deaths within 30 minutes end it.
 
 **When your signal drops.** On a phone in a car or the mountains, the game can go silent for minutes. A running hunt then sends nothing and waits, and goes on when the game answers again. If the connection is really gone, the app logs back in with your saved login and picks the hunt up.
@@ -486,7 +488,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/mastery on` | Saiyans from level 50,000: [hunt below 50% PL to master Super Saiyan 3](#mastering-super-saiyan-3-saiyans). `/mastery` shows your kills so far, `/mastery off` ends it |
 | `/oozaru` or `/ape` | Saiyans and Half-Breeds: [what you still need for Oozaru](#oozaru-saiyans-and-half-breeds), whether it is night in the game, and your tries so far |
 | `/oozaru on` | The Oozaru mode: hunts rest shortly before night and midnight when you are worn. `/oozaru off` ends it, `/hunt oozaru` switches it on and starts hunting |
-| `/buffs infravision` | Keep this buff up (name several with spaces). One you have not learned yet is saved and starts when you learn it |
+| `/buffs infravision` | Keep this buff up (name several with spaces). Detect Karma is kept up only if you name it here (`detect karma`). Naming buffs replaces the list |
 | `/buffs off` | Stop using buffs (`on` brings them back) |
 | `/loot own` | Loot only your own kills. Also `on`, `hunts` and `never` |
 | `/autolearn detect karma` | Save learning points for one skill, and learn it at the first recall rest that can pay for it. `/autolearn any` ends the saving, `/autolearn off` leaves all learning to you |
