@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.85",
- "code": 85,
- "commit": "8d6a962",
- "commit_time": 1798390021,
- "notes": "Event hunts stop for any event creature on the way instead of walking past. Chaos Bomb no longer ends a hunt; an attack the game refuses is followed by another. No more frozen seconds at the start of a round. One wait for a boss close by, then on to another area. /go to earth and hunt in hyperbolic time chamber works. At night the hunt says which lights help.",
+ "name": "0.6.3-beta.86",
+ "code": 86,
+ "commit": "968ef02",
+ "commit_time": 1798401527,
+ "notes": "New theme: Galo, in black and white. Three dots, Theme, Galo (or More, Display). Event hunts stop for any event creature on the way instead of walking past. Chaos Bomb no longer ends a hunt; an attack the game refuses is followed by another. No more frozen seconds at the start of a round. One wait for a boss close by, then on to another area. /go to earth and hunt in hyperbolic time chamber works. At night the hunt says which lights help.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "2192a384f3f86bfa25f45c24104a57cb50d571d45ca68b907e2dfab34b44808a",
-  "size": 41160005
+  "sha256": "2b80610a67d54211f7c446a944be47d77cd5dff9ec9309d5f0563bc702418578",
+  "size": 41164359
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "c49b0981c8fe60ed356099a46b7a5e21edc5af46620b87c182cee5d8552cc936",
-  "size": 50431559
+  "sha256": "3fcdc37efdc957900278505a03cc7cea2b2bb9bb996004f3949cce473ecba2e9",
+  "size": 50435730
  }
 }

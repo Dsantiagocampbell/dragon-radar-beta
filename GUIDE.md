@@ -96,10 +96,10 @@ The Play tab looks like the Fado MUD client: a title bar, the game from edge to 
 
 - **Joysticks:** the left one goes up and down, the right one walks north, east, south and west (the game has no diagonal moves). The letters that light up are the exits of the room. Hold to keep walking: it takes the next step when the next room shows, and stops where there is no way on; let go and push again to try anyway. Tap for `look`. They step aside while the keyboard is open.
 - **The three keys** beside the command box: send, earlier command, later command. With the keyboard closed they leave it closed, so you can walk with the joysticks and tap send to repeat your last command. Tap the box when you want to type; typing replaces the last command.
-- **The three dots** at the top right open the menu: the other tabs, **Stop everything**, connect and disconnect, joysticks on or off, command suggestions, theme (dark, light or system), text size and clear screen. An orange dot means one of the tabs has something new.
+- **The three dots** at the top right open the menu: the other tabs, **Stop everything**, connect and disconnect, joysticks on or off, command suggestions, theme (dark, light, system or Galo), text size and clear screen. An orange dot means one of the tabs has something new.
 - While something runs, the title bar says what it is, with a red **Stop** beside it.
 - **Fado text colours** in the menu gives the game text Fado's softer colours. **Dragon Radar look** goes back to the earlier Play tab, and **Fado look** there returns.
-- **Theme** in the menu switches the whole app between **Dark**, **Light** and **System** (as your phone is set). It is also under **More**, **Display**, on every device. The game screen itself stays black in every theme, because the game's colours are made for it.
+- **Theme** in the menu switches the whole app between **Dark**, **Light**, **System** (as your phone is set) and **Galo**, the dark theme in black and white. It is also under **More**, **Display**, on every device. The game screen itself stays black in every theme, because the game's colours are made for it.
 
 <img src="images/phone-light.png" width="260" alt="The Play tab in light colours"> <img src="images/phone-light-hunt.png" width="260" alt="The Hunt tab in light colours">
 
@@ -405,7 +405,7 @@ To go looking for them instead of waiting to meet one, type `/hunt event`: it se
 
 <img src="images/credits.png" width="480" alt="Credits">
 
-**Also here:** Fight recorder (saves three minutes of one fight), Session activity, Getting started, Credits, and Display (theme: dark, light or system, and compact view). The theme is kept on each device.
+**Also here:** Fight recorder (saves three minutes of one fight), Session activity, Getting started, Credits, and Display (theme: dark, light, system or Galo, and compact view). The theme is kept on each device.
 
 ---
 
