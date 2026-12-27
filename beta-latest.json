@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.83",
- "code": 83,
- "commit": "c6290b9",
- "commit_time": 1798380474,
- "notes": "Joysticks walk only north, east, south, west, up and down: they follow the game's pace, stop at walls and light the exits. Low PL with creatures still after you: hunts and grinds now recall from any planet instead of resting there. Detect Karma can be added to your buffs. A place that nearly kills you twice in 30 minutes is left. Typed northeast and the like are answered, not sent.",
+ "name": "0.6.3-beta.84",
+ "code": 84,
+ "commit": "a8daa7c",
+ "commit_time": 1798384123,
+ "notes": "AOE mode no longer takes your own claws for the area attack, so it keeps clearing rooms; Saiyan Invaders are no bosses. Hunts send one attack at a time, so a flee gets through. No walking back and forth at the edge of an area. Sandy Path is not White Sandy Path. Recall rest works without a fountain. Class advice counts an Android's upgrades. Keep Zanzoken stays on at login.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "ad9f1645bf917be63e16cda3a262c95b36d9547c8b356c932cf94d033a749dd4",
-  "size": 41141480
+  "sha256": "e4472804acb212b85dc344c4fe10a459c936c1be1d41df083c6dbe0b646aab57",
+  "size": 41152557
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "eee39b4b578436e4ba268926a4f117921457ba2d27f1b1912d879f240712472b",
-  "size": 50403167
+  "sha256": "a2ea46028282109238f54d4e90380e48d3093b2307bb1f3632d3b62d83a51f6c",
+  "size": 50426247
  }
 }

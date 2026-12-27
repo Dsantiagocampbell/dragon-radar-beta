@@ -170,6 +170,7 @@ The fastest way to level where creatures stand in crowds. `/aoe on` switches it 
 - **Everyone in the group can cast.** A member who follows the leader with **Assist my leader** on and `/aoe on` clears the leader's room with their own area attack too.
 - It fights one at a time, and says why, when anybody who is not in your group is there, or a creature that is not ticked, a boss, or something too strong for a few casts.
 - A creature may take up to four casts, or up to six when at least that many creatures stand there. Everything an area attack hits fights back until it is dead, so for those longer clears the hunt first counts what the whole pack could do to you. If that is more than a quarter of your PL, it thins the room out one by one and then casts. `/aoe forget` clears what it has learned about creatures too tough for this.
+- An area attack in your attack order (Scatter Finger Beam, for example) does not switch this mode on: without `/aoe on` it only takes its turn against one creature at a time, and the hunt tells you so once.
 - It costs a lot of Ki. When that runs low the hunt rests as usual.
 
 ### More options
@@ -272,7 +273,7 @@ Open **Sensei**, type a question and press **Ask Sensei**. It answers from your 
 - `where can I drink?`
 - `what are the event creatures?`
 - `what is /onsight?` (any Dragon Radar command)
-- `which class should I pick?` (for your race, level and learned attacks; type `score` and `learn` first. Also `what is the best class for a namek?` and `where is the class trainer?`)
+- `which class should I pick?` (for your race, level and learned attacks; type `score` and `learn` first, and on an Android `upgrade` too. Also `what is the best class for a namek?` and `where is the class trainer?`)
 
 These need no download. For open questions you can add a free AI model that runs on your own device: on the phone, **Sensei options** then **Free on-device Sensei** (790 MB or 1.6 GB, use Wi-Fi). On a PC, install [Ollama](https://ollama.com) and pick a model under **Sensei options**. Model answers can be wrong, so check them.
 
@@ -300,6 +301,10 @@ You can also type it: `/go Capsule Corporation`, or `/near shop go`. When `clanr
 **Hunting in the Dead Zone.** Start a hunt there with `/hunt`. When you need rest, Dragon Radar walks back to the Room of Spirit and Time behind Kami's house, drinks from the pool, camps, rests and sleeps (an Android terminates and restarts instead), then walks back and hunts again. It goes on until you stop it. Nothing on the way gives food, so carry some if you want it to eat.
 
 **Hunting in the Void.** The Void (Floating in the Void, Blackhole in the Void) works the same way: start with `/hunt` there, and Dragon Radar rests at the same pool. The way out passes nobody. The only known way back in is the Rip in Space, where the Demi-God Demon attacks. Dragon Radar enters only with at least 70% health, goes straight through, and flees if it is caught. It never fights there. Add `camp` to the hunt (`/hunt camp`) to rest on the spot instead.
+
+**When nothing is left to fight.** If creatures the hunt may fight stand right behind the edge of its area, it goes on there and says so, up to three more areas. A hunt told to stay where it is does not.
+
+**One attack at a time.** A hunt sends its next attack when it has seen the last one go off. The game does your commands one after another, so a flee never has to wait behind a row of attacks. The same goes for you: a macro that sends many attacks at once holds up everything after it.
 
 **If your power level runs low with creatures still after you.** The hunt recalls you to heal, even from another planet, and then travels back. In a hunt that keeps going until you stop it, a place that does this twice within 30 minutes is left for another one Dragon Radar knows; the third time, with nowhere else to go, the hunt ends after the rest.
 
@@ -499,12 +504,13 @@ Type these in the command box, or in your own client through the bridge. They st
 
 | Command | What it does |
 |---|---|
-| `/go <place>` | Travel there. A misspelled place gets a suggestion. When one way is lost, it tries the next one it knows |
+| `/go <place>` | Travel there. A place of exactly that name goes before one that only contains it. A misspelled place gets a suggestion. When one way is lost, it tries the next one it knows |
 | `/go <place> on <planet> and hunt there` | Travel there from any planet, then hunt what you ticked until `/stop`. To name the creatures: `/go fire marsh on vegeta and hunt swamp beast` |
 | `/near shop go` | Walk to the nearest shop. Also `transport`, `blacksmith` and more; without `go` it only tells you |
 | `/spots` | The nearest rooms to rest in |
 | `/seek <name>` | Walk where sense points until the creature or person is in the room. `/seek and hunt <names>` does the same as `/hunt sense`. `/sense` and `/seeker` do the same as `/seek`. When the game says there is no direct path, try `/go <place>`: `/go roshi` knows the way to Master Roshi's island. `sense` follows the first name that starts with your word, players too: when the creature is not in the room at the end, Dragon Radar says so |
 | `/explore 40` | Explore 40 new rooms of this planet |
+| `/map extend` | The game's own scouter map, which also fills the map in Dragon Radar |
 | `/skymap` | Launch and survey the sky, to learn where you can land |
 | `/path start` | Record a walk. `/path save farm`, then `/path run farm` or `/path back farm` |
 | `/pace 1` | Seconds between steps |
