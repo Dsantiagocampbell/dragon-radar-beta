@@ -304,6 +304,8 @@ You can also type it: `/go Capsule Corporation`, or `/near shop go`. When `clanr
 
 **When nothing is left to fight.** If creatures the hunt may fight stand right behind the edge of its area, it goes on there and says so, up to three more areas. A hunt told to stay where it is does not.
 
+**When it is pitch black.** Outdoors at night the game may show you no room at all. The hunt then waits for daylight, 6 to 8 minutes, and goes on by itself. To see at night you need two of these three (the game's `help 2light`): a light you hold, infravision, and the aura of a Super Saiyan. `equipment` shows your light behind **[Used as Light]**. Some lights burn out, and the more expensive ones last longer.
+
 **One attack at a time.** A hunt sends its next attack when it has seen the last one go off. The game does your commands one after another, so a flee never has to wait behind a row of attacks. The same goes for you: a macro that sends many attacks at once holds up everything after it.
 
 **If your power level runs low with creatures still after you.** The hunt recalls you to heal, even from another planet, and then travels back. In a hunt that keeps going until you stop it, a place that does this twice within 30 minutes is left for another one Dragon Radar knows; the third time, with nowhere else to go, the hunt ends after the rest.
@@ -341,7 +343,7 @@ At the top of **Triggers**, or `/onsight`.
 
 List creatures, and Dragon Radar attacks one with your attack rotation when it is in the room you walk into, or walks in. **Add the event creatures** fills in those of the event that is on; for Winter's Chill they are Sentient Snow Flurry, Festive Citizen, Happy Snowman, Santa's Helper Elf and Five Wise Men. Then tick **Kill on sight**. It never attacks players, bosses or creatures too strong for you, and nothing in Peaceful rooms, under half your power level, or after ten minutes without a command from you. Typing takes over; **Stop** turns it off until you tick it again.
 
-To go looking for them instead of waiting to meet one, type `/hunt event`: it senses each kind, walks where sense points, and fights. It fights only those creatures; `/hunt event ticked` also fights the ones you ticked in Hunt when it meets them. Your character needs the Sense skill for this. It turns back when a boss is close by, and after a death it rests at recall and goes on; three deaths within 30 minutes end it. The answers look like this:
+To go looking for them instead of waiting to meet one, type `/hunt event`: it senses each kind, walks where sense points, and fights. When it meets another event creature on the way, it stops and fights that one first. It fights only those creatures; `/hunt event ticked` also fights the ones you ticked in Hunt when it meets them. Your character needs the Sense skill for this. It turns back when a boss is close by, and after a death it rests at recall and goes on; three deaths within 30 minutes end it. The answers look like this:
 
 <img src="images/command-event.png" width="640" alt="The onsight and hunt event commands">
 
@@ -471,7 +473,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/level` | The [Leveling guide](#leveling-guide-where-you-level-fastest): where you level fastest now |
 | `/hunt` | Hunt the creatures you ticked. `/hunt sand troll 10` hunts ten of one kind |
 | `/hunt newbie` | Walk to your race's newbie zone and hunt there |
-| `/hunt event` | Look for the season's event creatures with sense, and fight them. `/hunt event ticked` also fights what you ticked in Hunt |
+| `/hunt event` | Look for the season's event creatures with sense, and fight each one it meets on the way. `/hunt event ticked` also fights what you ticked in Hunt |
 | `/hunt sense swamp beast on vegeta` | The same for any creature, on any planet you can reach |
 | `/onsight event` | [Kill on sight](#kill-on-sight) for the event creatures. `/onsight sand troll, cobra` makes your own list; `/onsight on`, `/onsight off` |
 | `/grind sand troll` | Hunt where you stand until `/stop`, resting at recall and walking back |
@@ -505,7 +507,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | Command | What it does |
 |---|---|
 | `/go <place>` | Travel there. A place of exactly that name goes before one that only contains it. A misspelled place gets a suggestion. When one way is lost, it tries the next one it knows |
-| `/go <place> on <planet> and hunt there` | Travel there from any planet, then hunt what you ticked until `/stop`. To name the creatures: `/go fire marsh on vegeta and hunt swamp beast` |
+| `/go <place> on <planet> and hunt there` | Travel there from any planet, then hunt what you ticked until `/stop`. To name the creatures: `/go fire marsh on vegeta and hunt swamp beast`. `/go to earth and hunt in hyperbolic time chamber` works too |
 | `/near shop go` | Walk to the nearest shop. Also `transport`, `blacksmith` and more; without `go` it only tells you |
 | `/spots` | The nearest rooms to rest in |
 | `/seek <name>` | Walk where sense points until the creature or person is in the room. `/seek and hunt <names>` does the same as `/hunt sense`. `/sense` and `/seeker` do the same as `/seek`. When the game says there is no direct path, try `/go <place>`: `/go roshi` knows the way to Master Roshi's island. `sense` follows the first name that starts with your word, players too: when the creature is not in the room at the end, Dragon Radar says so |
