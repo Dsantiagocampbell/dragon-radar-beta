@@ -399,7 +399,9 @@ To go looking for them instead of waiting to meet one, type `/hunt event`: it se
 
 <img src="images/game-log.png" width="480" alt="Game log">
 
-**Sync.** Optional, for people with two devices. It shares maps, notes and routines between them through a *private* GitHub repository of your own. With sync on, a copy of your game log also goes to that private repository of yours once a day (`/uploadlog off` stops it). Testers can leave this alone and only use **Check for updates** here.
+**Sync.** Optional, for people with two devices. It shares maps, notes and routines between them through a *private* GitHub repository of your own. With sync on, a copy of your game log also goes to that private repository of yours once a day (`/uploadlog off` stops it). The token you were given for sending logs does not turn this on; it only sends logs. Testers can leave this alone and only use **Check for updates** here.
+
+To set up a second device, or a second Dragon Radar on the same phone: on the one that already syncs tap **Copy sync setup to another device**, then on the other tap **Set up from another device** and enter the code and the 6-digit PIN. The code works for 10 minutes. Use it only on your own devices.
 
 <img src="images/sync.png" width="480" alt="Sync and updates">
 

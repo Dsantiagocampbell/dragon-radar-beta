@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.87",
- "code": 87,
- "commit": "dc256fa",
- "commit_time": 1798408688,
- "notes": "Galo theme: more life, with the star's gold and pure white. Rooms are read about five times faster, so long maps no longer slow each step. Event hunts look around faster and for less time. /seek deals with an attacker and goes on. /inspect outside a shop ends at once. A look-alike room no longer ends a walk. New: ask Sensei what armor should I wear.",
+ "name": "0.6.3-beta.88",
+ "code": 88,
+ "commit": "d28bfdc",
+ "commit_time": 1798420947,
+ "notes": "Sync: a phone can now be set up from another device or from the other Dragon Radar on the same phone (More > Sync). That form never opened on a phone before. When sync is off, the app says why and how to turn it on, and Sync now always answers. Map notes, Clear log and Delete script ask their question on the phone again.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "b95dc7b52bca594489015421392ba87d7a94d07dd8ef2b15d1d32e289f1c4e59",
-  "size": 41184116
+  "sha256": "a92759a0871a65d5ba51ec333dac689fad503ab7b08210db28ac4bc291628e99",
+  "size": 41185000
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "534f262f9a6d455bf699929d98f23311411e306168732a9219004c9e03ec118f",
-  "size": 50452474
+  "sha256": "5b8c3b40aa159b9bb5e9c0b5f583052661fc094832f2c6503ae525c02537193a",
+  "size": 50453086
  }
 }
