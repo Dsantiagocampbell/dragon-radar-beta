@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.89",
- "code": 89,
- "commit": "31fa9c2",
- "commit_time": 1798422339,
- "notes": "Map tab > Game map: the bought planet maps of Earth, Vegeta and Subzero (and part of Namek) are there for everyone, and Arlia, Cereal, Hell and Senkakusha show their drawn map. Maps you buy now sync, and come to everyone from game logs. /go can use them when it knows no other way.",
+ "name": "0.6.3-beta.90",
+ "code": 90,
+ "commit": "e052396",
+ "commit_time": 1798490064,
+ "notes": "After a dropped connection the app wakes your character and goes on with hunts, event hunts and trips; a dead connection is noticed in 4 minutes, not 16. Event searches walk straight roads faster. Gear on the ground is no longer taken for a boss. The Tree of Might's trunk and a recall during a fight no longer end a hunt. If the phone closed the app in the middle of a hunt, the next login says so.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "e101c78dadd1039a41bd0ea5b7eb6770d1590193fb598a223b44ac4ddf637ece",
-  "size": 41200737
+  "sha256": "1b41708a1ad830cadc1316279b0e73a51cb9e4e08d5bc79027b752c7f1274f81",
+  "size": 41277618
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "00772e47364451449d680c3663e71eb028f2e14810c4d753939a7e8bccfab0e0",
-  "size": 50481586
+  "sha256": "4093781e662206631953a99878cf6518c40ef0dee3357735304d7c085f926a32",
+  "size": 50554442
  }
 }

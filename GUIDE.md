@@ -575,6 +575,10 @@ Type these in the command box, or in your own client through the bridge. They st
 
 **What I type shows as dots.** That is **Hide input / no history**, which is on only until you are in the game. If you are in the game and still see dots, or a **Connect** button although the game is running, update to Beta 64 or later.
 
+**The connection dropped during a hunt.** With your login saved (**More**, **Saved character login**), Dragon Radar logs back in by itself, wakes your character if it was asleep, and goes on with a hunt, an event hunt, or a `/go <place> and hunt there`. A connection that has gone dead without a word is noticed after about four minutes. Quests and plans do not go on by themselves; it tells you so.
+
+**It says the app was closed in the middle of a hunt.** The phone or PC ended Dragon Radar while it was playing, so nobody watched your character until you came back. Start the hunt again yourself. On a phone, set the battery to **Unrestricted** (see above).
+
 **It says my character was logged in somewhere else.** Another app or device logged in with the same character, and the game keeps only the newest login. Dragon Radar stays out until you press **Connect**.
 
 **The phone says "App not installed".** Free some space and try again. If it still happens, tell us your phone model.
