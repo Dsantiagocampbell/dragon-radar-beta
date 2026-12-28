@@ -295,6 +295,7 @@ Type `look` and `list` in a shop to add its stock. **Inspect this shop's gear** 
 - **Nearest** finds the closest shop, Peaceful room and so on.
 - **Lock room** keeps the app from walking through it. **Note** saves your own remark.
 - Dots mark what is there: bosses, quest givers, shops and people.
+- **Game map**, further down, has the planet maps you can buy in the game: the way to each place from that planet's recall. The maps of Earth, Vegeta and Subzero, and a part of Namek's, are built in. For the other planets you see the drawn map until somebody reads the bought one. If you buy one, tap **Read my bought map**, then send your game log so everyone gets it.
 
 You can also type it: `/go Capsule Corporation`, or `/near shop go`. When `clanrecall` is ready and saves you the ship's fare or a long walk, it goes through your clan's hall, also on the planet you are already on (type `clanrecall` once, so it knows your hall). The game allows it once an hour. The app keeps track of that, also when you typed it yourself, and tells you how many minutes are left when it has to take another way. A trip can cross planets and fly where it has to: `/go dead zone` takes the ship to Earth, climbs Korin's Tower, takes off, and goes on past Kami's Lookout. The creatures there are very strong, so check them with your scouter first.
 

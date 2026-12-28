@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.88",
- "code": 88,
- "commit": "d28bfdc",
- "commit_time": 1798420947,
- "notes": "Sync: a phone can now be set up from another device or from the other Dragon Radar on the same phone (More > Sync). That form never opened on a phone before. When sync is off, the app says why and how to turn it on, and Sync now always answers. Map notes, Clear log and Delete script ask their question on the phone again.",
+ "name": "0.6.3-beta.89",
+ "code": 89,
+ "commit": "31fa9c2",
+ "commit_time": 1798422339,
+ "notes": "Map tab > Game map: the bought planet maps of Earth, Vegeta and Subzero (and part of Namek) are there for everyone, and Arlia, Cereal, Hell and Senkakusha show their drawn map. Maps you buy now sync, and come to everyone from game logs. /go can use them when it knows no other way.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "a92759a0871a65d5ba51ec333dac689fad503ab7b08210db28ac4bc291628e99",
-  "size": 41185000
+  "sha256": "e101c78dadd1039a41bd0ea5b7eb6770d1590193fb598a223b44ac4ddf637ece",
+  "size": 41200737
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "5b8c3b40aa159b9bb5e9c0b5f583052661fc094832f2c6503ae525c02537193a",
-  "size": 50453086
+  "sha256": "00772e47364451449d680c3663e71eb028f2e14810c4d753939a7e8bccfab0e0",
+  "size": 50481586
  }
 }
