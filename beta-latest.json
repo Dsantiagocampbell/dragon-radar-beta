@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.90",
- "code": 90,
- "commit": "e052396",
- "commit_time": 1798490064,
- "notes": "After a dropped connection the app wakes your character and goes on with hunts, event hunts and trips; a dead connection is noticed in 4 minutes, not 16. Event searches walk straight roads faster. Gear on the ground is no longer taken for a boss. The Tree of Might's trunk and a recall during a fight no longer end a hunt. If the phone closed the app in the middle of a hunt, the next login says so.",
+ "name": "0.6.3-beta.91",
+ "code": 91,
+ "commit": "625ac0d",
+ "commit_time": 1798551672,
+ "notes": "Tap an area in the Hunt tab to switch it off: hunts stay out and the ticks stay. AOE mode no longer gives up because a weak creature you did not tick walks by. A stalled connection no longer makes a creature count as too strong. The app reconnects by itself again when the game goes silent, and low health no longer stops the walk to a rest.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "1b41708a1ad830cadc1316279b0e73a51cb9e4e08d5bc79027b752c7f1274f81",
-  "size": 41277618
+  "sha256": "926932317273d5d1a1a1f34b02d4114ea208c3aee23fdef9ff9af59e7d5b3d78",
+  "size": 41302203
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "4093781e662206631953a99878cf6518c40ef0dee3357735304d7c085f926a32",
-  "size": 50554442
+  "sha256": "7e9e0643ef3eb69aead3b49048e4c2ef8ccc14bfe188177b4925a15370e6ac91",
+  "size": 50589730
  }
 }

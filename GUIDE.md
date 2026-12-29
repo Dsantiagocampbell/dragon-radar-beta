@@ -121,6 +121,10 @@ New to the game, or not sure where to go? Start with the [Leveling guide](#level
 4. Untick **Keep going until I stop it** and set **Kills** to 5 until you trust it. Set **Rest below %** (50 to 95) and **Flee at %** (30 to 80). A number outside that is set to the nearest one allowed.
 5. Press **Preview**, then **Hunt (LIVE)**.
 
+**To keep hunts out of an area**, tap its name at the top of the list. Tap once to open an area, and once more to switch it off: the name is crossed out and says **off**. The creatures stay ticked for the other areas where they live. If you press Hunt while you stand in an area that is off, Dragon Radar goes to another one, or tells you when it knows none. Tap the name again, or type `/go <that area> and hunt`, to switch it on. **untick all** beside an area takes away the ticks of its creatures everywhere.
+
+**It stands there and does not fight.** The creatures there may be ticked and still be left alone, because they are too strong for you now. The hunt then says which ones, why, and where you would do better.
+
 To change what a running hunt fights, tick or untick creatures and press **Hunt with these ticks (LIVE)**, the same button. It restarts the hunt with your new list, also when you started it with `/hunt` in Fado or another client. Preview works only while nothing runs.
 
 ![Choosing creatures](images/hunt-pick.png)
@@ -168,7 +172,7 @@ The fastest way to level where creatures stand in crowds. `/aoe on` switches it 
 - It casts your race's area attack, or Chaos Bomb if you have learned it, and keeps whichever does more damage. While creatures of the room are known to be standing it casts again at once; then it looks, loots once and moves on.
 - **Your group can stand beside you.** The game's help says these attacks do not work on other players, so group members no longer make the hunt fight one at a time. A Look shows players by their looks, not their names, so Dragon Radar types `group` once and goes by the members' races. Burst Shockwave and Diffusion Bullet are the exception: their help does not say so, and Dragon Radar does not use them next to a group member.
 - **Everyone in the group can cast.** A member who follows the leader with **Assist my leader** on and `/aoe on` clears the leader's room with their own area attack too.
-- It fights one at a time, and says why, when anybody who is not in your group is there, or a creature that is not ticked, a boss, or something too strong for a few casts.
+- It fights one at a time, and says why, when anybody who is not in your group is there, or a creature that is not ticked, a boss, or something too strong for a few casts. A very weak creature you did not tick (under 5% of your PL, read by a scouter) does not hold the attack back, and may be hit. Townspeople and creatures of good karma always do.
 - A creature may take up to four casts, or up to six when at least that many creatures stand there. Everything an area attack hits fights back until it is dead, so for those longer clears the hunt first counts what the whole pack could do to you. If that is more than a quarter of your PL, it thins the room out one by one and then casts. `/aoe forget` clears what it has learned about creatures too tough for this.
 - An area attack in your attack order (Scatter Finger Beam, for example) does not switch this mode on: without `/aoe on` it only takes its turn against one creature at a time, and the hunt tells you so once.
 - It costs a lot of Ki. When that runs low the hunt rests as usual.
