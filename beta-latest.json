@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.91",
- "code": 91,
- "commit": "625ac0d",
- "commit_time": 1798551672,
- "notes": "Tap an area in the Hunt tab to switch it off: hunts stay out and the ticks stay. AOE mode no longer gives up because a weak creature you did not tick walks by. A stalled connection no longer makes a creature count as too strong. The app reconnects by itself again when the game goes silent, and low health no longer stops the walk to a rest.",
+ "name": "0.6.3-beta.92",
+ "code": 92,
+ "commit": "47fc51b",
+ "commit_time": 1798557232,
+ "notes": "Walks and trips are more than twice as fast, and the map keeps up when you follow somebody. Chased away twice with no kill, a hunt now recalls to rest; low health in a chase recalls from the first quiet room. Nights no longer end a long hunt, and /go tries another way when the map loses count. 54 new rooms, most of them on Earth.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "926932317273d5d1a1a1f34b02d4114ea208c3aee23fdef9ff9af59e7d5b3d78",
-  "size": 41302203
+  "sha256": "587383e6efe6610ac09fc20f48fe8e647f55e102b30990ffd7c3ec4f3f941502",
+  "size": 41344131
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "7e9e0643ef3eb69aead3b49048e4c2ef8ccc14bfe188177b4925a15370e6ac91",
-  "size": 50589730
+  "sha256": "02686c717e48b1657405a722569481b89b86fd57e8e6f9ec1c95585ecaaa93a4",
+  "size": 50642758
  }
 }

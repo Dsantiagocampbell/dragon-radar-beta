@@ -309,6 +309,8 @@ You can also type it: `/go Capsule Corporation`, or `/near shop go`. When `clanr
 
 **When nothing is left to fight.** If creatures the hunt may fight stand right behind the edge of its area, it goes on there and says so, up to three more areas. A hunt told to stay where it is does not.
 
+**When it is chased.** Two rounds in a row that end in a flee without a kill, with your PL under 60% and creatures still after you: the hunt recalls, rests, and then goes back. Under 35% PL it also recalls from the first quiet room a flee leads to. The game refuses a recall in the middle of a fight and in rooms marked No Recall.
+
 **When it is pitch black.** Outdoors at night the game may show you no room at all. The hunt then waits for daylight, 6 to 8 minutes, and goes on by itself. To see at night you need two of these three (the game's `help 2light`): a light you hold, infravision, and the aura of a Super Saiyan. `equipment` shows your light behind **[Used as Light]**. Some lights burn out, and the more expensive ones last longer.
 
 **One attack at a time.** A hunt sends its next attack when it has seen the last one go off. The game does your commands one after another, so a flee never has to wait behind a row of attacks. The same goes for you: a macro that sends many attacks at once holds up everything after it.
@@ -359,6 +361,8 @@ To go looking for them instead of waiting to meet one, type `/hunt event`: it se
 <img src="images/community-triggers.png" width="400" alt="Community triggers by ThanatosKeres">
 
 <img src="images/routines.png" width="400" alt="Routines"> <img src="images/scripts.png" width="400" alt="Scripts">
+
+**The map while you follow somebody:** with Auto-map on, every room you are led through is added to your map with the way between them, also at a fast pace. A room that looks exactly like others may be left out until you walk it again.
 
 **Playing in a group:** the others type `follow <leader>`, then the leader types `group <name>` for each of them, and `group self`. Everyone in the room then shares the experience of a kill, plus the group bonus. Do not skip `group self`: without it nobody in the group is paid for another's kills. To check, type `group`: one name in the list must say (Head of Group). Dragon Radar warns you when it is missing. Only the leader needs to run a hunt: the others are led from room to room, and their map keeps up. The hunt watches only the leader's health, so keep an eye on weaker members.
 
@@ -522,7 +526,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/map extend` | The game's own scouter map, which also fills the map in Dragon Radar |
 | `/skymap` | Launch and survey the sky, to learn where you can land |
 | `/path start` | Record a walk. `/path save farm`, then `/path run farm` or `/path back farm` |
-| `/pace 1` | Seconds between steps |
+| `/pace 1` | Seconds between steps, 0.3 to 5. 0.3 is the fastest and what it starts with; use a higher number when the game lags |
 
 ### Finding things
 
