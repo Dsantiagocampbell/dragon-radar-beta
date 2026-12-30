@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.92",
- "code": 92,
- "commit": "47fc51b",
- "commit_time": 1798557232,
- "notes": "Walks and trips are more than twice as fast, and the map keeps up when you follow somebody. Chased away twice with no kill, a hunt now recalls to rest; low health in a chase recalls from the first quiet room. Nights no longer end a long hunt, and /go tries another way when the map loses count. 54 new rooms, most of them on Earth.",
+ "name": "0.6.3-beta.93",
+ "code": 93,
+ "commit": "166e7f5",
+ "commit_time": 1798647039,
+ "notes": "A hunt now comes back when the connection drops again during the login. No more 7 to 10 second freezes around rests and food. A rest is no longer ended by the low PL it heals. Faster walks when tired. If all creatures of an area are too strong for you, the hunt says so within seconds and names a better place. Typing slips in /go are understood.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "587383e6efe6610ac09fc20f48fe8e647f55e102b30990ffd7c3ec4f3f941502",
-  "size": 41344131
+  "sha256": "2228ee577d339d9b2e0a3deab103a8250e325bc02ece6e7f207ea03c6967795b",
+  "size": 41511762
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "02686c717e48b1657405a722569481b89b86fd57e8e6f9ec1c95585ecaaa93a4",
-  "size": 50642758
+  "sha256": "22189359a13275a7c880b79c5014640317c617916b72b8594552789ea6780e66",
+  "size": 50806750
  }
 }

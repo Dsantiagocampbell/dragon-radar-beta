@@ -309,6 +309,8 @@ You can also type it: `/go Capsule Corporation`, or `/near shop go`. When `clanr
 
 **When nothing is left to fight.** If creatures the hunt may fight stand right behind the edge of its area, it goes on there and says so, up to three more areas. A hunt told to stay where it is does not.
 
+**When everything here is too strong.** If the hunt leaves out all the creatures of the area because they are too strong for you, it says so within half a minute, with the reason, and names a better place when it knows one. It does not move or stop by itself.
+
 **When it is chased.** Two rounds in a row that end in a flee without a kill, with your PL under 60% and creatures still after you: the hunt recalls, rests, and then goes back. Under 35% PL it also recalls from the first quiet room a flee leads to. The game refuses a recall in the middle of a fight and in rooms marked No Recall.
 
 **When it is pitch black.** Outdoors at night the game may show you no room at all. The hunt then waits for daylight, 6 to 8 minutes, and goes on by itself. To see at night you need two of these three (the game's `help 2light`): a light you hold, infravision, and the aura of a Super Saiyan. `equipment` shows your light behind **[Used as Light]**. Some lights burn out, and the more expensive ones last longer.
@@ -583,7 +585,7 @@ Type these in the command box, or in your own client through the bridge. They st
 
 **What I type shows as dots.** That is **Hide input / no history**, which is on only until you are in the game. If you are in the game and still see dots, or a **Connect** button although the game is running, update to Beta 64 or later.
 
-**The connection dropped during a hunt.** With your login saved (**More**, **Saved character login**), Dragon Radar logs back in by itself, wakes your character if it was asleep, and goes on with a hunt, an event hunt, or a `/go <place> and hunt there`. A connection that has gone dead without a word is noticed after about four minutes. Quests and plans do not go on by themselves; it tells you so.
+**The connection dropped during a hunt.** With your login saved (**More**, **Saved character login**), Dragon Radar logs back in by itself, wakes your character if it was asleep, and goes on with a hunt, an event hunt, or a `/go <place> and hunt there`. If the connection drops again while it is logging in, it tries again and still picks the same hunt up; **Disconnect** or `quit` ends that. A connection that has gone dead without a word is noticed after about four minutes. Quests and plans do not go on by themselves; it tells you so.
 
 **It says the app was closed in the middle of a hunt.** The phone or PC ended Dragon Radar while it was playing, so nobody watched your character until you came back. Start the hunt again yourself. On a phone, set the battery to **Unrestricted** (see above).
 
