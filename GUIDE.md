@@ -34,7 +34,7 @@ There is nothing else to install. Keep the browser tab open while Dragon Radar i
 
 You need Android 8 or newer on a 64-bit phone (nearly all phones since 2017).
 
-1. On the phone, open **[DragonRadar-Beta-Android.apk](https://github.com/Dsantiagocampbell/dragon-radar-beta/releases/latest/download/DragonRadar-Beta-Android.apk)** and let it download (47 MB).
+1. On the phone, open **[DragonRadar-Beta-Android.apk](https://github.com/Dsantiagocampbell/dragon-radar-beta/releases/latest/download/DragonRadar-Beta-Android.apk)** and let it download (74 MB).
 2. Tap the finished download. Android asks whether your browser may install apps: allow it, then go back and tap **Install**.
 3. If Play Protect says it does not know the app, choose **More details**, then **Install anyway**.
 4. Open **Dragon Radar Beta**. Allow notifications and, if asked, let it ignore battery saving. Without those, Android may close it when the screen is off.
@@ -66,7 +66,7 @@ You do not start from nothing. The app comes with what has been learned so far: 
 - **Stop** (top right, or the **Esc** key, or type `/stop`) ends everything Dragon Radar is doing.
 - **Typing a command yourself** also takes over from most things that are running. Talking does not: `say`, `tell`, `snet`, `gtell` and the like go to the game while your hunt or walk carries on.
 - Buttons marked **(LIVE)** send commands to the game. **Preview** shows the plan and sends nothing. Try Preview first.
-- **BotCheck:** if staff send one, automation stops and you get an alert. Answer it yourself. The app never answers for you.
+- **BotCheck:** if staff send one, automation stops and you get an alert. Answer it yourself. The app never answers for you. People talking about a BotCheck on a channel, your own words and the help page about it stop nothing.
 - **Stay at your keyboard or phone.** Follow DBE's own botting rules (`help botting` in the game). The app will not use public channels, mine ore or bid in auctions for you.
 - **Leaving the screen:** on a phone, what you started goes on when you look at another app; open Dragon Radar and press **Stop** to end it. On a PC, a hidden or minimized window stops it.
 - It never picks a fight with another player, and its hunts never attack bosses, shopkeepers or quest givers.
@@ -294,7 +294,7 @@ Open **Sensei**, type a question and press **Ask Sensei**. It answers from your 
 - `what is /onsight?` (any Dragon Radar command)
 - `which class should I pick?` (for your race, level and learned attacks; type `score` and `learn` first, and on an Android `upgrade` too. Also `what is the best class for a namek?` and `where is the class trainer?`)
 
-These need no download. For open questions you can add a free AI model that runs on your own device: on the phone, **Sensei options** then **Free on-device Sensei** (790 MB or 1.6 GB, use Wi-Fi). On a PC, install [Ollama](https://ollama.com) and pick a model under **Sensei options**. Model answers can be wrong, so check them.
+These need no download. For open questions you can add a free AI model that runs on your own device: on the phone, **Sensei options** then **Free on-device Sensei** (use Wi-Fi). Three models to choose from: **Fast** (790 MB), **Larger** (1.6 GB), and on Android phones with 8 GB of memory or more **Best: Gemma 4** (2.5 GB). In our test with 28 questions about the game Gemma got 23 right and Fast 10. Gemma goes back out of the phone's memory after five quiet minutes, and hunts go on if Android closes it. **Delete Gemma from this phone** gives the space back. On a PC, install [Ollama](https://ollama.com) and pick a model under **Sensei options**. Model answers can be wrong, so check them.
 
 **Library** has the wiki, plus two searchable lists:
 
@@ -595,6 +595,8 @@ Type these in the command box, or in your own client through the bridge. They st
 **The creature list is for the wrong area.** Type `look`, then press **Where I am**.
 
 **The phone stops when the screen is off.** In Android settings, open Apps, Dragon Radar Beta, Battery, and choose **Unrestricted**.
+
+**Android closed the app during a hunt.** With a saved login the hunt comes back: Android normally starts the app again by itself, and it logs in and goes on. If it does not, a notification says so, or open the app within ten minutes. After longer than that, after you closed the app yourself, or on a PC, it asks first: **Bring the hunt back** or **No**. `/resume` does the same. `/reconnect off` turns this off along with reconnecting.
 
 **The keyboard opens when I tap Enter or a joystick (phone).** Update to Beta 74 or later. Close the keyboard with Back first; from then on only a tap on the command box opens it.
 
