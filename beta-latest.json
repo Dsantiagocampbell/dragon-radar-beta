@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.103",
- "code": 103,
- "commit": "372c3ae",
- "commit_time": 1798748213,
- "notes": "Beta 103: a good connection is no longer cut when you type into a long hunt; one reconnect per drop. /hunt right after an update knows your way home. Chat typed without a channel no longer stops a hunt. New in 102: equipment your kill drops on the ground is picked up; your own fights are fled at your own limit; /go to places nobody walked to, and /go king piccolo.",
+ "name": "0.6.3-beta.104",
+ "code": 104,
+ "commit": "62546d8",
+ "commit_time": 1798749530,
+ "notes": "Beta 104: hunts no longer circle the same rooms, Teacher's Assistants can be hunted (tick them), a false scouter reading no longer closes rooms with Temple Monks once you killed one, and /go copes with a street one room longer than mapped. Event hunts sense faster. New in 103: no more cut connections in long hunts; chat typed without a channel no longer stops a hunt.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "fdad936160c4036e7c30e6c57e3653bb7a4e07c36888413d1ea57f18aa1a0520",
-  "size": 41856872
+  "sha256": "37fa23ce1d0994114aac2b9b2e92070a84f236edf351a22c54e17145f9770eba",
+  "size": 41871948
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "bb6b22a042b38cf1e667ec0720cceba75c2a85196319209a318d7dc63f0ee637",
-  "size": 77538908
+  "sha256": "0dab8d9ba2fa6ab7f1c7f48d6c10c681faefef71d498c364ce171ae319b60161",
+  "size": 77552620
  }
 }
