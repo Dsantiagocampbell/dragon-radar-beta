@@ -200,6 +200,8 @@ Your attack order, buffs to keep up, melee skills, fighting back when something 
 
 **Choose my moves for me** lets Dragon Radar pick your attacks by your race, class, form, level, PL and Ki. It measures your own fights: how hard each attack hits, how often, for how much Ki, and how long you wait for the next one. An attack you have not used yet counts by its help page until it is measured. The choice is renewed as you grow or change form. It is on until you save a rotation of your own; your rotation is kept, and comes back when you turn this off. **Show my best moves** (or `/moves`) shows the numbers behind the choice.
 
+**New attacks are tried out.** When you learn a new attack, your hunts use it 5 times and then tell you what it did: damage a use, how often it hit, its Ki, how long you wait after it, and whether hunts will use it from now on. It is tried only on creatures your character has beaten at least 25 times without trouble, one creature at a time, with at least 60% PL and 50% Ki, and never on a boss. If only the waiting time is still unknown and would decide, it gets up to 5 more tries. If you hunt with your own attack list, nothing is tried by itself; type `/tryout tri beam` and you get the comparison, while your list stays as it is. `/tryout` shows what is waiting, `/tryout off` turns it off. Area attacks, buffs and Self-Destruct are never tried this way.
+
 **Against each creature, use the one of these that ends the fight soonest** is on to start with. It counts the time to rest for the Ki too, so the big attacks are kept for the creatures that need them. Turn it off to always fight in your own order.
 
 **Bosses and other tough creatures.** `/moves bardock` says how much health it has, how long your best attack would take, how long you would stand its hits, and about how many fighters that needs. Hunts never fight tier bosses by themselves, because the game forbids botting them (`help botting`, rule 2: you must be active and moving to the boss yourself or with light triggers). When you fight one yourself, `/move` sends your best attack once, at the creature you are already fighting: one press, one attack. The **Best move** button under Quick commands on the Play tab does the same. Dragon Radar leaves such a fight to you, and flees only when your PL falls to your flee limit (40% to start with).
@@ -551,6 +553,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/aoe off` | Fight one creature at a time. `/aoe on` clears [whole rooms](#aoe-mode-whole-rooms-at-once) again, also with your group beside you |
 | `/attacks smart` | Against each creature, use the one of your attacks that ends the fight soonest. `/attacks order` always keeps your order |
 | `/moves` | Your best moves now, with their measured damage, waiting time and Ki. `/moves on` lets the app choose them; `/moves off` goes back to your own list |
+| `/tryout` | New attacks waiting to be tried in hunts. `/tryout tri beam` tries that one; `/tryout off` and `/tryout on` |
 | `/moves bardock` | What a fight with that creature takes, alone or in a group |
 | `/move` | Your best attack once, at the creature you are fighting (also the **Best move** button on the Play tab) |
 | `/packs off` | Stay in a fight with several strong creatures (`on` brings the safety back) |

@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.105",
- "code": 105,
- "commit": "02ffb99",
- "commit_time": 1798757361,
- "notes": "Beta 105: type /hunt yamcha or /hunt king piccolo and your character rests, goes there, starts the fight and fights it once; stay at the screen (game rule 2). From level 30,000 newbie bosses are hunted like any other creature (/newbies off stops that). Long ways back to a hunt now follow the game's sense instead of getting lost.",
+ "name": "0.6.3-beta.106",
+ "code": 106,
+ "commit": "6e9c0f3",
+ "commit_time": 1798761239,
+ "notes": "Beta 106: learn a new attack and your hunts try it 5 times, on creatures you beat easily, never on a boss or with low PL. Then you hear its damage, Ki and waiting time, and whether hunts will use it. With your own attack list, type /tryout tri beam to compare it. /tryout off stops the tries.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "2d823f9c88efc5d25bf11ef083dffb64701d28a0642731831db5613da9229b80",
-  "size": 41885261
+  "sha256": "525c946768d6dadb2f31b31833f8029a62ee49612763af0f1c695e9f0abfe331",
+  "size": 41889652
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "d2a1a99a1bbf3d2ac19944b3ca293ad2cb5cd6c1d95fb5fd699959c1e9f2ba04",
-  "size": 77577004
+  "sha256": "ce896be815ac7a41a54d59b183ddf8e31a9bde5f9ccbaea7991f47d2e3ba0860",
+  "size": 77593520
  }
 }
