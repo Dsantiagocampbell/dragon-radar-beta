@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.98",
- "code": 98,
- "commit": "773b95c",
- "commit_time": 1798689329,
- "notes": "New in 98: /go majinia finds the way in from Earth: the diary in the Dank Alley, Gluffin's talisman in the Burger King, the jump at the chocolate corpse. 96 rooms of Majinia are on the map. Beware its Licorice Quarter: the gang there kills a 5.5M character in seconds. You get a red warning at its edge, and /explore stays out of it. A boss named only in chat no longer gives a false warning.",
+ "name": "0.6.3-beta.99",
+ "code": 99,
+ "commit": "4492527",
+ "commit_time": 1798691971,
+ "notes": "New in 99: Majinia's bought map is built in: /go sticky candy palace, cotton candy land, majin arena, kid buu's body and more. The game's own boss list (help tier) is known: such a boss is named with its PL and fled from, not fought. Beside the chocolate corpse you are told to take the talisman off and hold it again. Fixed: /explore on plains, shop lists, a false alarm in the Burger King.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "a0d33def96340dc3144977c120d80c6a48b955ecc303bdcf7915f0799fc47673",
-  "size": 41659207
+  "sha256": "ff0ea6eb1114afa6122f553c009dc32ee897ec0a6bcc1c741ec319e06694f7c9",
+  "size": 41756537
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "e982860abc2c36b6c61f7bc3ca63435d356dc177fa6ffeb3699ee3c2c1e116ae",
-  "size": 77313632
+  "sha256": "28bddad672be0f7acf62632bec3b322fbc01ca674227521166157866a498e5d9",
+  "size": 77405440
  }
 }

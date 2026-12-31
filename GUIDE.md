@@ -69,7 +69,7 @@ You do not start from nothing. The app comes with what has been learned so far: 
 - **BotCheck:** if staff send one, automation stops and you get an alert. Answer it yourself. The app never answers for you. People talking about a BotCheck on a channel, your own words and the help page about it stop nothing. After one, turn **Keep Zanzoken up**, `/buffs on` and `/onsight on` back on yourself.
 - **Stay at your keyboard or phone.** Follow DBE's own botting rules (`help botting` in the game). The app will not use public channels, mine ore or bid in auctions for you.
 - **Leaving the screen:** on a phone, what you started goes on when you look at another app; open Dragon Radar and press **Stop** to end it. On a PC, a hidden or minimized window stops it.
-- It never picks a fight with another player, and its hunts never attack bosses, shopkeepers or quest givers.
+- It never picks a fight with another player, and its hunts never attack bosses, shopkeepers or quest givers. It knows the game's own boss list (`help tier`): when such a boss is in your room you get a warning with its power level, and if it attacks you, the app flees at once instead of fighting back.
 
 ---
 
@@ -319,7 +319,7 @@ Type `look` and `list` in a shop to add its stock. **Inspect this shop's gear** 
 - **Nearest** finds the closest shop, Peaceful room and so on.
 - **Lock room** keeps the app from walking through it. **Note** saves your own remark.
 - Dots mark what is there: bosses, quest givers, shops and people.
-- **Game map**, further down, has the planet maps you can buy in the game: the way to each place from that planet's recall. The maps of Earth, Vegeta and Subzero, and a part of Namek's, are built in. For the other planets you see the drawn map until somebody reads the bought one. If you buy one, tap **Read my bought map**, then send your game log so everyone gets it.
+- **Game map**, further down, has the planet maps you can buy in the game: the way to each place from that planet's recall. The maps of Earth, Vegeta, Subzero and Majinia, and a part of Namek's, are built in. For the other planets you see the drawn map until somebody reads the bought one. If you buy one, tap **Read my bought map**, then send your game log so everyone gets it.
 
 You can also type it: `/go Capsule Corporation`, or `/near shop go`. When `clanrecall` is ready and saves you the ship's fare or a long walk, it goes through your clan's hall, also on the planet you are already on (type `clanrecall` once, so it knows your hall). The game allows it once an hour. The app keeps track of that, also when you typed it yourself, and tells you how many minutes are left when it has to take another way. A trip can cross planets and fly where it has to: `/go dead zone` takes the ship to Earth, climbs Korin's Tower, takes off, and goes on past Kami's Lookout. The creatures there are very strong, so check them with your scouter first.
 
@@ -329,9 +329,13 @@ You can also type it: `/go Capsule Corporation`, or `/near shop go`. When `clanr
 2. It walks into the Burger King on Sunset Boulevard, to the Ball Pit and up to the Squishy Ground. Gluffin the Majin Assassin is there. It fights him only when your scouter does not say he is too strong and you have at least 70% health. If he is too strong, kill him with a group, take the Majinian Magic Talisman from the ground, and type `/go majinia` again.
 3. Back at the corpse it empties your off hand, wears the talisman and waits. About 6 seconds later you stand at a large cake. It puts your own item back in your hand and walks to Majinia Square, which is Peaceful and has a fountain.
 
+By hand: stand beside the corpse, type `remove talisman` if you already hold it, then `hold talisman`, and wait 6 seconds. Nothing else opens the way: only taking it in your hand right there starts the jump. Use the word `talisman`; `remove majin` can take off other gear with Majin in its name.
+
+**Places on Majinia.** The map that the Majin Merchant sells there is built in, so these work from Earth too: `/go sticky candy palace`, `/go cotton candy land`, `/go majin arena`, `/go sour taffy woods`, `/go kid buu's body`, `/go majinia spacestation` and `/go majinia freelance guild`. We have not walked most of those ways yet, and do not know what lives there. The map gives only directions, no room names, so the app cannot check each room on the way. It tells you at the end when you stand somewhere else. Stay close.
+
 **Stay out of the Licorice Quarter**, off Lollipop Lane in the south of Majinia. Its gang attacks on sight, many at once. A character with 5.5 million max PL died there in 14 seconds. You get a red warning when you stand next to it, and `/explore` does not go in, nor into the Buttercream District across the lane, which nobody has checked yet. A `/go` you type yourself is not stopped. The creatures seen in the rest of the city so far are weak.
 
-Keep the talisman: next time only step 3 is left. This was built from another player's directions and one real trip. The app has not made the whole trip by itself yet, so stay close the first time, and send your game log if it stops.
+Keep the talisman: next time only step 3 is left. This was built from another player's directions and three real trips by hand. The app has not made the whole trip by itself yet, so stay close the first time, and send your game log if it stops.
 
 **Hunting in the Dead Zone.** Start a hunt there with `/hunt`. When you need rest, Dragon Radar walks back to the Room of Spirit and Time behind Kami's house, drinks from the pool, camps, rests and sleeps (an Android terminates and restarts instead), then walks back and hunts again. It goes on until you stop it. Nothing on the way gives food, so carry some if you want it to eat.
 
