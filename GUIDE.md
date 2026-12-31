@@ -323,6 +323,16 @@ Type `look` and `list` in a shop to add its stock. **Inspect this shop's gear** 
 
 You can also type it: `/go Capsule Corporation`, or `/near shop go`. When `clanrecall` is ready and saves you the ship's fare or a long walk, it goes through your clan's hall, also on the planet you are already on (type `clanrecall` once, so it knows your hall). The game allows it once an hour. The app keeps track of that, also when you typed it yourself, and tells you how many minutes are left when it has to take another way. A trip can cross planets and fly where it has to: `/go dead zone` takes the ship to Earth, climbs Korin's Tower, takes off, and goes on past Kami's Lookout. The creatures there are very strong, so check them with your scouter first.
 
+**The way to Majinia.** No ship flies there; the way in is on Earth. `/go majinia` does these steps for you, and leaves out those you have done:
+
+1. It walks to the corner of the Dank Alley, 3 rooms south of Capsule Lane, where the chocolate corpse of a cloaked girl lies. It searches her until you get Cloaked Girl's Diary.
+2. It walks into the Burger King on Sunset Boulevard, to the Ball Pit and up to the Squishy Ground. Gluffin the Majin Assassin is there. It fights him only when your scouter does not say he is too strong and you have at least 70% health. If he is too strong, kill him with a group, take the Majinian Magic Talisman from the ground, and type `/go majinia` again.
+3. Back at the corpse it empties your off hand, wears the talisman and waits. About 6 seconds later you stand at a large cake. It puts your own item back in your hand and walks to Majinia Square, which is Peaceful and has a fountain.
+
+**Stay out of the Licorice Quarter**, off Lollipop Lane in the south of Majinia. Its gang attacks on sight, many at once. A character with 5.5 million max PL died there in 14 seconds. You get a red warning when you stand next to it, and `/explore` does not go in, nor into the Buttercream District across the lane, which nobody has checked yet. A `/go` you type yourself is not stopped. The creatures seen in the rest of the city so far are weak.
+
+Keep the talisman: next time only step 3 is left. This was built from another player's directions and one real trip. The app has not made the whole trip by itself yet, so stay close the first time, and send your game log if it stops.
+
 **Hunting in the Dead Zone.** Start a hunt there with `/hunt`. When you need rest, Dragon Radar walks back to the Room of Spirit and Time behind Kami's house, drinks from the pool, camps, rests and sleeps (an Android terminates and restarts instead), then walks back and hunts again. It goes on until you stop it. Nothing on the way gives food, so carry some if you want it to eat.
 
 **Hunting in the Void.** The Void (Floating in the Void, Blackhole in the Void) works the same way: start with `/hunt` there, and Dragon Radar rests at the same pool. The way out passes nobody. The only known way back in is the Rip in Space, where the Demi-God Demon attacks. Dragon Radar enters only with at least 70% health, goes straight through, and flees if it is caught. It never fights there. Add `camp` to the hunt (`/hunt camp`) to rest on the spot instead.
@@ -540,6 +550,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | Command | What it does |
 |---|---|
 | `/go <place>` | Travel there. A place of exactly that name goes before one that only contains it. A misspelled place gets a suggestion. When one way is lost, it tries the next one it knows |
+| `/go majinia` | The way to Majinia, which no ship flies to: gets the talisman on Earth when you have none, then uses it |
 | `/go <place> on <planet> and hunt there` | Travel there from any planet, then hunt what you ticked until `/stop`. To name the creatures: `/go fire marsh on vegeta and hunt swamp beast`. `/go to earth and hunt in hyperbolic time chamber` works too |
 | `/near shop go` | Walk to the nearest shop. Also `transport`, `blacksmith` and more; without `go` it only tells you |
 | `/spots` | The nearest rooms to rest in |
