@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.99",
- "code": 99,
- "commit": "4492527",
- "commit_time": 1798691971,
- "notes": "New in 99: Majinia's bought map is built in: /go sticky candy palace, cotton candy land, majin arena, kid buu's body and more. The game's own boss list (help tier) is known: such a boss is named with its PL and fled from, not fought. Beside the chocolate corpse you are told to take the talisman off and hold it again. Fixed: /explore on plains, shop lists, a false alarm in the Burger King.",
+ "name": "0.6.3-beta.100",
+ "code": 100,
+ "commit": "ee20f01",
+ "commit_time": 1798728526,
+ "notes": "New in 100: the group's leader helps the members too (Hunt > Group leader; /assist group off stops it). Assist works at 90% fatigue with plain blows while PL is 70% or more, and goes after a leader who left during your fight. /hunt here stays where you stand. Walks fight what they can beat instead of fleeing. The next attack no longer waits up to 12 seconds. /go by room exits goes further.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "ff0ea6eb1114afa6122f553c009dc32ee897ec0a6bcc1c741ec319e06694f7c9",
-  "size": 41756537
+  "sha256": "8087071c0952fce25ca9588497aedec50c089c292c6a5d2714fdeb92dd10ee27",
+  "size": 41803099
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "28bddad672be0f7acf62632bec3b322fbc01ca674227521166157866a498e5d9",
-  "size": 77405440
+  "sha256": "090d7e9a5e5358e9244dbc93e6c11eb07f16472ffd7b7b45c36c94cfbaf72356",
+  "size": 77464780
  }
 }

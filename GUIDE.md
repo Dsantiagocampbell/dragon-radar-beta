@@ -223,7 +223,7 @@ It counts your kills below 50% PL and switches itself off once the form looks ma
 
 **Where it goes.** In an easy place you heal faster than the creatures hit, and never get below 50%. The app starts with numbers measured over 55,000 kills of one Saiyan at about 4.7 to 5.5 million max PL. On Vegeta the Forgotten Valley gave about 6.5 such kills a minute and the Desert of Salvation about 4; on Cereal the Great Syrup River and the Sugar Forest gave over 6. Fire Marsh gave almost none. They are used when your own max PL is between 3.5 and 7.5 million. Your own hunts are counted too, and soon weigh more. `/mastery` lists the best places for you.
 
-A hunt never leaves the planet for this. It stays where you put it in the Dead Zone and the Void, when you add `stay` to `/hunt`, with creatures you name, and after `/go <place> and hunt`. To keep every hunt where you start it, untick **Go to the places where more kills count** or type `/mastery stay`; `/mastery move` switches it back on.
+A hunt never leaves the planet for this. It stays where you put it in the Dead Zone and the Void, when you add `stay` to `/hunt`, with `/hunt here`, with creatures you name, and after `/go <place> and hunt`. To keep every hunt where you start it, untick **Go to the places where more kills count** or type `/mastery stay`; `/mastery move` switches it back on.
 
 ### Oozaru (Saiyans and Half-Breeds)
 
@@ -335,7 +335,7 @@ By hand: stand beside the corpse, type `remove talisman` if you already hold it,
 
 **Stay out of the Licorice Quarter**, off Lollipop Lane in the south of Majinia. Its gang attacks on sight, many at once. A character with 5.5 million max PL died there in 14 seconds. You get a red warning when you stand next to it, and `/explore` does not go in, nor into the Buttercream District across the lane, which nobody has checked yet. A `/go` you type yourself is not stopped. The creatures seen in the rest of the city so far are weak.
 
-Keep the talisman: next time only step 3 is left. This was built from another player's directions and three real trips by hand. The app has not made the whole trip by itself yet, so stay close the first time, and send your game log if it stops.
+Keep the talisman: next time only step 3 is left. The app has made the whole trip by itself once so far, on an Android; searching the corpse took a few tries before the diary came. Stay close the first time, and send your game log if it stops. `recall` brings you home from Majinia.
 
 **Hunting in the Dead Zone.** Start a hunt there with `/hunt`. When you need rest, Dragon Radar walks back to the Room of Spirit and Time behind Kami's house, drinks from the pool, camps, rests and sleeps (an Android terminates and restarts instead), then walks back and hunts again. It goes on until you stop it. Nothing on the way gives food, so carry some if you want it to eat.
 
@@ -407,18 +407,20 @@ To go looking for them instead of waiting to meet one, type `/hunt event`: it se
 **Assist my leader** (in the same box, or `/assist on`): when your leader fights a creature in the room you are in, Dragon Radar types `assist <leader>` once, then uses your attack rotation until that creature is dead.
 
 - It never joins a fight with a player, a boss, a creature too strong for you, or one it does not know yet.
-- It stays out while you rest, for a few seconds after you type something, under half PL, and at 90% fatigue (CPU for an Android) or more. That only comes down when you camp and sleep (an Android terminates), so rest now and then. The low-PL flee is armed.
+- It stays out while you rest, for a few seconds after you type something, under half PL, and when you are tired and hurt: at 90% fatigue (CPU for an Android) or more it helps only while your PL is at 70% or more, and then with plain blows, without attacks that tire you further. Fatigue only comes down when you camp and sleep (an Android terminates), so rest now and then. The low-PL flee is armed. When it does not help, `/assist` tells you why.
 - **Rest when my leader rests** is on with it. When your leader camps or sits down in your room, and your fatigue (CPU) is at 50% or more, your PL under 70% or your Ki under 50%, you camp and sleep too; an Android terminates and restarts. Next to creatures that attack on sight it does this for fatigue only from 65% on. While you sleep you do not follow. Once you have recovered you get up, look for your leader with `sense`, and follow again. This took an Android from 96% to 6% CPU in two minutes when done by hand.
 - It needs the Sense skill. Without it you only sit and rest until your leader gets up, which does not lower fatigue.
 - It only happens when your leader rests, so a leader who never rests leaves you tired. It stops, and tells you, if your leader took a ship or recalled, if a boss is on the way, or if something attacks you. `/assist rest off` turns it off.
 - With `/aoe on` it clears the leader's room with your area attack instead, when every creature there is one it may fight. See [AOE mode](#aoe-mode-whole-rooms-at-once).
 - If you run a hunt of your own in the same room, it helps your leader first and then hunts on.
-- It does not follow your leader (type `follow <leader>` yourself) and it does not loot.
+- Type `follow <leader>` yourself; it does not do that for you. When your leader walks on while you are still fighting, it goes after them once your fight is over, if you have the Sense skill. It does not loot.
 - In a complete group (the leader typed `group self` too) you get your share of a kill whether you hit or not, so helping makes kills faster, not worth more.
 - Stop, a BotCheck and a chat alert turn it off until you turn it on again. A new leader has to be turned on too.
 - Leave it off during a solo leveling event: the game's `help sololeveling` says help from other players can cost you your event flag.
 
 <img src="images/group-leader.png" width="400" alt="The Group leader box with Assist my leader">
+
+**Help my group's members when I lead the group** (in the same box): when the group is yours and a creature fights a member in the room you are in, you join that fight in the same way and under the same rules, and take the loot afterwards. It is on by default and works only for the group's leader. Stop holds it back for 30 seconds. After a BotCheck or a chat alert it stays off until you switch it on again. `/assist group off` turns it off, `/assist group on` turns it on.
 
 **Self-care** eats, drinks and rests. **Training circuit** does pushups, situps and jogging, with breaks to recover. The game does not let you jog while you follow someone; then it does the exercises only.
 
@@ -594,7 +596,8 @@ Type these in the command box, or in your own client through the bridge. They st
 | Command | What it does |
 |---|---|
 | `/leader Goku` | Follow only this player's group orders: `xpo <planet>`, `ess`, `flee`. `/leader Goku pum` adds your nickname, `/leader off` stops it |
-| `/assist Goku` | Make Goku your leader and join their fights. `/assist on` joins your present leader's fights with creatures in your room; `/assist off` stops it |
+| `/assist Goku` | Make Goku your leader and join their fights. `/assist on` joins your present leader's fights with creatures in your room; `/assist off` stops it. With only `/assist` you see whom you help, or why not right now |
+| `/assist group off` | You lead the group: do not help its members in their fights. `/assist group on` helps them again (on by default) |
 | `/inbox` | Messages players sent you. `/reply 1 thanks` answers the first, without stopping what runs |
 | `/alias ff = final %1` | Then `ff rat` sends `final rat` |
 | `/highlight essence = yellow` | Color matching lines. `/gag <words>` hides them |
