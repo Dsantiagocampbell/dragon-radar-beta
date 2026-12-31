@@ -69,7 +69,7 @@ You do not start from nothing. The app comes with what has been learned so far: 
 - **BotCheck:** if staff send one, automation stops and you get an alert. Answer it yourself. The app never answers for you. People talking about a BotCheck on a channel, your own words and the help page about it stop nothing. After one, turn **Keep Zanzoken up**, `/buffs on` and `/onsight on` back on yourself.
 - **Stay at your keyboard or phone.** Follow DBE's own botting rules (`help botting` in the game). The app will not use public channels, mine ore or bid in auctions for you.
 - **Leaving the screen:** on a phone, what you started goes on when you look at another app; open Dragon Radar and press **Stop** to end it. On a PC, a hidden or minimized window stops it.
-- It never picks a fight with another player, and its hunts never attack bosses, shopkeepers or quest givers. It knows the game's own boss list (`help tier`): when such a boss is in your room you get a warning with its power level, and if it attacks you, the app flees at once instead of fighting back.
+- It never picks a fight with another player, and its hunts never attack tier bosses, shopkeepers or quest givers. Only you can send it to one, by typing `/hunt` with that boss's name. It knows the game's own boss list (`help tier`): when such a boss is in your room you get a warning with its power level, and if it attacks you, the app flees at once instead of fighting back.
 
 ---
 
@@ -202,7 +202,11 @@ Your attack order, buffs to keep up, melee skills, fighting back when something 
 
 **Against each creature, use the one of these that ends the fight soonest** is on to start with. It counts the time to rest for the Ki too, so the big attacks are kept for the creatures that need them. Turn it off to always fight in your own order.
 
-**Bosses and other tough creatures.** `/moves bardock` says how much health it has, how long your best attack would take, how long you would stand its hits, and about how many fighters that needs. Hunts never fight bosses, because the game forbids botting them. When you fight one yourself, `/move` sends your best attack once, at the creature you are already fighting: one press, one attack. The **Best move** button under Quick commands on the Play tab does the same. Dragon Radar leaves such a fight to you, and flees only when your PL falls to your flee limit (40% to start with).
+**Bosses and other tough creatures.** `/moves bardock` says how much health it has, how long your best attack would take, how long you would stand its hits, and about how many fighters that needs. Hunts never fight tier bosses by themselves, because the game forbids botting them (`help botting`, rule 2: you must be active and moving to the boss yourself or with light triggers). When you fight one yourself, `/move` sends your best attack once, at the creature you are already fighting: one press, one attack. The **Best move** button under Quick commands on the Play tab does the same. Dragon Radar leaves such a fight to you, and flees only when your PL falls to your flee limit (40% to start with).
+
+**One boss, by name.** `/hunt yamcha` or `/hunt king piccolo` is one fight with a tier boss, and only because you typed it. Your character rests, puts its buffs up, goes to the boss, says "ready" where that begins the fight (Yamcha and King Piccolo), fights with your best attacks and takes the loot. It flees at your own limit (40% PL, unless you changed it). It is over after that one fight, won or lost, and nothing starts it again. Stay at the screen: the game's rule asks for that, and moving you away is what it does to people who are not there. The answer to the command shows the boss's power level next to yours, so check it before you go.
+
+**Newbie bosses.** Creatures marked `[Newbie Boss]` in the game, like the Desert Dragon or the Evolution Park Champion, are fought like any other creature once your character is level 30,000, area attacks included. Below that, and for one that has killed you or hit you too hard, hunts still keep away. `/newbies off` keeps hunts away from all of them.
 
 A creature that killed you, or hurt you badly, is left out of hunts. Kill it three times yourself and hunts take it on again. The exception is a creature you have beaten dozens of times whose hits are tiny for you: then a crowd killed you, not that creature, and hunts keep it. Bosses are never hunted. Neither are people who give quests or sell things.
 
@@ -565,7 +569,9 @@ Type these in the command box, or in your own client through the bridge. They st
 | Command | What it does |
 |---|---|
 | `/go <place>` | Travel there. A place of exactly that name goes before one that only contains it. A misspelled place gets a suggestion. When one way is lost, it tries the next one it knows |
-| `/go king piccolo` | To where a boss of the game's list (`help tier`) stands, with his PL against yours. The fight is yours |
+| `/go king piccolo` | To where a boss of the game's list (`help tier`) stands, with his PL against yours. It does not start the fight |
+| `/hunt king piccolo` | The same, and one fight with him. Stay at the screen |
+| `/newbies off` | Hunts leave newbie bosses alone; `/newbies on` fights them from level 30,000 |
 | `/go majinia` | The way to Majinia, which no ship flies to: gets the talisman on Earth when you have none, then uses it |
 | `/go <place> on <planet> and hunt there` | Travel there from any planet, then hunt what you ticked until `/stop`. To name the creatures: `/go fire marsh on vegeta and hunt swamp beast`. `/go to earth and hunt in hyperbolic time chamber` works too |
 | `/near shop go` | Walk to the nearest shop. Also `transport`, `blacksmith` and more; without `go` it only tells you |

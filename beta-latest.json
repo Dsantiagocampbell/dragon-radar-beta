@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.104",
- "code": 104,
- "commit": "62546d8",
- "commit_time": 1798749530,
- "notes": "Beta 104: hunts no longer circle the same rooms, Teacher's Assistants can be hunted (tick them), a false scouter reading no longer closes rooms with Temple Monks once you killed one, and /go copes with a street one room longer than mapped. Event hunts sense faster. New in 103: no more cut connections in long hunts; chat typed without a channel no longer stops a hunt.",
+ "name": "0.6.3-beta.105",
+ "code": 105,
+ "commit": "02ffb99",
+ "commit_time": 1798757361,
+ "notes": "Beta 105: type /hunt yamcha or /hunt king piccolo and your character rests, goes there, starts the fight and fights it once; stay at the screen (game rule 2). From level 30,000 newbie bosses are hunted like any other creature (/newbies off stops that). Long ways back to a hunt now follow the game's sense instead of getting lost.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "37fa23ce1d0994114aac2b9b2e92070a84f236edf351a22c54e17145f9770eba",
-  "size": 41871948
+  "sha256": "2d823f9c88efc5d25bf11ef083dffb64701d28a0642731831db5613da9229b80",
+  "size": 41885261
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "0dab8d9ba2fa6ab7f1c7f48d6c10c681faefef71d498c364ce171ae319b60161",
-  "size": 77552620
+  "sha256": "d2a1a99a1bbf3d2ac19944b3ca293ad2cb5cd6c1d95fb5fd699959c1e9f2ba04",
+  "size": 77577004
  }
 }
