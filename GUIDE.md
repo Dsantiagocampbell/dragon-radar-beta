@@ -176,6 +176,8 @@ The numbers come from your own kills and the time they really took, at the exper
 | **Loot** | Every kill, only in hunts, only your own kills, or never |
 | **Keep going until I stop it** | When worn out it recalls, drinks, sleeps and walks back (Androids camp and terminate instead). No time limit |
 
+**Equipment that falls to the ground.** What a boss wore never goes into its corpse, so the game's own looting leaves it lying there. Dragon Radar picks it up when the game shows that the kill was yours, in hunts and in fights of your own, following the Loot setting above. It never takes anything from another player's kill. In a group it tells you what fell and leaves it there, because the group settles who gets it. When a flee took you out of the room first, it names the item and the room, so you can go back before it is gone.
+
 Choices follow your race: a Saiyan sees Final Flash and Final Shine, other races see their own attacks.
 
 ![A hunt running](images/hunting.png)
@@ -270,7 +272,7 @@ To raise your karma quickly, drink Sacred Water (`consume sacred`, 1,000 points)
 ### The other cards on this tab
 
 - **Sensei plays:** it hunts, rests, trains and explores by itself. **Train strength** raises Upper and Lower Body. **Sparring check** tells you whether you are ready to spar.
-- **Low-PL flee trigger:** sends FLEE once when your power level falls too low in a fight. Fleeing can fail, so keep watching.
+- **Low-PL flee trigger:** sends FLEE once when your power level falls too low in a fight. The limit of a hunt stays on after you stop it, but in a fight you start yourself, your own limit (40% to start with) counts when it is lower. Fleeing can fail, so keep watching.
 - **Quests:** every quest an NPC told you about: who, where, what they want. When one asks you something, a notice shows the question and the answer to type, usually `say yes`. **Do this quest** walks there and does the parts it knows.
 - **Training Academy:** for a brand-new character. Sensei walks the whole newbie tutorial.
 
@@ -325,7 +327,7 @@ Type `look` and `list` in a shop to add its stock. **Inspect this shop's gear** 
 - Dots mark what is there: bosses, quest givers, shops and people.
 - **Game map**, further down, has the planet maps you can buy in the game: the way to each place from that planet's recall. The maps of Earth, Vegeta, Subzero and Majinia, and a part of Namek's, are built in. For the other planets you see the drawn map until somebody reads the bought one. If you buy one, tap **Read my bought map**, then send your game log so everyone gets it.
 
-You can also type it: `/go Capsule Corporation`, or `/near shop go`. When `clanrecall` is ready and saves you the ship's fare or a long walk, it goes through your clan's hall, also on the planet you are already on (type `clanrecall` once, so it knows your hall). The game allows it once an hour. The app keeps track of that, also when you typed it yourself, and tells you how many minutes are left when it has to take another way. A trip can cross planets and fly where it has to: `/go dead zone` takes the ship to Earth, climbs Korin's Tower, takes off, and goes on past Kami's Lookout. The creatures there are very strong, so check them with your scouter first.
+You can also type it: `/go Capsule Corporation`, or `/near shop go`. A place nobody has walked to yet is reached by the known steps to the nearest room on the map, and from there by the names of the exits. When `clanrecall` is ready and saves you the ship's fare or a long walk, it goes through your clan's hall, also on the planet you are already on (type `clanrecall` once, so it knows your hall). The game allows it once an hour. The app keeps track of that, also when you typed it yourself, and tells you how many minutes are left when it has to take another way. A trip can cross planets and fly where it has to: `/go dead zone` takes the ship to Earth, climbs Korin's Tower, takes off, and goes on past Kami's Lookout. The creatures there are very strong, so check them with your scouter first.
 
 **The way to Majinia.** No ship flies there; the way in is on Earth. `/go majinia` does these steps for you, and leaves out those you have done:
 
@@ -563,6 +565,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | Command | What it does |
 |---|---|
 | `/go <place>` | Travel there. A place of exactly that name goes before one that only contains it. A misspelled place gets a suggestion. When one way is lost, it tries the next one it knows |
+| `/go king piccolo` | To where a boss of the game's list (`help tier`) stands, with his PL against yours. The fight is yours |
 | `/go majinia` | The way to Majinia, which no ship flies to: gets the talisman on Earth when you have none, then uses it |
 | `/go <place> on <planet> and hunt there` | Travel there from any planet, then hunt what you ticked until `/stop`. To name the creatures: `/go fire marsh on vegeta and hunt swamp beast`. `/go to earth and hunt in hyperbolic time chamber` works too |
 | `/near shop go` | Walk to the nearest shop. Also `transport`, `blacksmith` and more; without `go` it only tells you |
