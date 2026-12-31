@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.95",
- "code": 95,
- "commit": "8a44b6e",
- "commit_time": 1798684189,
- "notes": "Tells and whispers now show in the Chat. Talk about a BotCheck no longer stops a hunt; a real one still does. On Android, a hunt comes back if the phone closes the app. New phone AI choice: Gemma 4 (2.5 GB, 8 GB memory), much better answers than Qwen. The app itself is about 26 MB bigger.",
+ "name": "0.6.3-beta.96",
+ "code": 96,
+ "commit": "083154d",
+ "commit_time": 1798684898,
+ "notes": "New in 96: /hunt rests at recall and walks back when your own map knows the way, and a chat message starting with @@ really goes out. From 95: tells show in the Chat, talk about a BotCheck no longer stops a hunt, a hunt comes back if Android closes the app, and Gemma 4 as a better phone AI (2.5 GB, 8 GB memory).",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "4e6f81cf9c4c345f702c493915f3b04945acf0b6d293124f186f4d8b592ef09a",
-  "size": 41568595
+  "sha256": "0901d00a2844937f1a966f8fa91318166693526ea0fafcf1bf7d32f33a72dbc6",
+  "size": 41568923
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "c26b8a24b8df7593c6b59557cd7bd37dfa14087baf3aced77f2d5e86584e4a16",
-  "size": 77192180
+  "sha256": "42ac8f8ffff3ac5ae453a6925d982b11fdf0e631bd5cdb6c16faad7a4c2bd389",
+  "size": 77192216
  }
 }

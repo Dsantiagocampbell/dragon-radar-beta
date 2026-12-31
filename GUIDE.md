@@ -66,7 +66,7 @@ You do not start from nothing. The app comes with what has been learned so far: 
 - **Stop** (top right, or the **Esc** key, or type `/stop`) ends everything Dragon Radar is doing.
 - **Typing a command yourself** also takes over from most things that are running. Talking does not: `say`, `tell`, `snet`, `gtell` and the like go to the game while your hunt or walk carries on.
 - Buttons marked **(LIVE)** send commands to the game. **Preview** shows the plan and sends nothing. Try Preview first.
-- **BotCheck:** if staff send one, automation stops and you get an alert. Answer it yourself. The app never answers for you. People talking about a BotCheck on a channel, your own words and the help page about it stop nothing.
+- **BotCheck:** if staff send one, automation stops and you get an alert. Answer it yourself. The app never answers for you. People talking about a BotCheck on a channel, your own words and the help page about it stop nothing. After one, turn **Keep Zanzoken up**, `/buffs on` and `/onsight on` back on yourself.
 - **Stay at your keyboard or phone.** Follow DBE's own botting rules (`help botting` in the game). The app will not use public channels, mine ore or bid in auctions for you.
 - **Leaving the screen:** on a phone, what you started goes on when you look at another app; open Dragon Radar and press **Stop** to end it. On a PC, a hidden or minimized window stops it.
 - It never picks a fight with another player, and its hunts never attack bosses, shopkeepers or quest givers.
