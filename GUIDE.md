@@ -64,7 +64,7 @@ You do not start from nothing. The app comes with what has been learned so far: 
 ## 3. Staying in control
 
 - **Stop** (top right, or the **Esc** key, or type `/stop`) ends everything Dragon Radar is doing.
-- **Typing a command yourself** also takes over from most things that are running.
+- **Typing a command yourself** also takes over from most things that are running. Talking does not: `say`, `tell`, `snet`, `gtell` and the like go to the game while your hunt or walk carries on.
 - Buttons marked **(LIVE)** send commands to the game. **Preview** shows the plan and sends nothing. Try Preview first.
 - **BotCheck:** if staff send one, automation stops and you get an alert. Answer it yourself. The app never answers for you.
 - **Stay at your keyboard or phone.** Follow DBE's own botting rules (`help botting` in the game). The app will not use public channels, mine ore or bid in auctions for you.
@@ -87,6 +87,19 @@ You do not start from nothing. The app comes with what has been learned so far: 
 | Magnifying glass | Find any card or setting by name |
 
 Typing shortcuts: `#3n2e` walks three north and two east, and `look;score` sends both.
+
+### Chat: read and talk while a hunt runs
+
+<img src="images/phone-chat.png" width="260" alt="The Chat under the game on a phone">
+
+Press **Chat** on the Play tab. On a wide PC window the chat is always there, beside the game.
+
+- It shows what people tell you, say in your room, and write on the channels and to your group. The number on the button counts what you have not read.
+- **Tap a line to answer it.** That fills in the channel or the player. Or choose where to talk above the box: Scouter net, Say, Tell one player, Group, Clan or Newbie.
+- **Talking never stops what is running.** Hunts, walks and rests go on. The same words typed in the command box do not stop them either.
+- A line marked **(sent)** went out, but the game has not shown it back. If it stays like that, look at the game screen for the reason; for `tell` you must wear a scouter.
+- **Channels and tells on the game screen** can be shown, hidden while automation runs, or always hidden. Hidden lines are still in the Chat. Words said in your room always stay on the game screen too.
+- The Chat keeps the last 200 lines of this game. Tells to you are also kept in `/inbox`.
 
 ### On a phone
 
@@ -122,6 +135,8 @@ New to the game, or not sure where to go? Start with the [Leveling guide](#level
 5. Press **Preview**, then **Hunt (LIVE)**.
 
 **To keep hunts out of an area**, tap its name at the top of the list. Tap once to open an area, and once more to switch it off: the name is crossed out and says **off**. The creatures stay ticked for the other areas where they live. If you press Hunt while you stand in an area that is off, Dragon Radar goes to another one, or tells you when it knows none. Tap the name again, or type `/go <that area> and hunt`, to switch it on. **untick all** beside an area takes away the ticks of its creatures everywhere.
+
+**You start in a town.** Shops and recall areas have nothing to hunt. `/hunt` there goes to a hunting ground on the same planet by itself: where your ticked creatures live, or else the best place Sensei knows for you. It says where it is going. If it knows none, it stops and tells you. In a Peaceful room nobody can fight, so a hunt walks on.
 
 **It stands there and does not fight.** The creatures there may be ticked and still be left alone, because they are too strong for you now. The hunt then says which ones, why, and where you would do better.
 
@@ -560,7 +575,7 @@ Type these in the command box, or in your own client through the bridge. They st
 |---|---|
 | `/leader Goku` | Follow only this player's group orders: `xpo <planet>`, `ess`, `flee`. `/leader Goku pum` adds your nickname, `/leader off` stops it |
 | `/assist Goku` | Make Goku your leader and join their fights. `/assist on` joins your present leader's fights with creatures in your room; `/assist off` stops it |
-| `/inbox` | Messages players sent you. `/reply 1 thanks` answers the first |
+| `/inbox` | Messages players sent you. `/reply 1 thanks` answers the first, without stopping what runs |
 | `/alias ff = final %1` | Then `ff rat` sends `final rat` |
 | `/highlight essence = yellow` | Color matching lines. `/gag <words>` hides them |
 | `/triggers on` | Arm your triggers. `off` disarms them |

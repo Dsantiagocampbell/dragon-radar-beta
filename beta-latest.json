@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.93",
- "code": 93,
- "commit": "166e7f5",
- "commit_time": 1798647039,
- "notes": "A hunt now comes back when the connection drops again during the login. No more 7 to 10 second freezes around rests and food. A rest is no longer ended by the low PL it heals. Faster walks when tired. If all creatures of an area are too strong for you, the hunt says so within seconds and names a better place. Typing slips in /go are understood.",
+ "name": "0.6.3-beta.94",
+ "code": 94,
+ "commit": "7865e4b",
+ "commit_time": 1798680573,
+ "notes": "New Chat button on Play: read tells, channels and group talk, and answer them, while your hunt or walk goes on. Talking no longer stops automation. Chat can be kept off the game screen. /hunt in a town now goes to a hunting ground instead of circling the shops. Hunts skip Peaceful rooms and no longer cross into an area for something far too strong.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "2228ee577d339d9b2e0a3deab103a8250e325bc02ece6e7f207ea03c6967795b",
-  "size": 41511762
+  "sha256": "ed65ad021d6f381b26433efe176d9ee9d9bd3e8eb327ad548bc2ae03e25df511",
+  "size": 41549970
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "22189359a13275a7c880b79c5014640317c617916b72b8594552789ea6780e66",
-  "size": 50806750
+  "sha256": "a97439cc012c96cb6cc4ca789202df9b352a3852c87dbb5bb09335fabb7eea7f",
+  "size": 50855798
  }
 }
