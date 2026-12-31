@@ -196,7 +196,11 @@ The fastest way to level where creatures stand in crowds. `/aoe on` switches it 
 
 Your attack order, buffs to keep up, melee skills, fighting back when something attacks you, flying, Zanzoken, and picking up essences. Leave a box empty and Dragon Radar uses what your character has learned. The attacks offered are your own character's; one with no ki attack yet fights with kill and its melee skills.
 
-**Pick the cheapest of these that finishes the creature** is on to start with. Once two of your fights have shown how much health a creature has, a hunt uses the attack of your list that finishes it for the least Ki, and saves the big ones for tougher creatures. Turn it off to always fight in your own order.
+**Choose my moves for me** lets Dragon Radar pick your attacks by your race, class, form, level, PL and Ki. It measures your own fights: how hard each attack hits, how often, for how much Ki, and how long you wait for the next one. An attack you have not used yet counts by its help page until it is measured. The choice is renewed as you grow or change form. It is on until you save a rotation of your own; your rotation is kept, and comes back when you turn this off. **Show my best moves** (or `/moves`) shows the numbers behind the choice.
+
+**Against each creature, use the one of these that ends the fight soonest** is on to start with. It counts the time to rest for the Ki too, so the big attacks are kept for the creatures that need them. Turn it off to always fight in your own order.
+
+**Bosses and other tough creatures.** `/moves bardock` says how much health it has, how long your best attack would take, how long you would stand its hits, and about how many fighters that needs. Hunts never fight bosses, because the game forbids botting them. When you fight one yourself, `/move` sends your best attack once, at the creature you are already fighting: one press, one attack. The **Best move** button under Quick commands on the Play tab does the same. Dragon Radar leaves such a fight to you, and flees only when your PL falls to your flee limit (40% to start with).
 
 A creature that killed you, or hurt you badly, is left out of hunts. Kill it three times yourself and hunts take it on again. The exception is a creature you have beaten dozens of times whose hits are tiny for you: then a crowd killed you, not that creature, and hunts keep it. Bosses are never hunted. Neither are people who give quests or sell things.
 
@@ -223,7 +227,7 @@ It counts your kills below 50% PL and switches itself off once the form looks ma
 
 **Where it goes.** In an easy place you heal faster than the creatures hit, and never get below 50%. The app starts with numbers measured over 55,000 kills of one Saiyan at about 4.7 to 5.5 million max PL. On Vegeta the Forgotten Valley gave about 6.5 such kills a minute and the Desert of Salvation about 4; on Cereal the Great Syrup River and the Sugar Forest gave over 6. Fire Marsh gave almost none. They are used when your own max PL is between 3.5 and 7.5 million. Your own hunts are counted too, and soon weigh more. `/mastery` lists the best places for you.
 
-A hunt never leaves the planet for this. It stays where you put it in the Dead Zone and the Void, when you add `stay` to `/hunt`, with `/hunt here`, with creatures you name, and after `/go <place> and hunt`. To keep every hunt where you start it, untick **Go to the places where more kills count** or type `/mastery stay`; `/mastery move` switches it back on.
+A hunt never leaves the planet for this. It stays where you put it in the Dead Zone and the Void, when you add `stay` to `/hunt`, with `/hunt here`, with creatures you name, when you walked there by hand just before, and after `/go <place> and hunt`. To keep every hunt where you start it, untick **Go to the places where more kills count** or type `/mastery stay`; `/mastery move` switches it back on.
 
 ### Oozaru (Saiyans and Half-Breeds)
 
@@ -539,7 +543,10 @@ Type these in the command box, or in your own client through the bridge. They st
 |---|---|
 | `/style aoe` | Clear whole rooms. Also `packs`, `single` and `melee` |
 | `/aoe off` | Fight one creature at a time. `/aoe on` clears [whole rooms](#aoe-mode-whole-rooms-at-once) again, also with your group beside you |
-| `/attacks smart` | Use the cheapest of your attacks that finishes the creature. `/attacks order` always keeps your order |
+| `/attacks smart` | Against each creature, use the one of your attacks that ends the fight soonest. `/attacks order` always keeps your order |
+| `/moves` | Your best moves now, with their measured damage, waiting time and Ki. `/moves on` lets the app choose them; `/moves off` goes back to your own list |
+| `/moves bardock` | What a fight with that creature takes, alone or in a group |
+| `/move` | Your best attack once, at the creature you are fighting (also the **Best move** button on the Play tab) |
 | `/packs off` | Stay in a fight with several strong creatures (`on` brings the safety back) |
 | `/mastery on` | Saiyans from level 50,000: [hunt below 50% PL to master Super Saiyan 3](#mastering-super-saiyan-3-saiyans). `/mastery` shows your kills so far and the best places, `/mastery stay` keeps hunts where you start them, `/mastery move` lets them go to those places again, `/mastery off` ends it |
 | `/oozaru` or `/ape` | Saiyans and Half-Breeds: [what you still need for Oozaru](#oozaru-saiyans-and-half-breeds), whether it is night in the game, and your tries so far |

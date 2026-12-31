@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.100",
- "code": 100,
- "commit": "ee20f01",
- "commit_time": 1798728526,
- "notes": "New in 100: the group's leader helps the members too (Hunt > Group leader; /assist group off stops it). Assist works at 90% fatigue with plain blows while PL is 70% or more, and goes after a leader who left during your fight. /hunt here stays where you stand. Walks fight what they can beat instead of fleeing. The next attack no longer waits up to 12 seconds. /go by room exits goes further.",
+ "name": "0.6.3-beta.101",
+ "code": 101,
+ "commit": "5c24fce",
+ "commit_time": 1798730624,
+ "notes": "Beta 101: the app chooses your moves by race, class, form, level, PL and Ki, measured in your own fights (Hunt > More options, or /moves on). /moves bardock says what a fight takes. /move or the Best move button sends your best attack once. A boss you attack yourself is left to you until your flee limit. Mastery mode: a hunt you start right after walking somewhere by hand stays there.\n",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "8087071c0952fce25ca9588497aedec50c089c292c6a5d2714fdeb92dd10ee27",
-  "size": 41803099
+  "sha256": "791807edb30fd47fd67ab36bbac493cab9f3e670c0d6caccf26456d1cf224986",
+  "size": 41811722
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "090d7e9a5e5358e9244dbc93e6c11eb07f16472ffd7b7b45c36c94cfbaf72356",
-  "size": 77464780
+  "sha256": "8d6bf54ff4662c5724dbbf6e1e1bf825425010d5620dd66140f2eeb3bd7d417b",
+  "size": 77481464
  }
 }
