@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.96",
- "code": 96,
- "commit": "083154d",
- "commit_time": 1798684898,
- "notes": "New in 96: /hunt rests at recall and walks back when your own map knows the way, and a chat message starting with @@ really goes out. From 95: tells show in the Chat, talk about a BotCheck no longer stops a hunt, a hunt comes back if Android closes the app, and Gemma 4 as a better phone AI (2.5 GB, 8 GB memory).",
+ "name": "0.6.3-beta.97",
+ "code": 97,
+ "commit": "b98e84a",
+ "commit_time": 1798686335,
+ "notes": "New in 97: with Master Super Saiyan 3 on, hunts go to the places where most kills below 50% PL come (Forgotten Valley first), and leave a place that does not hurt you after ten minutes. /mastery lists the places; /mastery stay keeps you where you start. The Dead Zone, places you name with /go and creatures you name are left as you chose.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "0901d00a2844937f1a966f8fa91318166693526ea0fafcf1bf7d32f33a72dbc6",
-  "size": 41568923
+  "sha256": "72ba382ec51d199d0049a4733b0e18ec033aec3e23c7984a55c1bdf9f4aa8390",
+  "size": 41575429
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "42ac8f8ffff3ac5ae453a6925d982b11fdf0e631bd5cdb6c16faad7a4c2bd389",
-  "size": 77192216
+  "sha256": "81e2494f6818d8f614ff1fed4ac000418f8a18dd8d29f6969a238c8710619f13",
+  "size": 77209592
  }
 }

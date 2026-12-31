@@ -213,12 +213,17 @@ While it is on, a hunt:
 - waits for Super Saiyan 3. In any other form it hunts with your normal limits and says so.
 - flees at 30% PL, and rests only a little, awake and on the spot, so you stay below 50%.
 - clears whole rooms if [AOE mode](#aoe-mode-whole-rooms-at-once) is on. Once you are low, only creatures that one cast finishes; the kills count.
-- tells you after 100 kills in a row above 50% PL that none of them can count: those creatures do not hurt you. Hunt stronger ones, or turn AOE mode on so that whole packs hit back.
+- goes to the place on your planet where the most kills below 50% PL come, when the one you start in gives far fewer. It also moves on when ten minutes in a place have not brought your PL below 50%.
+- tells you after 100 kills in a row above 50% PL that none of them can count, when it cannot move by itself.
 - otherwise fights one creature at a time once you are low, leaves when three are on you, and leaves alone what could take half of your remaining PL within seconds.
 - keeps Barrier down until you are at 42%, so your PL comes down sooner.
 - still takes a full rest when you are worn out, after a death, or after two low-PL flees within ten minutes.
 
-It counts your kills below 50% PL and switches itself off once the form looks mastered. It is riskier than a normal hunt, so stay close. Go where creatures really hurt you: in an easy place you heal faster than they hit, and never get below 50%.
+It counts your kills below 50% PL and switches itself off once the form looks mastered. It is riskier than a normal hunt, so stay close.
+
+**Where it goes.** In an easy place you heal faster than the creatures hit, and never get below 50%. The app starts with numbers measured over 55,000 kills of one Saiyan at about 4.7 to 5.5 million max PL. On Vegeta the Forgotten Valley gave about 6.5 such kills a minute and the Desert of Salvation about 4; on Cereal the Great Syrup River and the Sugar Forest gave over 6. Fire Marsh gave almost none. They are used when your own max PL is between 3.5 and 7.5 million. Your own hunts are counted too, and soon weigh more. `/mastery` lists the best places for you.
+
+A hunt never leaves the planet for this. It stays where you put it in the Dead Zone and the Void, when you add `stay` to `/hunt`, with creatures you name, and after `/go <place> and hunt`. To keep every hunt where you start it, untick **Go to the places where more kills count** or type `/mastery stay`; `/mastery move` switches it back on.
 
 ### Oozaru (Saiyans and Half-Breeds)
 
@@ -520,7 +525,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/aoe off` | Fight one creature at a time. `/aoe on` clears [whole rooms](#aoe-mode-whole-rooms-at-once) again, also with your group beside you |
 | `/attacks smart` | Use the cheapest of your attacks that finishes the creature. `/attacks order` always keeps your order |
 | `/packs off` | Stay in a fight with several strong creatures (`on` brings the safety back) |
-| `/mastery on` | Saiyans from level 50,000: [hunt below 50% PL to master Super Saiyan 3](#mastering-super-saiyan-3-saiyans). `/mastery` shows your kills so far, `/mastery off` ends it |
+| `/mastery on` | Saiyans from level 50,000: [hunt below 50% PL to master Super Saiyan 3](#mastering-super-saiyan-3-saiyans). `/mastery` shows your kills so far and the best places, `/mastery stay` keeps hunts where you start them, `/mastery move` lets them go to those places again, `/mastery off` ends it |
 | `/oozaru` or `/ape` | Saiyans and Half-Breeds: [what you still need for Oozaru](#oozaru-saiyans-and-half-breeds), whether it is night in the game, and your tries so far |
 | `/oozaru on` | The Oozaru mode: hunts rest shortly before night and midnight when you are worn. `/oozaru off` ends it, `/hunt oozaru` switches it on and starts hunting |
 | `/buffs infravision` | Keep this buff up (name several with spaces). Detect Karma is kept up only if you name it here (`detect karma`). Naming buffs replaces the list |
