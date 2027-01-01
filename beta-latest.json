@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.114",
- "code": 114,
- "commit": "83c5b0f",
- "commit_time": 1798816720,
- "notes": "Mastery mode works now: a planned flee at 30% no longer fills you up or closes the place for three hours. The rest at recall stops near 50% PL, the hunt goes back to where kills count, and never to places that give nothing. /mastery says which good places you switched off in the Hunt tab.",
+ "name": "0.6.3-beta.115",
+ "code": 115,
+ "commit": "49f7c89",
+ "commit_time": 1798818323,
+ "notes": "/king piccolo (or /piccolo) fights him like /yamcha. Everything a boss drops is now taken: waiting commands are cleared first so a late flee no longer carries you away from the loot, each item is asked for by name and tried twice, and low PL at his death sends no flee. Only /loot never leaves it. In a group you are told instead.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "9faba5736eb8013ed3efb3784a9cdc3c48da37172b491d09125a2f2280fe734e",
-  "size": 41994293
+  "sha256": "f14e8009e4e92f0fe25cb7099d2573e18e72d86510781c36d4af1f38f2bd97dd",
+  "size": 41996747
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "a4c00dd261fb40124c4bd01c82fbc81b77ff35dadae71d15a7c793246dd026e1",
-  "size": 77713196
+  "sha256": "e708816d0b1c222fb9166317947b19efd16a27cae3b6c7998326b7bc25e0a214",
+  "size": 77713764
  }
 }
