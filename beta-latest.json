@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.113",
- "code": 113,
- "commit": "1480943",
- "commit_time": 1798814987,
- "notes": "Hunts leave a place once it is empty, or take what stands next door, instead of going round and round. Chests are opened, unlocked and emptied on sight (Hunt, More options, or /chests off). /yamcha starts his fight, and a fight you begin with \"say ready\" is no longer fled at once. More quest offers are noticed. Trips by ship reach the pad again.",
+ "name": "0.6.3-beta.114",
+ "code": 114,
+ "commit": "83c5b0f",
+ "commit_time": 1798816720,
+ "notes": "Mastery mode works now: a planned flee at 30% no longer fills you up or closes the place for three hours. The rest at recall stops near 50% PL, the hunt goes back to where kills count, and never to places that give nothing. /mastery says which good places you switched off in the Hunt tab.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "053a318b70edc6d5bb44d634f75b89478a81ee4c46f8e3cee5bf5e7dced7141a",
-  "size": 41992895
+  "sha256": "9faba5736eb8013ed3efb3784a9cdc3c48da37172b491d09125a2f2280fe734e",
+  "size": 41994293
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "7243b02f166db4b76046f3fb57a9488467422d8210332f0923c8952eb3458bf5",
-  "size": 77713280
+  "sha256": "a4c00dd261fb40124c4bd01c82fbc81b77ff35dadae71d15a7c793246dd026e1",
+  "size": 77713196
  }
 }
