@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.108",
- "code": 108,
- "commit": "e76d08f",
- "commit_time": 1798769749,
- "notes": "Hunt pressed where nothing lives no longer circles: it takes creatures next door, goes to a hunting ground, or says there is none. Skills bought with Evolution Tokens count for any race, so Tranquil Song can be saved in buffs. Sensei explains tokens. A hunt walking back no longer leaves its area again. /seek ignores extra words after a player's name.",
+ "name": "0.6.3-beta.109",
+ "code": 109,
+ "commit": "39bdc15",
+ "commit_time": 1798773262,
+ "notes": "Tranquil Song swaps your off hand by itself: your item comes off, the ocarina plays, your item goes back. New: /tranquil plays it now. The Majinia talisman swap gives your item back even when the trip is cut short. /go no longer repeats a step the game refused, and flies sooner when a counted walk turns out wrong.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "979fb04dabfa2ac2da11f2a6878f97ab59264fad5478dde1d97216624ae50328",
-  "size": 41920851
+  "sha256": "f467e45fbd570ed01ab7019b6f227c5c49c6087cb888a49f2ff7435e0b520b9b",
+  "size": 41925249
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "14900a0529c1b0ceb39753150e40cc3ed13400e943079ff79cc28c6461dd2546",
-  "size": 77619592
+  "sha256": "6bbc416685dd4929bcdd6f338e1db7d711f72ae9fe013c5202e1aa2b488d378d",
+  "size": 77637688
  }
 }

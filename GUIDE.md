@@ -204,7 +204,7 @@ Your attack order, buffs to keep up, melee skills, fighting back when something 
 
 **Hunting where nothing lives.** If you press Hunt in a place without creatures, such as a training hut, the hunt first takes what stands one step outside. If there is nothing, it goes to a hunting ground on that planet after a few empty rooms, or tells you that it knows none and stops.
 
-**Skills bought with Evolution Tokens** count as yours, even when they belong to another race. Type `request skill <name>` in the game; Dragon Radar never spends tokens for you. Ask Sensei `how do I use tokens` for the prices. Tranquil Song can go in your buffs: it is played while you walk about and before a rest, not in a hunt, because your first attack ends it. Keep an ocarina in your hand.
+**Skills bought with Evolution Tokens** count as yours, even when they belong to another race. Type `request skill <name>` in the game; Dragon Radar never spends tokens for you. Ask Sensei `how do I use tokens` for the prices. Tranquil Song can go in your buffs: it is played while you walk about and before a rest, not in a hunt, because your first attack ends it. Carry an ocarina: Dragon Radar takes off what your off hand holds, plays, and puts your item back. `/tranquil` plays it right away. The talisman on `/go majinia` is swapped the same way.
 
 **Against each creature, use the one of these that ends the fight soonest** is on to start with. It counts the time to rest for the Ki too, so the big attacks are kept for the creatures that need them. Turn it off to always fight in your own order.
 
@@ -567,6 +567,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/oozaru` or `/ape` | Saiyans and Half-Breeds: [what you still need for Oozaru](#oozaru-saiyans-and-half-breeds), whether it is night in the game, and your tries so far |
 | `/oozaru on` | The Oozaru mode: hunts rest shortly before night and midnight when you are worn. `/oozaru off` ends it, `/hunt oozaru` switches it on and starts hunting |
 | `/buffs infravision` | Keep this buff up (name several with spaces). Detect Karma and Tranquil Song are kept up only if you name them here (`detect karma`, `tranquil`). Naming buffs replaces the list |
+| `/tranquil` | Play Tranquil Song now: your off-hand item comes off, the ocarina is held for the song, and your item goes back |
 | `/buffs off` | Stop using buffs (`on` brings them back) |
 | `/loot own` | Loot only your own kills. Also `on`, `hunts` and `never` |
 | `/autolearn detect karma` | Save learning points for one skill, and learn it at the first recall rest that can pay for it. `/autolearn any` ends the saving, `/autolearn off` leaves all learning to you |
