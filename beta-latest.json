@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.115",
- "code": 115,
- "commit": "49f7c89",
- "commit_time": 1798818323,
- "notes": "/king piccolo (or /piccolo) fights him like /yamcha. Everything a boss drops is now taken: waiting commands are cleared first so a late flee no longer carries you away from the loot, each item is asked for by name and tried twice, and low PL at his death sends no flee. Only /loot never leaves it. In a group you are told instead.",
+ "name": "0.6.3-beta.116",
+ "code": 116,
+ "commit": "f177760",
+ "commit_time": 1798819102,
+ "notes": "A beaten boss now counts as beaten: after KOSMOS's win over Yamcha the app went looking for him again. Also /king piccolo (or /piccolo), and everything a boss drops is taken: waiting commands are cleared so a late flee does not carry you off, each item is asked for by name and tried twice. In a group you are told instead.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "f14e8009e4e92f0fe25cb7099d2573e18e72d86510781c36d4af1f38f2bd97dd",
-  "size": 41996747
+  "sha256": "aa90d5c3cb15bc770a6e017c94305e7001129d8a202240578092221c48f5d848",
+  "size": 42001171
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "e708816d0b1c222fb9166317947b19efd16a27cae3b6c7998326b7bc25e0a214",
-  "size": 77713764
+  "sha256": "0e3b4968c91ba68e5d861cce5e9c1e23b6dce2593f3b52bc65f205f40c446cef",
+  "size": 77717960
  }
 }
