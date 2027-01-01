@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.118",
- "code": 118,
- "commit": "d537f45",
- "commit_time": 1798844713,
- "notes": "New: mastery mode weighs how fast a place brings your PL down against the kills it gives once you are low, and learns from kills you make by hand. /super roshi refuses the trip if you already know Kamehameha. /go avoids two kinds of false way. Ancient War Machine and Pure Dark Matter count as creatures. Sensei answers better on bosses, Kamehameha, gravity, events and where to hunt.",
+ "name": "0.6.3-beta.119",
+ "code": 119,
+ "commit": "823c35d",
+ "commit_time": 1798847428,
+ "notes": "New: the off-hand swap for Tranquil Song no longer runs into a hunt or trip that is starting, and your item is always put back. /go with a nearly right name goes to the one place like it. A hunt moves on after two rounds blocked by something too strong, and goes on when its own flee led into the next area.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "b97298f3e222e16f4e3c34bdc2de2ab1c0ed86f828f85e9e033cae814508b086",
-  "size": 42038837
+  "sha256": "ee3bca0ff51130f8a23663dbea7ebb28940b2558b0b5d95571581de13586fe7e",
+  "size": 42043167
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "c16b65b31352b33d6fcd297688172317a51117a3463c323840b460b6a26dcce0",
-  "size": 77774920
+  "sha256": "98b6546df384abd05050adabba72e2b959f832b3dbbb58199268dc909012c63a",
+  "size": 77777020
  }
 }

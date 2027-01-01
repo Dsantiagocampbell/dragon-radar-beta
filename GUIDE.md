@@ -210,7 +210,7 @@ Your attack order, buffs to keep up, melee skills, fighting back when something 
 
 **Chests.** When you come into a room with a chest, Dragon Radar opens it and takes what is in it. A locked one is unlocked first if you carry its key. It leaves chests alone while you fight, when you sleep, and in clan halls. Untick **Open chests on sight** or type `/chests off` to stop it.
 
-**Skills bought with Evolution Tokens** count as yours, even when they belong to another race. Type `request skill <name>` in the game; Dragon Radar never spends tokens for you. Ask Sensei `how do I use tokens` for the prices. Tranquil Song can go in your buffs: it is played while you walk about and before a rest, not in a hunt, because your first attack ends it. Carry an ocarina: Dragon Radar takes off what your off hand holds, plays, and puts your item back. `/tranquil` plays it right away. If you type `focus 'tranquil'` yourself without the ocarina in your hand, the same swap is made for you. The talisman on `/go majinia` is swapped the same way.
+**Skills bought with Evolution Tokens** count as yours, even when they belong to another race. Type `request skill <name>` in the game; Dragon Radar never spends tokens for you. Ask Sensei `how do I use tokens` for the prices. Tranquil Song can go in your buffs: it is played while you walk about and before a rest, not in a hunt, because your first attack ends it. Carry an ocarina: Dragon Radar takes off what your off hand holds, plays, and puts your item back. A hunt or trip you start at that moment waits a few seconds for it, and if something cut the swap short, your item goes back on before the next hunt or trip. `/tranquil` plays it right away. If you type `focus 'tranquil'` yourself without the ocarina in your hand, the same swap is made for you. The talisman on `/go majinia` is swapped the same way.
 
 **Against each creature, use the one of these that ends the fight soonest** is on to start with. It counts the time to rest for the Ki too, so the big attacks are kept for the creatures that need them. Turn it off to always fight in your own order.
 
@@ -224,7 +224,7 @@ Your attack order, buffs to keep up, melee skills, fighting back when something 
 
 A creature that killed you, or hurt you badly, is left out of hunts. Kill it three times yourself and hunts take it on again. The exception is a creature you have beaten dozens of times whose hits are tiny for you: then a crowd killed you, not that creature, and hunts keep it. Bosses are never hunted. Neither are people who give quests or sell things.
 
-**Leave when two or more strong creatures, or any four, are on me at once** is on to start with. Four or more only count when together they take 2% or more of your PL in 6 seconds, so weak ones do not chase you off. AOE mode is for crowds and keeps only the rule for strong ones. The hunt flees, checks that nothing follows, and hunts on; after three packs in a row without a kill it stops. In a fight you play yourself you only get a warning.
+**Leave when two or more strong creatures, or any four, are on me at once** is on to start with. Four or more only count when together they take 2% or more of your PL in 6 seconds, so weak ones do not chase you off. AOE mode is for crowds and keeps only the rule for strong ones. The hunt flees, checks that nothing follows, and hunts on, also when the flee led into the area next to it; after three packs in a row without a kill it stops. In a fight you play yourself you only get a warning.
 
 <img src="images/hunt-options.png" width="520" alt="More hunt options">
 
@@ -593,7 +593,7 @@ Type these in the command box, or in your own client through the bridge. They st
 
 | Command | What it does |
 |---|---|
-| `/go <place>` | Travel there. A place of exactly that name goes before one that only contains it. A misspelled place gets a suggestion. When one way is lost, it tries the next one it knows |
+| `/go <place>` | Travel there. A place of exactly that name goes before one that only contains it. A misspelled place gets a suggestion, and when two or more words fit only one place, it goes there and says so: `/go white sandy beach` walks to the White Sandy Path. When one way is lost, it tries the next one it knows |
 | `/go king piccolo` | To where a boss of the game's list (`help tier`) stands, with his PL against yours. It does not start the fight |
 | `/super roshi` | Fight Master Roshi in his bedroom, if your character does not know Kamehameha. No flee and no recall once it begins |
 | `/go <place> and seek <name>` | Travel there, then walk after that creature or person |
