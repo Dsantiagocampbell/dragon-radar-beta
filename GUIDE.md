@@ -176,6 +176,8 @@ The numbers come from your own kills and the time they really took, at the exper
 | **Loot** | Every kill, only in hunts, only your own kills, or never |
 | **Keep going until I stop it** | When worn out it recalls, drinks, sleeps and walks back (Androids camp and terminate instead). No time limit |
 
+**Water and food at your recall.** Every rest also takes care of thirst and hunger. If your recall room has no fountain, the hunt walks to the nearest well, pond or fountain up to three steps away, drinks and comes back: on Cereal that is the well in Branflake Village's Town Square. It picks up food that lies free on the ground near your recall, such as the sandwiches on Vegeta and the steaks on Subzero, and it eats food you bought and carry. It never buys anything by itself, so on Cereal stock up at the butcher's now and then. Resting in your clan's hall, it drinks there first if the hall has water.
+
 **Equipment that falls to the ground.** What a boss wore never goes into its corpse, so the game's own looting leaves it lying there. Dragon Radar picks it up when the game shows that the kill was yours, in hunts and in fights of your own, following the Loot setting above. It never takes anything from another player's kill. In a group it tells you what fell and leaves it there, because the group settles who gets it. When a flee took you out of the room first, it names the item and the room, so you can go back before it is gone.
 
 Choices follow your race: a Saiyan sees Final Flash and Final Shine, other races see their own attacks.

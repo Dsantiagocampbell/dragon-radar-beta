@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.110",
- "code": 110,
- "commit": "693ef25",
- "commit_time": 1798774174,
- "notes": "Clan chat now shows in Chat, and testers' logs leave it out. After a clan change the app forgets the old hall; type clanrecall once to teach the new one. help pages no longer stop a hunt. Mastery hunts stay in small crowds above 50% PL. A hunt frees itself when the game still says fighting in an empty room.",
+ "name": "0.6.3-beta.111",
+ "code": 111,
+ "commit": "9a64911",
+ "commit_time": 1798774917,
+ "notes": "When your recall room has no water, a hunt's rest now walks to the nearest well or fountain (on Cereal: the Town Square), drinks and comes back. Steaks on Subzero are picked up, and bought lizard, slab, stew and apples are eaten. Sanctum of Shadow is known as a clan hall with its Regen lounge. Typing clan and your words no longer stops a hunt.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "393adcb206e5beff767b5bb48f2fcc11dd9944ef85a7b3fb5aeadc41fe1f73b1",
-  "size": 41932719
+  "sha256": "91925de285e45ed99f64c1f3881ac97b4ea9a834e4e8c14714b1b6257e1d3329",
+  "size": 41934787
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "81b066824b0f75d9caad3e2683df5fa0291f4785384ddabff6dc22d1c9fdbeec",
-  "size": 77643364
+  "sha256": "f712cec67fb6929cd0fef97698f4ec5025c66e1516c7ac097ca44005c3339541",
+  "size": 77643304
  }
 }
