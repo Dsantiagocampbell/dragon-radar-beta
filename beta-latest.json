@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.109",
- "code": 109,
- "commit": "39bdc15",
- "commit_time": 1798773262,
- "notes": "Tranquil Song swaps your off hand by itself: your item comes off, the ocarina plays, your item goes back. New: /tranquil plays it now. The Majinia talisman swap gives your item back even when the trip is cut short. /go no longer repeats a step the game refused, and flies sooner when a counted walk turns out wrong.",
+ "name": "0.6.3-beta.110",
+ "code": 110,
+ "commit": "693ef25",
+ "commit_time": 1798774174,
+ "notes": "Clan chat now shows in Chat, and testers' logs leave it out. After a clan change the app forgets the old hall; type clanrecall once to teach the new one. help pages no longer stop a hunt. Mastery hunts stay in small crowds above 50% PL. A hunt frees itself when the game still says fighting in an empty room.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "f467e45fbd570ed01ab7019b6f227c5c49c6087cb888a49f2ff7435e0b520b9b",
-  "size": 41925249
+  "sha256": "393adcb206e5beff767b5bb48f2fcc11dd9944ef85a7b3fb5aeadc41fe1f73b1",
+  "size": 41932719
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "6bbc416685dd4929bcdd6f338e1db7d711f72ae9fe013c5202e1aa2b488d378d",
-  "size": 77637688
+  "sha256": "81b066824b0f75d9caad3e2683df5fa0291f4785384ddabff6dc22d1c9fdbeec",
+  "size": 77643364
  }
 }

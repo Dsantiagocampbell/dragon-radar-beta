@@ -94,9 +94,9 @@ Typing shortcuts: `#3n2e` walks three north and two east, and `look;score` sends
 
 Press **Chat** on the Play tab. On a wide PC window the chat is always there, beside the game.
 
-- It shows what people tell you, say in your room, and write on the channels and to your group. The number on the button counts what you have not read.
+- It shows what people tell you, say in your room, and write on the channels, to your group and in your clan. The number on the button counts what you have not read.
 - **Tap a line to answer it.** That fills in the channel or the player. Or choose where to talk above the box: Scouter net, Say, Tell one player, Group, Clan or Newbie.
-- **Talking never stops what is running.** Hunts, walks and rests go on. The same words typed in the command box do not stop them either.
+- **Talking never stops what is running.** Hunts, walks and rests go on. The same words typed in the command box do not stop them either, and neither does opening a help page (`help clans`).
 - A line marked **(sent)** went out, but the game has not shown it back. If it stays like that, look at the game screen for the reason; for `tell` you must wear a scouter.
 - **Channels and tells on the game screen** can be shown, hidden while automation runs, or always hidden. Hidden lines are still in the Chat. Words said in your room always stay on the game screen too.
 - The Chat keeps the last 200 lines of this game. Tells to you are also kept in `/inbox`.
@@ -231,7 +231,7 @@ While it is on, a hunt:
 - clears whole rooms if [AOE mode](#aoe-mode-whole-rooms-at-once) is on. Once you are low, only creatures that one cast finishes; the kills count.
 - goes to the place on your planet where the most kills below 50% PL come, when the one you start in gives far fewer. It also moves on when ten minutes in a place have not brought your PL below 50%.
 - tells you after 100 kills in a row above 50% PL that none of them can count, when it cannot move by itself.
-- otherwise fights one creature at a time once you are low, leaves when three are on you, and leaves alone what could take half of your remaining PL within seconds.
+- otherwise fights one creature at a time once you are low, leaves when three are on you (above 50% PL only when four or more take 5% of your PL within seconds, since you want to come down), and leaves alone what could take half of your remaining PL within seconds.
 - keeps Barrier down until you are at 42%, so your PL comes down sooner.
 - still takes a full rest when you are worn out, after a death, or after two low-PL flees within ten minutes.
 
@@ -337,7 +337,7 @@ Type `look` and `list` in a shop to add its stock. **Inspect this shop's gear** 
 - Dots mark what is there: bosses, quest givers, shops and people.
 - **Game map**, further down, has the planet maps you can buy in the game: the way to each place from that planet's recall. The maps of Earth, Vegeta, Subzero and Majinia, and a part of Namek's, are built in. For the other planets you see the drawn map until somebody reads the bought one. If you buy one, tap **Read my bought map**, then send your game log so everyone gets it.
 
-You can also type it: `/go Capsule Corporation`, or `/near shop go`. A place nobody has walked to yet is reached by the known steps to the nearest room on the map, and from there by the names of the exits. When `clanrecall` is ready and saves you the ship's fare or a long walk, it goes through your clan's hall, also on the planet you are already on (type `clanrecall` once, so it knows your hall). The game allows it once an hour. The app keeps track of that, also when you typed it yourself, and tells you how many minutes are left when it has to take another way. A trip can cross planets and fly where it has to: `/go dead zone` takes the ship to Earth, climbs Korin's Tower, takes off, and goes on past Kami's Lookout. The creatures there are very strong, so check them with your scouter first.
+You can also type it: `/go Capsule Corporation`, or `/near shop go`. A place nobody has walked to yet is reached by the known steps to the nearest room on the map, and from there by the names of the exits. When `clanrecall` is ready and saves you the ship's fare or a long walk, it goes through your clan's hall, also on the planet you are already on (type `clanrecall` once, so it knows your hall; once more after you change clans). The game allows it once an hour. The app keeps track of that, also when you typed it yourself, and tells you how many minutes are left when it has to take another way. A trip can cross planets and fly where it has to: `/go dead zone` takes the ship to Earth, climbs Korin's Tower, takes off, and goes on past Kami's Lookout. The creatures there are very strong, so check them with your scouter first.
 
 **The way to Majinia.** No ship flies there; the way in is on Earth. `/go majinia` does these steps for you, and leaves out those you have done:
 
