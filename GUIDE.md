@@ -210,13 +210,15 @@ Your attack order, buffs to keep up, melee skills, fighting back when something 
 
 **Chests.** When you come into a room with a chest, Dragon Radar opens it and takes what is in it. A locked one is unlocked first if you carry its key. It leaves chests alone while you fight, when you sleep, and in clan halls. Untick **Open chests on sight** or type `/chests off` to stop it.
 
-**Skills bought with Evolution Tokens** count as yours, even when they belong to another race. Type `request skill <name>` in the game; Dragon Radar never spends tokens for you. Ask Sensei `how do I use tokens` for the prices. Tranquil Song can go in your buffs: it is played while you walk about and before a rest, not in a hunt, because your first attack ends it. Carry an ocarina: Dragon Radar takes off what your off hand holds, plays, and puts your item back. `/tranquil` plays it right away. The talisman on `/go majinia` is swapped the same way.
+**Skills bought with Evolution Tokens** count as yours, even when they belong to another race. Type `request skill <name>` in the game; Dragon Radar never spends tokens for you. Ask Sensei `how do I use tokens` for the prices. Tranquil Song can go in your buffs: it is played while you walk about and before a rest, not in a hunt, because your first attack ends it. Carry an ocarina: Dragon Radar takes off what your off hand holds, plays, and puts your item back. `/tranquil` plays it right away. If you type `focus 'tranquil'` yourself without the ocarina in your hand, the same swap is made for you. The talisman on `/go majinia` is swapped the same way.
 
 **Against each creature, use the one of these that ends the fight soonest** is on to start with. It counts the time to rest for the Ki too, so the big attacks are kept for the creatures that need them. Turn it off to always fight in your own order.
 
 **Bosses and other tough creatures.** `/moves bardock` says how much health it has, how long your best attack would take, how long you would stand its hits, and about how many fighters that needs. Hunts never fight tier bosses by themselves, because the game forbids botting them (`help botting`, rule 2: you must be active and moving to the boss yourself or with light triggers). When you fight one yourself, `/move` sends your best attack once, at the creature you are already fighting: one press, one attack. The **Best move** button under Quick commands on the Play tab does the same. Dragon Radar leaves such a fight to you, and flees only when your PL falls to your flee limit (40% to start with).
 
 **One boss, by name.** `/hunt yamcha` or `/hunt king piccolo` is one fight with a tier boss, and only because you typed it. `/yamcha` and `/king piccolo` (or `/piccolo`) alone do the same. Your character rests, puts its buffs up, goes to the boss, says "ready" where that begins the fight (Yamcha and King Piccolo), fights with your best attacks and takes the loot: first what he drops on the ground, each thing by name, then what is in his corpse. Commands still waiting in the game's queue are cleared when he dies (the game's own `--`), so a late flee does not carry you away from it. Nothing is taken if you typed `/loot never`, and in a group you are told what fell instead, because the game wants dice for it (`help dice`). It flees at your own limit (40% PL, unless you changed it). It is over after that one fight, won or lost, and nothing starts it again. Stay at the screen: the game's rule asks for that, and moving you away is what it does to people who are not there. The answer to the command shows the boss's power level next to yours, so check it before you go. If you begin the fight yourself (`say ready`, or your own attack), it is yours: Dragon Radar stays out of it and flees only at your limit. Type `/hunt yamcha` during that fight to hand it over.
+
+**Super Roshi.** `/super roshi` (or `/roshi`) takes you to Master Roshi's bedroom on Earth, answers "yes" when he asks whether you are ready, and fights him as Super Roshi: a newbie boss of about 20.7 million PL. At level 52,000 the win gave about 520 million experience during the 6x event. **The door shuts behind you: nobody can flee or recall until one of you is dead**, so your flee limit is off for this fight. It cost a character of 4.4 million PL about 1.4 million. Below 3 million max PL the command only warns you; `/super roshi anyway` goes all the same. He turns away who has not mastered the basic ki attacks, and Dragon Radar shows what he says.
 
 **Newbie bosses.** Creatures marked `[Newbie Boss]` in the game, like the Desert Dragon or the Evolution Park Champion, are fought like any other creature once your character is level 30,000, area attacks included. Below that, and for one that has killed you or hit you too hard, hunts still keep away. `/newbies off` keeps hunts away from all of them.
 
@@ -587,6 +589,8 @@ Type these in the command box, or in your own client through the bridge. They st
 |---|---|
 | `/go <place>` | Travel there. A place of exactly that name goes before one that only contains it. A misspelled place gets a suggestion. When one way is lost, it tries the next one it knows |
 | `/go king piccolo` | To where a boss of the game's list (`help tier`) stands, with his PL against yours. It does not start the fight |
+| `/super roshi` | Fight Master Roshi in his bedroom. No flee and no recall once it begins |
+| `/go <place> and seek <name>` | Travel there, then walk after that creature or person |
 | `/king piccolo`, `/yamcha` | Go there, one fight with him, and the loot. `/hunt king piccolo` and `/piccolo` do the same. Stay at the screen |
 | `/newbies off` | Hunts leave newbie bosses alone; `/newbies on` fights them from level 30,000 |
 | `/go majinia` | The way to Majinia, which no ship flies to: gets the talisman on Earth when you have none, then uses it |
@@ -621,7 +625,8 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/exp` | The experience multiplier now, and how hunting places are compared with it |
 | `/potential` | What your unlocked potential does |
 | `/gear` | Gear that needs a higher level, and where you keep it |
-| `/spar` | Whether you are ready to spar. `/spar done` shows what it gave you |
+| `/spar` | Whether you are ready to spar. `/spar done` shows what it gave you. The spar commands are one word and you type them yourself, without the slash: `spar ready`, `sparkick <name>`, `sparpunch <name>`, `spar stop` |
+| `/train gravity` | Pushups and situps in the nearest room with 100 times gravity or more: about ten times the experience they give in normal gravity. Stops at 60% fatigue (CPU) or 3 lost Dexterity; `/train gravity dex 0` ignores Dexterity. Dexterity comes back from sparring |
 | `/strength` | Train Upper and Lower Body, with breaks to eat, drink and rest |
 | `/academy` | Walk a new character through the Training Academy |
 

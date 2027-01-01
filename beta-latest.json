@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.116",
- "code": 116,
- "commit": "f177760",
- "commit_time": 1798819102,
- "notes": "A beaten boss now counts as beaten: after KOSMOS's win over Yamcha the app went looking for him again. Also /king piccolo (or /piccolo), and everything a boss drops is taken: waiting commands are cleared so a late flee does not carry you off, each item is asked for by name and tried twice. In a group you are told instead.",
+ "name": "0.6.3-beta.117",
+ "code": 117,
+ "commit": "2eb0ff6",
+ "commit_time": 1798825243,
+ "notes": "New: /super roshi fights Master Roshi in his bedroom (the door shuts: no flee; under 3 million max PL it warns first). /train gravity trains where gravity is heavy, about ten times the experience. /go <place> and seek <name>. Typing focus 'tranquil' without the ocarina now swaps it in and out for you. Routines leave the sparring stance by themselves.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "aa90d5c3cb15bc770a6e017c94305e7001129d8a202240578092221c48f5d848",
-  "size": 42001171
+  "sha256": "8c3023f1270351383173ae0cd4574058cbea49a9df4b1726d24f66b6796f784d",
+  "size": 42016366
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "0e3b4968c91ba68e5d861cce5e9c1e23b6dce2593f3b52bc65f205f40c446cef",
-  "size": 77717960
+  "sha256": "f877cb7bdfb262f64f3834b04f272fd236fc5a79d6796c8156b3230609546e06",
+  "size": 77741748
  }
 }
