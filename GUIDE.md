@@ -198,7 +198,7 @@ The fastest way to level where creatures stand in crowds. `/aoe on` switches it 
 
 ### More options
 
-Your attack order, buffs to keep up, melee skills, fighting back when something attacks you, flying, Zanzoken, and picking up essences. Leave a box empty and Dragon Radar uses what your character has learned. The attacks offered are your own character's; one with no ki attack yet fights with kill and its melee skills.
+Your attack order, buffs to keep up, melee skills, fighting back when something attacks you, flying, Zanzoken, picking up essences, and opening chests. Leave a box empty and Dragon Radar uses what your character has learned. The attacks offered are your own character's; one with no ki attack yet fights with kill and its melee skills.
 
 **Choose my moves for me** lets Dragon Radar pick your attacks by your race, class, form, level, PL and Ki. It measures your own fights: how hard each attack hits, how often, for how much Ki, and how long you wait for the next one. An attack you have not used yet counts by its help page until it is measured. The choice is renewed as you grow or change form. It is on until you save a rotation of your own; your rotation is kept, and comes back when you turn this off. **Show my best moves** (or `/moves`) shows the numbers behind the choice.
 
@@ -206,13 +206,17 @@ Your attack order, buffs to keep up, melee skills, fighting back when something 
 
 **Hunting where nothing lives.** If you press Hunt in a place without creatures, such as a training hut, the hunt first takes what stands one step outside. If there is nothing, it goes to a hunting ground on that planet after a few empty rooms, or tells you that it knows none and stops.
 
+**When the place you chose is empty.** A hunt you start with the button or `/hunt` takes creatures your scan shows just outside it. When nothing is left in reach, it goes to another hunting ground on that planet, and comes back later. If it knows no other, it goes round slowly until creatures come back. Add `stay` (`/hunt stay`) and it never leaves the place.
+
+**Chests.** When you come into a room with a chest, Dragon Radar opens it and takes what is in it. A locked one is unlocked first if you carry its key. It leaves chests alone while you fight, when you sleep, and in clan halls. Untick **Open chests on sight** or type `/chests off` to stop it.
+
 **Skills bought with Evolution Tokens** count as yours, even when they belong to another race. Type `request skill <name>` in the game; Dragon Radar never spends tokens for you. Ask Sensei `how do I use tokens` for the prices. Tranquil Song can go in your buffs: it is played while you walk about and before a rest, not in a hunt, because your first attack ends it. Carry an ocarina: Dragon Radar takes off what your off hand holds, plays, and puts your item back. `/tranquil` plays it right away. The talisman on `/go majinia` is swapped the same way.
 
 **Against each creature, use the one of these that ends the fight soonest** is on to start with. It counts the time to rest for the Ki too, so the big attacks are kept for the creatures that need them. Turn it off to always fight in your own order.
 
 **Bosses and other tough creatures.** `/moves bardock` says how much health it has, how long your best attack would take, how long you would stand its hits, and about how many fighters that needs. Hunts never fight tier bosses by themselves, because the game forbids botting them (`help botting`, rule 2: you must be active and moving to the boss yourself or with light triggers). When you fight one yourself, `/move` sends your best attack once, at the creature you are already fighting: one press, one attack. The **Best move** button under Quick commands on the Play tab does the same. Dragon Radar leaves such a fight to you, and flees only when your PL falls to your flee limit (40% to start with).
 
-**One boss, by name.** `/hunt yamcha` or `/hunt king piccolo` is one fight with a tier boss, and only because you typed it. Your character rests, puts its buffs up, goes to the boss, says "ready" where that begins the fight (Yamcha and King Piccolo), fights with your best attacks and takes the loot. It flees at your own limit (40% PL, unless you changed it). It is over after that one fight, won or lost, and nothing starts it again. Stay at the screen: the game's rule asks for that, and moving you away is what it does to people who are not there. The answer to the command shows the boss's power level next to yours, so check it before you go.
+**One boss, by name.** `/hunt yamcha` or `/hunt king piccolo` is one fight with a tier boss, and only because you typed it. `/yamcha` alone does the same. Your character rests, puts its buffs up, goes to the boss, says "ready" where that begins the fight (Yamcha and King Piccolo), fights with your best attacks and takes the loot. It flees at your own limit (40% PL, unless you changed it). It is over after that one fight, won or lost, and nothing starts it again. Stay at the screen: the game's rule asks for that, and moving you away is what it does to people who are not there. The answer to the command shows the boss's power level next to yours, so check it before you go. If you begin the fight yourself (`say ready`, or your own attack), it is yours: Dragon Radar stays out of it and flees only at your limit. Type `/hunt yamcha` during that fight to hand it over.
 
 **Newbie bosses.** Creatures marked `[Newbie Boss]` in the game, like the Desert Dragon or the Evolution Park Champion, are fought like any other creature once your character is level 30,000, area attacks included. Below that, and for one that has killed you or hit you too hard, hunts still keep away. `/newbies off` keeps hunts away from all of them.
 
@@ -285,7 +289,7 @@ To raise your karma quickly, drink Sacred Water (`consume sacred`, 1,000 points)
 
 - **Sensei plays:** it hunts, rests, trains and explores by itself. **Train strength** raises Upper and Lower Body. **Sparring check** tells you whether you are ready to spar.
 - **Low-PL flee trigger:** sends FLEE once when your power level falls too low in a fight. The limit of a hunt stays on after you stop it, but in a fight you start yourself, your own limit (40% to start with) counts when it is lower. Fleeing can fail, so keep watching.
-- **Quests:** every quest an NPC told you about: who, where, what they want. When one asks you something, a notice shows the question and the answer to type, usually `say yes`. **Do this quest** walks there and does the parts it knows.
+- **Quests:** every quest an NPC told you about: who, where, what they want. When one asks you something, a notice shows the question and the answer to type, usually `say yes`. If they ask for a thing instead, it says what to bring and how to give it. **Do this quest** walks there and does the parts it knows.
 - **Training Academy:** for a brand-new character. Sensei walks the whole newbie tutorial.
 
 <img src="images/autopilot.png" width="440" alt="Sensei plays"> <img src="images/quests.png" width="380" alt="Quests">
@@ -602,6 +606,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/where <thing>` | Where it was seen |
 | `/lookup <name>` | A boss or item: where, level, stats, drops |
 | `/npcs <name>` | Where a trainer, shopkeeper or quest giver stands |
+| `/chests off` | Leave chests closed. `/chests on` opens them on sight again |
 | `/quests` | Your quests. `/quest <giver>` does the parts it knows |
 | `/inspect` | Read the stats of the gear in the shop you stand in. `/inspect planet` visits every shop there with unread gear, `/inspect bag` reads what you wear and carry, `/inspect list` shows it. After `/inspect bag`, `/sensei what armor should i wear` names better pieces and where they are sold |
 | `/log <words>` | Search your game log |

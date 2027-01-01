@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.112",
- "code": 112,
- "commit": "8b3dfed",
- "commit_time": 1798778039,
- "notes": "When your group leader says tranq on the group channel, Dragon Radar plays Tranquil Song for you: ocarina in, song, and your off hand gets its item back. Name the leader once with /leader and the name. In a fight it waits up to a minute for the end. You need the song and an ocarina you carry.",
+ "name": "0.6.3-beta.113",
+ "code": 113,
+ "commit": "1480943",
+ "commit_time": 1798814987,
+ "notes": "Hunts leave a place once it is empty, or take what stands next door, instead of going round and round. Chests are opened, unlocked and emptied on sight (Hunt, More options, or /chests off). /yamcha starts his fight, and a fight you begin with \"say ready\" is no longer fled at once. More quest offers are noticed. Trips by ship reach the pad again.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "c1933067a4f7b3a12576d660a426958b4d37629ad10b6de1e62acaf9f52ab203",
-  "size": 41935680
+  "sha256": "053a318b70edc6d5bb44d634f75b89478a81ee4c46f8e3cee5bf5e7dced7141a",
+  "size": 41992895
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "395d438e9927ebc33a91d010c549d296aa15edbd159ed6add7b2aaeb6614adfb",
-  "size": 77643544
+  "sha256": "7243b02f166db4b76046f3fb57a9488467422d8210332f0923c8952eb3458bf5",
+  "size": 77713280
  }
 }
