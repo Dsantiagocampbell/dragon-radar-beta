@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.106",
- "code": 106,
- "commit": "6e9c0f3",
- "commit_time": 1798761239,
- "notes": "Beta 106: learn a new attack and your hunts try it 5 times, on creatures you beat easily, never on a boss or with low PL. Then you hear its damage, Ki and waiting time, and whether hunts will use it. With your own attack list, type /tryout tri beam to compare it. /tryout off stops the tries.",
+ "name": "0.6.3-beta.107",
+ "code": 107,
+ "commit": "b535cbb",
+ "commit_time": 1798766562,
+ "notes": "Beta 107: keeps up with your group. When a fight holds you and the one you follow moves on, the app goes after them once the fight is won, its own or yours. Creatures with Frost in their name, like the Frost-Covered Snow Leopard, were taken for a boss and fled from; now they are fought. /seek <group member> also works below 40% PL.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "525c946768d6dadb2f31b31833f8029a62ee49612763af0f1c695e9f0abfe331",
-  "size": 41889652
+  "sha256": "965039208666b593e877ce2c03057dc4f48a258dac645fccceb1713f489de3d2",
+  "size": 41905046
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "ce896be815ac7a41a54d59b183ddf8e31a9bde5f9ccbaea7991f47d2e3ba0860",
-  "size": 77593520
+  "sha256": "35b38fc62067b974ea7073905168905c633edc93b57c43eb5658bd744254c9b0",
+  "size": 77607200
  }
 }

@@ -414,6 +414,8 @@ To go looking for them instead of waiting to meet one, type `/hunt event`: it se
 
 **Playing in a group:** the others type `follow <leader>`, then the leader types `group <name>` for each of them, and `group self`. Everyone in the room then shares the experience of a kill, plus the group bonus. Do not skip `group self`: without it nobody in the group is paid for another's kills. To check, type `group`: one name in the list must say (Head of Group). Dragon Radar warns you when it is missing. Only the leader needs to run a hunt: the others are led from room to room, and their map keeps up. The hunt watches only the leader's health, so keep an eye on weaker members.
 
+**Left behind by a fight:** the game does not let you follow while you fight. When the one you `follow` moves on meanwhile, Dragon Radar goes after them by their ki as soon as the fight is won, whether it fought back for you or you fought by hand. Your character needs the Sense skill. Typing anything or Stop ends it, and `/fightback off` leaves it out. If they are far away, `/seek <name>` walks to them, also when your PL is below 40%.
+
 **Group leader** (under Triggers): type your leader's character name, and Dragon Radar follows three orders on the group channel, from that player only. `xpo vegeta` takes the ship to that planet (stand on a landing pad; it costs you the fare), `ess` picks up every essence in the room, and `flee` flees. If your group calls you by a nickname (`pum ess`), type that too. Based on the group triggers by ThanatosKeres.
 
 **Assist my leader** (in the same box, or `/assist on`): when your leader fights a creature in the room you are in, Dragon Radar types `assist <leader>` once, then uses your attack rotation until that creature is dead.
