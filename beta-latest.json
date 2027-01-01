@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.111",
- "code": 111,
- "commit": "9a64911",
- "commit_time": 1798774917,
- "notes": "When your recall room has no water, a hunt's rest now walks to the nearest well or fountain (on Cereal: the Town Square), drinks and comes back. Steaks on Subzero are picked up, and bought lizard, slab, stew and apples are eaten. Sanctum of Shadow is known as a clan hall with its Regen lounge. Typing clan and your words no longer stops a hunt.",
+ "name": "0.6.3-beta.112",
+ "code": 112,
+ "commit": "8b3dfed",
+ "commit_time": 1798778039,
+ "notes": "When your group leader says tranq on the group channel, Dragon Radar plays Tranquil Song for you: ocarina in, song, and your off hand gets its item back. Name the leader once with /leader and the name. In a fight it waits up to a minute for the end. You need the song and an ocarina you carry.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "91925de285e45ed99f64c1f3881ac97b4ea9a834e4e8c14714b1b6257e1d3329",
-  "size": 41934787
+  "sha256": "c1933067a4f7b3a12576d660a426958b4d37629ad10b6de1e62acaf9f52ab203",
+  "size": 41935680
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "f712cec67fb6929cd0fef97698f4ec5025c66e1516c7ac097ca44005c3339541",
-  "size": 77643304
+  "sha256": "395d438e9927ebc33a91d010c549d296aa15edbd159ed6add7b2aaeb6614adfb",
+  "size": 77643544
  }
 }

@@ -422,7 +422,7 @@ To go looking for them instead of waiting to meet one, type `/hunt event`: it se
 
 **Left behind by a fight:** the game does not let you follow while you fight. When the one you `follow` moves on meanwhile, Dragon Radar goes after them by their ki as soon as the fight is won, whether it fought back for you or you fought by hand. Your character needs the Sense skill. Typing anything or Stop ends it, and `/fightback off` leaves it out. If they are far away, `/seek <name>` walks to them, also when your PL is below 40%.
 
-**Group leader** (under Triggers): type your leader's character name, and Dragon Radar follows three orders on the group channel, from that player only. `xpo vegeta` takes the ship to that planet (stand on a landing pad; it costs you the fare), `ess` picks up every essence in the room, and `flee` flees. If your group calls you by a nickname (`pum ess`), type that too. Based on the group triggers by ThanatosKeres.
+**Group leader** (under Triggers): type your leader's character name, and Dragon Radar follows four orders on the group channel, from that player only. `xpo vegeta` takes the ship to that planet (stand on a landing pad; it costs you the fare), `ess` picks up every essence in the room, `tranq` plays Tranquil Song, and `flee` flees. For `tranq` you need the song and an ocarina you carry: your off hand gets back what it held. In a fight the app waits up to a minute for its end, because your next attack would end the song. If your group calls you by a nickname (`pum ess`), type that too. Based on the group triggers by ThanatosKeres.
 
 **Assist my leader** (in the same box, or `/assist on`): when your leader fights a creature in the room you are in, Dragon Radar types `assist <leader>` once, then uses your attack rotation until that creature is dead.
 
@@ -623,7 +623,7 @@ Type these in the command box, or in your own client through the bridge. They st
 
 | Command | What it does |
 |---|---|
-| `/leader Goku` | Follow only this player's group orders: `xpo <planet>`, `ess`, `flee`. `/leader Goku pum` adds your nickname, `/leader off` stops it |
+| `/leader Goku` | Follow only this player's group orders: `xpo <planet>`, `ess`, `tranq`, `flee`. `/leader Goku pum` adds your nickname, `/leader off` stops it |
 | `/assist Goku` | Make Goku your leader and join their fights. `/assist on` joins your present leader's fights with creatures in your room; `/assist off` stops it. With only `/assist` you see whom you help, or why not right now |
 | `/assist group off` | You lead the group: do not help its members in their fights. `/assist group on` helps them again (on by default) |
 | `/inbox` | Messages players sent you. `/reply 1 thanks` answers the first, without stopping what runs |
