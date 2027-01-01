@@ -202,6 +202,10 @@ Your attack order, buffs to keep up, melee skills, fighting back when something 
 
 **New attacks are tried out.** When you learn a new attack, your hunts use it 5 times and then tell you what it did: damage a use, how often it hit, its Ki, how long you wait after it, and whether hunts will use it from now on. It is tried only on creatures your character has beaten at least 25 times without trouble, one creature at a time, with at least 60% PL and 50% Ki, and never on a boss. If only the waiting time is still unknown and would decide, it gets up to 5 more tries. If you hunt with your own attack list, nothing is tried by itself; type `/tryout tri beam` and you get the comparison, while your list stays as it is. `/tryout` shows what is waiting, `/tryout off` turns it off. Area attacks, buffs and Self-Destruct are never tried this way.
 
+**Hunting where nothing lives.** If you press Hunt in a place without creatures, such as a training hut, the hunt first takes what stands one step outside. If there is nothing, it goes to a hunting ground on that planet after a few empty rooms, or tells you that it knows none and stops.
+
+**Skills bought with Evolution Tokens** count as yours, even when they belong to another race. Type `request skill <name>` in the game; Dragon Radar never spends tokens for you. Ask Sensei `how do I use tokens` for the prices. Tranquil Song can go in your buffs: it is played while you walk about and before a rest, not in a hunt, because your first attack ends it. Keep an ocarina in your hand.
+
 **Against each creature, use the one of these that ends the fight soonest** is on to start with. It counts the time to rest for the Ki too, so the big attacks are kept for the creatures that need them. Turn it off to always fight in your own order.
 
 **Bosses and other tough creatures.** `/moves bardock` says how much health it has, how long your best attack would take, how long you would stand its hits, and about how many fighters that needs. Hunts never fight tier bosses by themselves, because the game forbids botting them (`help botting`, rule 2: you must be active and moving to the boss yourself or with light triggers). When you fight one yourself, `/move` sends your best attack once, at the creature you are already fighting: one press, one attack. The **Best move** button under Quick commands on the Play tab does the same. Dragon Radar leaves such a fight to you, and flees only when your PL falls to your flee limit (40% to start with).
@@ -562,7 +566,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/mastery on` | Saiyans from level 50,000: [hunt below 50% PL to master Super Saiyan 3](#mastering-super-saiyan-3-saiyans). `/mastery` shows your kills so far and the best places, `/mastery stay` keeps hunts where you start them, `/mastery move` lets them go to those places again, `/mastery off` ends it |
 | `/oozaru` or `/ape` | Saiyans and Half-Breeds: [what you still need for Oozaru](#oozaru-saiyans-and-half-breeds), whether it is night in the game, and your tries so far |
 | `/oozaru on` | The Oozaru mode: hunts rest shortly before night and midnight when you are worn. `/oozaru off` ends it, `/hunt oozaru` switches it on and starts hunting |
-| `/buffs infravision` | Keep this buff up (name several with spaces). Detect Karma is kept up only if you name it here (`detect karma`). Naming buffs replaces the list |
+| `/buffs infravision` | Keep this buff up (name several with spaces). Detect Karma and Tranquil Song are kept up only if you name them here (`detect karma`, `tranquil`). Naming buffs replaces the list |
 | `/buffs off` | Stop using buffs (`on` brings them back) |
 | `/loot own` | Loot only your own kills. Also `on`, `hunts` and `never` |
 | `/autolearn detect karma` | Save learning points for one skill, and learn it at the first recall rest that can pay for it. `/autolearn any` ends the saving, `/autolearn off` leaves all learning to you |

@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.107",
- "code": 107,
- "commit": "b535cbb",
- "commit_time": 1798766562,
- "notes": "Beta 107: keeps up with your group. When a fight holds you and the one you follow moves on, the app goes after them once the fight is won, its own or yours. Creatures with Frost in their name, like the Frost-Covered Snow Leopard, were taken for a boss and fled from; now they are fought. /seek <group member> also works below 40% PL.",
+ "name": "0.6.3-beta.108",
+ "code": 108,
+ "commit": "e76d08f",
+ "commit_time": 1798769749,
+ "notes": "Hunt pressed where nothing lives no longer circles: it takes creatures next door, goes to a hunting ground, or says there is none. Skills bought with Evolution Tokens count for any race, so Tranquil Song can be saved in buffs. Sensei explains tokens. A hunt walking back no longer leaves its area again. /seek ignores extra words after a player's name.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "965039208666b593e877ce2c03057dc4f48a258dac645fccceb1713f489de3d2",
-  "size": 41905046
+  "sha256": "979fb04dabfa2ac2da11f2a6878f97ab59264fad5478dde1d97216624ae50328",
+  "size": 41920851
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "35b38fc62067b974ea7073905168905c633edc93b57c43eb5658bd744254c9b0",
-  "size": 77607200
+  "sha256": "14900a0529c1b0ceb39753150e40cc3ed13400e943079ff79cc28c6461dd2546",
+  "size": 77619592
  }
 }
