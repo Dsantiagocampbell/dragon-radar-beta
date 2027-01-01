@@ -218,7 +218,7 @@ Your attack order, buffs to keep up, melee skills, fighting back when something 
 
 **One boss, by name.** `/hunt yamcha` or `/hunt king piccolo` is one fight with a tier boss, and only because you typed it. `/yamcha` and `/king piccolo` (or `/piccolo`) alone do the same. Your character rests, puts its buffs up, goes to the boss, says "ready" where that begins the fight (Yamcha and King Piccolo), fights with your best attacks and takes the loot: first what he drops on the ground, each thing by name, then what is in his corpse. Commands still waiting in the game's queue are cleared when he dies (the game's own `--`), so a late flee does not carry you away from it. Nothing is taken if you typed `/loot never`, and in a group you are told what fell instead, because the game wants dice for it (`help dice`). It flees at your own limit (40% PL, unless you changed it). It is over after that one fight, won or lost, and nothing starts it again. Stay at the screen: the game's rule asks for that, and moving you away is what it does to people who are not there. The answer to the command shows the boss's power level next to yours, so check it before you go. If you begin the fight yourself (`say ready`, or your own attack), it is yours: Dragon Radar stays out of it and flees only at your limit. Type `/hunt yamcha` during that fight to hand it over.
 
-**Super Roshi.** `/super roshi` (or `/roshi`) takes you to Master Roshi's bedroom on Earth, answers "yes" when he asks whether you are ready, and fights him as Super Roshi: a newbie boss of about 20.7 million PL. At level 52,000 the win gave about 520 million experience during the 6x event. **The door shuts behind you: nobody can flee or recall until one of you is dead**, so your flee limit is off for this fight. It cost a character of 4.4 million PL about 1.4 million. Below 3 million max PL the command only warns you; `/super roshi anyway` goes all the same. He turns away who has not mastered the basic ki attacks, and Dragon Radar shows what he says.
+**Super Roshi (only for a character who does not know Kamehameha).** `/super roshi` (or `/roshi`) takes you to Master Roshi's bedroom on Earth, answers "yes" when he asks whether you are ready, and fights him as Super Roshi: a newbie boss of about 20.7 million PL. At level 52,000 the win gave about 520 million experience during the 6x event. **The door shuts behind you: nobody can flee or recall until one of you is dead**, so your flee limit is off for this fight. It cost a character of 4.4 million PL about 1.4 million. Below 3 million max PL the command only warns you; `/super roshi anyway` goes all the same. He turns away whoever has not mastered the basic ki attacks, and everyone who already knows Kamehameha, whatever their race: he has nothing left to teach them. If `learn` shows that your character has it, Dragon Radar says so instead of making the trip. Each Kamehameha of his that hits you has a very small chance to teach it (`help kamehameha`), so one win may not be enough. As long as you do not know it, you can fight him again. Yamcha and King Piccolo fight anyone.
 
 **Newbie bosses.** Creatures marked `[Newbie Boss]` in the game, like the Desert Dragon or the Evolution Park Champion, are fought like any other creature once your character is level 30,000, area attacks included. Below that, and for one that has killed you or hit you too hard, hunts still keep away. `/newbies off` keeps hunts away from all of them.
 
@@ -237,16 +237,18 @@ While it is on, a hunt:
 - waits for Super Saiyan 3. In any other form it hunts with your normal limits and says so.
 - flees at 30% PL, and rests only a little, awake and on the spot, so you stay below 50%.
 - clears whole rooms if [AOE mode](#aoe-mode-whole-rooms-at-once) is on. Once you are low, only creatures that one cast finishes; the kills count.
-- goes to the place on your planet where the most kills below 50% PL come, when the one you start in gives far fewer. It also moves on when ten minutes in a place have not brought your PL below 50%, or three minutes where it is known that hardly any kill counts.
+- goes to the place on your planet that should give the most kills below 50% PL in the next half hour, when the one you start in gives far fewer. It also moves on when ten minutes in a place have not brought your PL below 50%, or three minutes where it is known that hardly any kill counts.
 - tells you after 100 kills in a row above 50% PL that none of them can count, when it cannot move by itself.
 - otherwise fights one creature at a time once you are low, leaves when three are on you (above 50% PL only when four or more take 5% of your PL within seconds, since you want to come down), and leaves alone what could take half of your remaining PL within seconds.
 - keeps Barrier down until you are at 42%, so your PL comes down sooner.
 - goes back to the same place at about half PL when a round of ten minutes or more ended in that flee: the rest at recall stops there instead of filling you up. The walk back flees at 30% too.
-- still takes a full rest when you are worn out, after a death, after two low-PL flees within ten minutes, or when a place brought you down to 30% in less than ten minutes. A place that does that twice within half an hour is left alone for three hours.
+- still takes a full rest when you are worn out, after a death, and after two low-PL flees within ten minutes. The first time a place brings you down to 30% in less than ten minutes, it rests to about 65% only, so you are soon below 50% again. A place that does that twice within half an hour is left alone for three hours.
 
 It counts your kills below 50% PL and switches itself off once the form looks mastered. It is riskier than a normal hunt, so stay close.
 
-**Where it goes.** In an easy place you heal faster than the creatures hit, and never get below 50%. The app starts with numbers measured over 55,000 kills of one Saiyan at about 4.7 to 5.5 million max PL. On Vegeta the Forgotten Valley gave about 6.5 such kills a minute and the Desert of Salvation about 4; on Cereal the Great Syrup River and the Sugar Forest gave over 6. Fire Marsh gave almost none. They are used when your own max PL is between 3.5 and 7.5 million. Your own hunts are counted too, and soon weigh more. `/mastery` lists the best places for you, and says which of them you switched off in the Hunt tab; hunts never go to those.
+**Where it goes.** Two things count: how fast a place brings you down from the PL you have now, and how many kills a minute it gives once you are below 50%. In an easy place you heal faster than the creatures hit, and never get there. So the best place changes as your PL falls: at full PL it is one that hits hard enough, and once you are low it is the one with the most kills.
+
+The app starts with numbers measured on one Saiyan of about 5.6 million max PL, and uses them when your own max PL is between 3.9 and 8.4 million. On Vegeta the White Sandy Path, the Black Tar Pit and the Forbidden Desert come first at full PL, and the Desert of Salvation once you are low. The Forgotten Valley, the Fire Marsh and the Tree of Might never brought that Saiyan down. A place where you would have to run every four minutes or more often, such as the Castle of Bhabody or the Dead Zone, is named with a warning, and no hunt goes there by itself. Your own hunts are counted too, and so are the kills you make by hand in Super Saiyan 3; soon they weigh more than the numbers it came with. `/mastery` lists the best places for you, with the minutes until you are below 50% and the kills a minute after that, and says which of them you switched off in the Hunt tab; hunts never go to those.
 
 A hunt never leaves the planet for this. It stays where you put it in the Dead Zone and the Void, when you add `stay` to `/hunt`, with `/hunt here`, with creatures you name, when you walked there by hand just before, and after `/go <place> and hunt`. To keep every hunt where you start it, untick **Go to the places where more kills count** or type `/mastery stay`; `/mastery move` switches it back on.
 
@@ -316,6 +318,10 @@ Open **Sensei**, type a question and press **Ask Sensei**. It answers from your 
 - `what does unlocked potential do?`
 - `what do I have for arms slot?` (or `what am I wearing`: from the equipment list you last read)
 - `how do I master Super Saiyan 3?`
+- `how do I beat Bardock?` or `where is King Piccolo?`
+- `who teaches Kamehameha?`
+- `how do I raise my gravity?`
+- `what lives in the Forbidden Desert?`
 - `do I have Ki Shot?` (from your own `learn` list, so type `learn` once)
 - `how strong is a Mindless Soul?` or `is Santa Buu a boss?` (from your own fights and scouter readings, and the known boss lists)
 - `how long until I level?`
@@ -589,7 +595,7 @@ Type these in the command box, or in your own client through the bridge. They st
 |---|---|
 | `/go <place>` | Travel there. A place of exactly that name goes before one that only contains it. A misspelled place gets a suggestion. When one way is lost, it tries the next one it knows |
 | `/go king piccolo` | To where a boss of the game's list (`help tier`) stands, with his PL against yours. It does not start the fight |
-| `/super roshi` | Fight Master Roshi in his bedroom. No flee and no recall once it begins |
+| `/super roshi` | Fight Master Roshi in his bedroom, if your character does not know Kamehameha. No flee and no recall once it begins |
 | `/go <place> and seek <name>` | Travel there, then walk after that creature or person |
 | `/king piccolo`, `/yamcha` | Go there, one fight with him, and the loot. `/hunt king piccolo` and `/piccolo` do the same. Stay at the screen |
 | `/newbies off` | Hunts leave newbie bosses alone; `/newbies on` fights them from level 30,000 |

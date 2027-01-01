@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.117",
- "code": 117,
- "commit": "2eb0ff6",
- "commit_time": 1798825243,
- "notes": "New: /super roshi fights Master Roshi in his bedroom (the door shuts: no flee; under 3 million max PL it warns first). /train gravity trains where gravity is heavy, about ten times the experience. /go <place> and seek <name>. Typing focus 'tranquil' without the ocarina now swaps it in and out for you. Routines leave the sparring stance by themselves.",
+ "name": "0.6.3-beta.118",
+ "code": 118,
+ "commit": "d537f45",
+ "commit_time": 1798844713,
+ "notes": "New: mastery mode weighs how fast a place brings your PL down against the kills it gives once you are low, and learns from kills you make by hand. /super roshi refuses the trip if you already know Kamehameha. /go avoids two kinds of false way. Ancient War Machine and Pure Dark Matter count as creatures. Sensei answers better on bosses, Kamehameha, gravity, events and where to hunt.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "8c3023f1270351383173ae0cd4574058cbea49a9df4b1726d24f66b6796f784d",
-  "size": 42016366
+  "sha256": "b97298f3e222e16f4e3c34bdc2de2ab1c0ed86f828f85e9e033cae814508b086",
+  "size": 42038837
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "f877cb7bdfb262f64f3834b04f272fd236fc5a79d6796c8156b3230609546e06",
-  "size": 77741748
+  "sha256": "c16b65b31352b33d6fcd297688172317a51117a3463c323840b460b6a26dcce0",
+  "size": 77774920
  }
 }
