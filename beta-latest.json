@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.121",
- "code": 121,
- "commit": "60a4c01",
- "commit_time": 1798853743,
- "notes": "New: a hunt in the Hyperbolic Time Chamber now rests at Kami's pool, right behind the Chamber's door, and goes straight back in. Before, it walked about 50 steps to the clan hall or to recall for every rest. It works on the first floor; the floors above are not mapped yet and rest the old way.",
+ "name": "0.6.3-beta.122",
+ "code": 122,
+ "commit": "e133463",
+ "commit_time": 1798860351,
+ "notes": "New: Perception is cast again only once it has worn off, and from 50% fatigue (CPU) on it waits for your next rest, so it no longer forces rests by itself. A hunt that left a place because something too strong blocked every way on stays away from it for three hours. Creatures like Secluded Namekian Warrior now show under their real names, and Rogue Saiyan Survivor can be hunted.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "6098cf3b4d1425d84f8f406424e1123b83dddf363200a859fbb8ea260968d033",
-  "size": 42052722
+  "sha256": "f65eaa96a950f08ee6094713d0549a67100a7fe105f5fc903c43710d91bd92ab",
+  "size": 42076122
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "3e40fe2fa96a79f42072c3478f7800dad75df66b6c5bd082273a4f34eb5ce025",
-  "size": 77799428
+  "sha256": "dca7b8fd9a5cc5ac733bf28c28bb815c3625a4f2112a46db63f47d31d50ee43a",
+  "size": 77821792
  }
 }

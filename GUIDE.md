@@ -585,7 +585,7 @@ Type these in the command box, or in your own client through the bridge. They st
 | `/mastery on` | Saiyans from level 50,000: [hunt below 50% PL to master Super Saiyan 3](#mastering-super-saiyan-3-saiyans). `/mastery` shows your kills so far and the best places, `/mastery stay` keeps hunts where you start them, `/mastery move` lets them go to those places again, `/mastery off` ends it |
 | `/oozaru` or `/ape` | Saiyans and Half-Breeds: [what you still need for Oozaru](#oozaru-saiyans-and-half-breeds), whether it is night in the game, and your tries so far |
 | `/oozaru on` | The Oozaru mode: hunts rest shortly before night and midnight when you are worn. `/oozaru off` ends it, `/hunt oozaru` switches it on and starts hunting |
-| `/buffs infravision` | Keep this buff up (name several with spaces). Detect Karma and Tranquil Song are kept up only if you name them here (`detect karma`, `tranquil`). Naming buffs replaces the list |
+| `/buffs infravision` | Keep this buff up (name several with spaces). Detect Karma and Tranquil Song are kept up only if you name them here (`detect karma`, `tranquil`). Naming buffs replaces the list. Perception lasts two minutes at most and costs 4% fatigue (CPU) each time, so from 50% on it waits for your next rest |
 | `/tranquil` | Play Tranquil Song now: your off-hand item comes off, the ocarina is held for the song, and your item goes back |
 | `/buffs off` | Stop using buffs (`on` brings them back) |
 | `/loot own` | Loot only your own kills. Also `on`, `hunts` and `never`. A boss you beat is looted with all of them but `never` |
