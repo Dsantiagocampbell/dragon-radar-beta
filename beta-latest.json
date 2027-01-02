@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.122",
- "code": 122,
- "commit": "e133463",
- "commit_time": 1798860351,
- "notes": "New: Perception is cast again only once it has worn off, and from 50% fatigue (CPU) on it waits for your next rest, so it no longer forces rests by itself. A hunt that left a place because something too strong blocked every way on stays away from it for three hours. Creatures like Secluded Namekian Warrior now show under their real names, and Rogue Saiyan Survivor can be hunted.",
+ "name": "0.6.3-beta.123",
+ "code": 123,
+ "commit": "d54963b",
+ "commit_time": 1798861653,
+ "notes": "New: a way back you walked before is found again after an older trip counted it differently, and /go no longer flies to a far landing on room names alone. Only one flee is sent when a hunt runs low, so it no longer carries you back out of a safe room. A fight won on the way to a place no longer ends the trip. Water basins are for drinking, not hunting.",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "f65eaa96a950f08ee6094713d0549a67100a7fe105f5fc903c43710d91bd92ab",
-  "size": 42076122
+  "sha256": "99a8934484bcf63426c34d169287eec911a6d4d282668e76ecf3c9518419abf5",
+  "size": 42081942
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "dca7b8fd9a5cc5ac733bf28c28bb815c3625a4f2112a46db63f47d31d50ee43a",
-  "size": 77821792
+  "sha256": "47cd410b563c0f2ec0091d09eb1fa69552648d99b51c2b17e97d71a2740258b2",
+  "size": 77826592
  }
 }
