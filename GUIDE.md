@@ -198,7 +198,9 @@ The fastest way to level where creatures stand in crowds. `/aoe on` switches it 
 
 ### More options
 
-Your attack order, buffs to keep up, melee skills, fighting back when something attacks you, flying, Zanzoken, picking up essences, and opening chests. Leave a box empty and Dragon Radar uses what your character has learned. The attacks offered are your own character's; one with no ki attack yet fights with kill and its melee skills.
+Your attack order, buffs to keep up, melee skills, fighting back when something attacks you, flying, Zanzoken, picking things up, and opening chests. Leave a box empty and Dragon Radar uses what your character has learned. The attacks offered are your own character's; one with no ki attack yet fights with kill and its melee skills.
+
+**Pick up essences, dragonballs and tier gear** takes what lies in a room you walk into. Gear counts when it has a tier and the game is about to take it away, like `[Tier 1] [9 minutes until decay]`. It stays on the ground while another player is in the room, in a clan hall, when you dropped it yourself in the last half hour, and when it fell in a kill that was not yours. `/pickup off` switches all of this off.
 
 **Choose my moves for me** lets Dragon Radar pick your attacks by your race, class, form, level, PL and Ki. It measures your own fights: how hard each attack hits, how often, for how much Ki, and how long you wait for the next one. An attack you have not used yet counts by its help page until it is measured. The choice is renewed as you grow or change form. It is on until you save a rotation of your own; your rotation is kept, and comes back when you turn this off. **Show my best moves** (or `/moves`) shows the numbers behind the choice.
 
@@ -368,7 +370,7 @@ By hand: stand beside the corpse, type `remove talisman` if you already hold it,
 
 Keep the talisman: next time only step 3 is left. The app has made the whole trip by itself once so far, on an Android; searching the corpse took a few tries before the diary came. Stay close the first time, and send your game log if it stops. `recall` brings you home from Majinia.
 
-**Hunting in the Dead Zone.** Start a hunt there with `/hunt`. When you need rest, Dragon Radar walks back to the Room of Spirit and Time behind Kami's house, drinks from the pool, camps, rests and sleeps (an Android terminates and restarts instead), then walks back and hunts again. It goes on until you stop it. Nothing on the way gives food, so carry some if you want it to eat.
+**Hunting in the Dead Zone.** Start a hunt there with `/hunt`, or in the Red Slit in the Sky, the room you enter it from. When you need rest, Dragon Radar walks back to the Room of Spirit and Time behind Kami's house, drinks from the pool, camps, rests and sleeps (an Android terminates and restarts instead), then walks back and hunts again. It goes on until you stop it. Nothing on the way gives food, so carry some if you want it to eat. When two or three creatures of a kind hit you at once, each one is judged by its own share of the damage, so one of them alone at the entrance does not keep the hunt out.
 
 **Hunting in the Void.** The Void (Floating in the Void, Blackhole in the Void) works the same way: start with `/hunt` there, and Dragon Radar rests at the same pool. The way out passes nobody. The only known way back in is the Rip in Space, where the Demi-God Demon attacks. Dragon Radar enters only with at least 70% health, goes straight through, and flees if it is caught. It never fights there. Add `camp` to the hunt (`/hunt camp`) to rest on the spot instead.
 

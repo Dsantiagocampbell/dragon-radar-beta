@@ -1,18 +1,18 @@
 {
- "name": "0.6.3-beta.119",
- "code": 119,
- "commit": "823c35d",
- "commit_time": 1798847428,
- "notes": "New: the off-hand swap for Tranquil Song no longer runs into a hunt or trip that is starting, and your item is always put back. /go with a nearly right name goes to the one place like it. A hunt moves on after two rounds blocked by something too strong, and goes on when its own flee led into the next area.",
+ "name": "0.6.3-beta.120",
+ "code": 120,
+ "commit": "9ef0bca",
+ "commit_time": 1798850103,
+ "notes": "New: a Dead Zone hunt no longer stands still because two Hell Shadows once hit you together; each creature is judged by its own share, and old records are put right at the start. Hunting from the Red Slit in the Sky now rests at Kami's pool. Tier gear left on the ground to decay is picked up, except with another player in the room (/pickup off stops it).",
  "zip": {
   "path": "DragonRadar-Beta-Windows.zip",
-  "sha256": "ee3bca0ff51130f8a23663dbea7ebb28940b2558b0b5d95571581de13586fe7e",
-  "size": 42043167
+  "sha256": "6d9b4b34d43a38025ed4a16bf41bed30462d01448501cd88ccf4add40766a488",
+  "size": 42051288
  },
  "apk": {
   "ref": "main",
   "path": "DragonRadar-Beta-Android.apk",
-  "sha256": "98b6546df384abd05050adabba72e2b959f832b3dbbb58199268dc909012c63a",
-  "size": 77777020
+  "sha256": "2428d3380d1b59ad30f8779558e633c36f25c65c02b810b8bb8ca2cf72635af6",
+  "size": 77783132
  }
 }
