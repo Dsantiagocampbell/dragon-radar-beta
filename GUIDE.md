@@ -374,6 +374,8 @@ Keep the talisman: next time only step 3 is left. The app has made the whole tri
 
 **Hunting in the Void.** The Void (Floating in the Void, Blackhole in the Void) works the same way: start with `/hunt` there, and Dragon Radar rests at the same pool. The way out passes nobody. The only known way back in is the Rip in Space, where the Demi-God Demon attacks. Dragon Radar enters only with at least 70% health, goes straight through, and flees if it is caught. It never fights there. Add `camp` to the hunt (`/hunt camp`) to rest on the spot instead.
 
+**Hunting in the Hyperbolic Time Chamber.** On the first floor, a hunt rests in the same room, right behind the Chamber's south door. Dragon Radar finds its way there from every room of that floor in at most 14 steps, opens the door, rests at the pool, and goes back in. The floors above are not mapped yet; from there it rests the old way. Unlike in the Dead Zone, a hunt here may move on to another place when nothing is left, and it still recalls when it is in danger.
+
 **When nothing is left to fight.** If creatures the hunt may fight stand right behind the edge of its area, it goes on there and says so, up to three more areas. A hunt told to stay where it is does not.
 
 **When everything here is too strong.** If the hunt leaves out all the creatures of the area because they are too strong for you, it says so within half a minute, with the reason, and names a better place when it knows one. It does not move or stop by itself.
